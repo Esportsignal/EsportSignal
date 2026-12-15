@@ -1,5 +1,5 @@
 {
-  "_info": "Informations de l’éditeur, utilisées par les mentions légales et la page de confidentialité. Laisser vide ce qui n’est pas encore connu : la page affichera « à compléter ».",
+  "_info": "Informations de l’éditeur. editor_type : « particulier » (site édité à titre non professionnel, nom et adresse facultatifs) ou « entreprise » (nom, statut, SIRET et adresse obligatoires). Ce qui est vide s’affiche « à compléter ».",
   "editor_name": "",
   "editor_status": "",
   "editor_siret": "",
@@ -7,5 +7,6 @@
   "contact_email": "",
   "publication_director": "",
   "plausible_domain": "",
-  "newsletter_provider": "Brevo"
+  "newsletter_provider": "Brevo",
+  "editor_type": "particulier"
 }

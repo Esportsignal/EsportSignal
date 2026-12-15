@@ -565,15 +565,22 @@ ABOUT_TEXT = {"fr": _about_fr, "en": _about_en, "ar": _about_ar}
 
 
 def legal_text(cfg):
+    cfg = cfg or {}
+    if cfg.get("editor_type", "particulier") == "particulier":
+        who = (f"Le site esportsignal.com est édité par {e(cfg['editor_name'])}, " if cfg.get("editor_name")
+               else "Le site esportsignal.com est édité par ")
+        editor = (f"<p>{who}un particulier, à titre non professionnel. Conformément à l’article 6, III, 2 de la loi "
+                  f"n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, ses coordonnées complètes ont "
+                  f"été communiquées à l’hébergeur du site.</p><p>Contact : {_mail(cfg)}</p>")
+    else:
+        editor = (f"<p>Le site esportsignal.com est édité par : {_v(cfg, 'editor_name')}<br>"
+                  f"Statut : {_v(cfg, 'editor_status')}<br>SIRET : {_v(cfg, 'editor_siret')}<br>"
+                  f"Adresse : {_v(cfg, 'editor_address')}<br>Contact : {_mail(cfg)}</p>"
+                  f"<p>Directeur ou directrice de la publication : {_v(cfg, 'publication_director')}</p>")
     body = f"""<h1 class="pg-h1">Mentions légales</h1>
 <div class="prose">
 <h2>Éditeur du site</h2>
-<p>Le site esportsignal.com est édité par : {_v(cfg, "editor_name")}<br>
-Statut : {_v(cfg, "editor_status")}<br>
-SIRET : {_v(cfg, "editor_siret")}<br>
-Adresse : {_v(cfg, "editor_address")}<br>
-Contact : {_mail(cfg)}</p>
-<p>Directeur ou directrice de la publication : {_v(cfg, "publication_director")}</p>
+{editor}
 <h2>Hébergement</h2>
 <p>Le site est hébergé par GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — <a href="https://github.com" rel="noopener">github.com</a>.</p>
 <p>Le nom de domaine est enregistré auprès d’OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
@@ -590,6 +597,13 @@ Contact : {_mail(cfg)}</p>
     return ("Mentions légales | Esport Signal", "Mentions légales du site Esport Signal : éditeur, hébergeur, propriété intellectuelle.", body)
 
 
+def _controller(cfg):
+    cfg = cfg or {}
+    if cfg.get("editor_type", "particulier") == "particulier":
+        return (e(cfg["editor_name"]) + ", " if cfg.get("editor_name") else "L’éditeur du site, ") + "particulier agissant à titre non professionnel"
+    return _v(cfg, "editor_name")
+
+
 def privacy_text(cfg, lang):
     plaus = bool((cfg or {}).get("plausible_domain"))
     if lang == "fr":
@@ -600,7 +614,7 @@ def privacy_text(cfg, lang):
 <div class="prose">
 <p>Esport Signal collecte le minimum de données possible. Cette page explique lesquelles, pourquoi et quels sont vos droits.</p>
 <h2>Responsable du traitement</h2>
-<p>{_v(cfg, "editor_name")} — contact : {_mail(cfg)}.</p>
+<p>{_controller(cfg)} — contact : {_mail(cfg)}.</p>
 <h2>Lecture du site</h2>
 {audience}
 <p>Vos préférences d’affichage (thème clair ou sombre, langue) sont enregistrées uniquement dans votre navigateur (stockage local). Elles ne nous sont jamais transmises et vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.</p>
