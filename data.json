@@ -4851,7 +4851,7 @@
    "game": "LoL",
    "cat": "compet",
    "signal": true,
-   "une": true,
+   "une": false,
    "title": "Worlds : la Karmine Corp éliminée 3-1 par T1 en quarts de finale",
    "body": "Dernière équipe occidentale encore en lice, la KC s’arrête en quarts à Allen (Texas). Partie du Play-In, elle termine entre la 5e et la 8e place et gagne 300 000 $. C’est le meilleur parcours d’un club français aux Worlds depuis 2011.",
    "take": "La KC a montré qu’elle pouvait aller loin à l’international, mais l’écart avec l’élite reste net : T1 a fait 66 éliminations contre 32 sur la série.",
@@ -20787,6 +20787,241 @@
     "watch": [
      "BC.Game在IEM克拉科夫的表现。",
      "s1mple能坚持多久。"
+    ]
+   }
+  },
+  {
+   "id": 200,
+   "date": "2026-12-14",
+   "game": "Eco",
+   "cat": "business",
+   "signal": true,
+   "une": true,
+   "title": "Fnatic passe sous le contrôle d’un nouveau groupe de propriétaires après une procédure de son prêteur",
+   "body": "Fnatic a annoncé son rachat par un groupe réunissant Bootstrap Europe, jusqu’ici prêteur du club, les investisseurs Dave Harris et Karl Flores et le fondateur Sam Mathews. L’annonce intervient après des avis juridiques déposés le 9 décembre par le prêteur pour placer la structure sous administration. Anna Baumann devient CEO et Jakob Lund Kristensen, cofondateur d’Astralis et de BLAST, arrive comme CCO.",
+   "take": "Le prêteur qui devient actionnaire : c’est un sauvetage par conversion du risque, pas une levée de fonds. Les partenaires de Fnatic gagnent de la visibilité sur 2027, mais aucun montant n’a été communiqué.",
+   "source": "HLTV",
+   "url": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
+   "title_en": "Fnatic comes under new ownership after lender’s administration filing",
+   "body_en": "Fnatic announced its acquisition by a group made up of Bootstrap Europe, previously the organization’s lender, investors Dave Harris and Karl Flores, and founder Sam Mathews. The news follows legal notices filed on December 9 by the lender seeking to place the organization into administration. Anna Baumann becomes CEO and Astralis and BLAST co-founder Jakob Lund Kristensen joins as CCO.",
+   "take_en": "A lender turning shareholder is a rescue by converting risk, not a fundraise. Fnatic’s partners gain visibility for 2027, but no figures have been disclosed.",
+   "title_ar": "انتقال ملكية Fnatic إلى مجموعة مالكين جديدة بعد إجراء قانوني من جهة الإقراض",
+   "body_ar": "أعلنت Fnatic استحواذ مجموعة تضم Bootstrap Europe، الجهة المقرضة للنادي سابقًا، والمستثمرين Dave Harris وKarl Flores، والمؤسس Sam Mathews. ويأتي الإعلان بعد إشعارات قانونية قدمتها الجهة المقرضة في 9 ديسمبر لوضع المؤسسة تحت الإدارة. وتتولى Anna Baumann منصب الرئيسة التنفيذية، فيما ينضم Jakob Lund Kristensen، أحد مؤسسي Astralis وBLAST، مديرًا تجاريًا.",
+   "take_ar": "تحوّل المُقرض إلى مساهم يعني إنقاذًا عبر تحويل المخاطر وليس جولة تمويل. يكسب شركاء Fnatic وضوحًا أكبر لموسم 2027، لكن لم يُكشف عن أي أرقام.",
+   "title_zh": "贷款方申请托管后，Fnatic易主新股东团队",
+   "body_zh": "Fnatic宣布被一个新股东团队收购，成员包括此前的贷款方Bootstrap Europe、投资人Dave Harris和Karl Flores，以及创始人Sam Mathews。此前，贷款方于12月9日提交法律通知，申请将该俱乐部置于托管之下。Anna Baumann出任CEO，Astralis和BLAST联合创始人Jakob Lund Kristensen加盟担任首席商务官。",
+   "take_zh": "贷款方转为股东，本质是风险转换式的救援，而非融资。赞助商对2027赛季的预期更清晰，但交易金额未公开。",
+   "deep": {
+    "facts": [
+     "Le nouveau groupe propriétaire de Fnatic réunit Bootstrap Europe, les investisseurs Dave Harris et Karl Flores et le fondateur Sam Mathews.",
+     "Bootstrap Europe était jusqu’ici prêteur de l’organisation.",
+     "Le 9 décembre 2026, ce prêteur avait déposé des avis juridiques visant à placer Fnatic sous administration.",
+     "Anna Baumann, avocate expérimentée dans l’esport, est nommée CEO.",
+     "Jakob Lund Kristensen, cofondateur d’Astralis et de BLAST, rejoint le club comme directeur commercial (CCO).",
+     "Aucun prix d’acquisition ni montant de dette n’a été rendu public."
+    ],
+    "ctx": [
+     "Fondé par Sam Mathews, Fnatic est l’une des marques les plus anciennes de l’esport européen. Selon le communiqué cité par HLTV, le club a traversé ces dernières années d’importantes difficultés financières et opérationnelles, et l’opération doit permettre de maintenir ses équipes et le soutien aux joueurs pour la saison 2027."
+    ],
+    "analysis": [
+     "Sportivement, l’enjeu immédiat est la continuité : la menace d’administration pesait sur les contrats des joueurs à quelques semaines de la reprise des circuits. Le rachat lève cette incertitude et laisse les effectifs 2027 déjà annoncés en place.",
+     "Économiquement, voir un créancier entrer au capital signale un assainissement plutôt qu’un apport massif d’argent frais. L’arrivée d’un profil comme Jakob Lund Kristensen indique une priorité donnée aux revenus commerciaux ; pour les marques, c’est un interlocuteur connu, mais l’absence de chiffres appelle à la prudence sur la solidité financière à moyen terme."
+    ],
+    "watch": [
+     "Les premières annonces de partenaires sous la nouvelle direction.",
+     "D’éventuelles précisions sur la dette et la structure du capital."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Fnatic’s new ownership group comprises Bootstrap Europe, investors Dave Harris and Karl Flores, and founder Sam Mathews.",
+     "Bootstrap Europe was previously the organization’s lender.",
+     "On December 9, 2026, that lender filed legal notices seeking to place Fnatic into administration.",
+     "Anna Baumann, a lawyer with extensive esports experience, has been appointed CEO.",
+     "Jakob Lund Kristensen, co-founder of Astralis and BLAST, joins as Chief Commercial Officer.",
+     "No purchase price or debt figures have been made public."
+    ],
+    "ctx": [
+     "Founded by Sam Mathews, Fnatic is one of the oldest brands in European esports. According to the press release cited by HLTV, the organization has faced major financial and operational difficulties in recent years, and the deal is meant to keep its rosters and player support in place for the 2027 season."
+    ],
+    "analysis": [
+     "On the competitive side, the immediate issue is continuity: the threat of administration hung over player contracts just weeks before circuits resume. The takeover removes that uncertainty and keeps the announced 2027 rosters in place.",
+     "Financially, a creditor taking equity points to a clean-up rather than a large injection of fresh money. Bringing in someone like Jakob Lund Kristensen signals a focus on commercial revenue; brands get a familiar counterpart, but the lack of figures calls for caution about medium-term financial strength."
+    ],
+    "watch": [
+     "The first partner announcements under the new leadership.",
+     "Any further detail on debt and capital structure."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تضم مجموعة المالكين الجديدة لـ Fnatic كلًا من Bootstrap Europe والمستثمرين Dave Harris وKarl Flores والمؤسس Sam Mathews.",
+     "كانت Bootstrap Europe سابقًا الجهة المقرضة للمؤسسة.",
+     "في 9 ديسمبر 2026 قدمت هذه الجهة إشعارات قانونية لوضع Fnatic تحت الإدارة.",
+     "عُيّنت Anna Baumann، المحامية ذات الخبرة الواسعة في الرياضات الإلكترونية، رئيسةً تنفيذية.",
+     "انضم Jakob Lund Kristensen، أحد مؤسسي Astralis وBLAST، مديرًا تجاريًا.",
+     "لم يُكشف عن سعر الاستحواذ أو حجم الديون."
+    ],
+    "ctx": [
+     "أسس Sam Mathews نادي Fnatic، وهو من أقدم العلامات في الرياضات الإلكترونية الأوروبية. وبحسب البيان الذي نقلته HLTV، واجه النادي في السنوات الأخيرة صعوبات مالية وتشغيلية كبيرة، وتهدف الصفقة إلى الحفاظ على فرقه ودعم لاعبيه في موسم 2027."
+    ],
+    "analysis": [
+     "رياضيًا، القضية الأساسية هي الاستمرارية: فقد كان خطر الإدارة القضائية يهدد عقود اللاعبين قبل أسابيع من استئناف البطولات. ويزيل الاستحواذ هذا الغموض ويُبقي تشكيلات 2027 المعلنة على حالها.",
+     "اقتصاديًا، دخول دائن إلى رأس المال يشير إلى إعادة هيكلة أكثر منه ضخًا كبيرًا لأموال جديدة. ويعكس استقدام شخصية مثل Jakob Lund Kristensen تركيزًا على الإيرادات التجارية؛ وتجد العلامات التجارية محاورًا معروفًا، لكن غياب الأرقام يستدعي الحذر بشأن المتانة المالية على المدى المتوسط."
+    ],
+    "watch": [
+     "أولى إعلانات الشركاء في ظل الإدارة الجديدة.",
+     "أي تفاصيل إضافية عن الديون وهيكل رأس المال."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Fnatic新股东团队由Bootstrap Europe、投资人Dave Harris和Karl Flores以及创始人Sam Mathews组成。",
+     "Bootstrap Europe此前是该俱乐部的贷款方。",
+     "2026年12月9日，该贷款方提交法律通知，申请将Fnatic置于托管之下。",
+     "在电竞领域经验丰富的律师Anna Baumann出任CEO。",
+     "Astralis和BLAST联合创始人Jakob Lund Kristensen加盟担任首席商务官。",
+     "收购价格和债务金额均未公开。"
+    ],
+    "ctx": [
+     "Fnatic由Sam Mathews创立，是欧洲电竞历史最悠久的品牌之一。据HLTV援引的新闻稿，俱乐部近年来面临严重的财务和运营困难，此次交易旨在保住其各分部阵容和对选手的支持，迎接2027赛季。"
+    ],
+    "analysis": [
+     "竞技层面，眼下最关键的是延续性：在各项赛事重启前几周，托管风险一直悬在选手合同之上。此次收购消除了这一不确定性，已公布的2027阵容得以保留。",
+     "经济层面，债权人入股意味着债务重整，而非大规模注资。引入Jakob Lund Kristensen这样的人物，说明新管理层重视商业收入；品牌方多了一个熟悉的对接人，但在交易数字缺失的情况下，对其中期财务稳健性仍需谨慎。"
+    ],
+    "watch": [
+     "新管理层下的首批赞助商公告。",
+     "有关债务和股权结构的进一步披露。"
+    ]
+   }
+  },
+  {
+   "id": 201,
+   "date": "2026-12-14",
+   "game": "CS2",
+   "cat": "transfers",
+   "signal": false,
+   "une": false,
+   "title": "Selon HLTV, Astralis est proche de recruter Dawy et Anlelele",
+   "body": "Selon HLTV et Dust2.dk, Astralis est sur le point de faire signer Dawy (Inner Circle) et Anlelele (Sashi), qui a remplacé jabbi au Major de Singapour. Staehr quitte l’équipe, annoncé proche de Falcons, mais doit encore jouer PGL Bucarest. Rien n’est officiel.",
+   "take": "Astralis tourne la page d’un roster danois et mise sur un jeune prospect très coté : un pari sportif risqué pour une marque bâtie sur son identité nationale.",
+   "source": "HLTV",
+   "url": "https://www.hltv.org/news/46256/sources-astralis-close-in-on-dawy-and-anlelele",
+   "title_en": "Astralis close in on Dawy and Anlelele, per HLTV",
+   "body_en": "According to HLTV and Dust2.dk, Astralis are about to sign Dawy (Inner Circle) and Anlelele (Sashi), who stood in for jabbi at the Singapore Major. Staehr is leaving, heavily linked with Falcons, but is still expected to play PGL Bucharest. Nothing is official yet.",
+   "take_en": "Astralis turn the page on a Danish roster and bet on a highly rated prospect: a risky sporting call for a brand built on national identity.",
+   "title_ar": "بحسب HLTV، Astralis قريب من التعاقد مع Dawy وAnlelele",
+   "body_ar": "بحسب HLTV وDust2.dk، يقترب Astralis من ضم Dawy (Inner Circle) وAnlelele (Sashi) الذي حلّ بديلًا لـ jabbi في Major سنغافورة. ويغادر Staehr الفريق مع ربطه بقوة بـ Falcons، لكنه سيشارك في PGL Bucharest. لا شيء رسمي حتى الآن.",
+   "take_ar": "يطوي Astralis صفحة التشكيلة الدنماركية ويراهن على موهبة شابة مرموقة: رهان رياضي محفوف بالمخاطر لعلامة بُنيت على هويتها الوطنية.",
+   "title_zh": "据HLTV报道，Astralis即将签下Dawy和Anlelele",
+   "body_zh": "据HLTV和Dust2.dk报道，Astralis即将签下Inner Circle的Dawy，以及在新加坡Major上替补jabbi出战的Sashi选手Anlelele。Staehr将离队，传闻将加盟Falcons，但预计仍会代表Astralis出战PGL Bucharest。目前尚未官宣。",
+   "take_zh": "Astralis告别丹麦阵容，押注高评价新秀：对一个以国家身份为招牌的品牌而言，这是一场有风险的竞技赌注。",
+   "moves": [
+    {
+     "p": "Dawy",
+     "from": "Inner Circle",
+     "to": "Astralis",
+     "t": "transfer",
+     "s": "press"
+    },
+    {
+     "p": "Anlelele",
+     "from": "Sashi",
+     "to": "Astralis",
+     "t": "transfer",
+     "s": "press"
+    },
+    {
+     "p": "Staehr",
+     "from": "Astralis",
+     "to": null,
+     "t": "out",
+     "s": "press"
+    }
+   ],
+   "deep": {
+    "facts": [
+     "Selon HLTV et Dust2.dk, les arrivées de Dawy et d’Anlelele chez Astralis sont presque finalisées, sans annonce officielle au 14 décembre.",
+     "Dawy, Ukrainien de 19 ans, joue pour Inner Circle ; il était 3e du classement des espoirs HLTV de novembre après avoir été 1er en septembre et octobre.",
+     "Anlelele, Vietnamien de 26 ans, joue pour Sashi et a remplacé jabbi chez Astralis au PGL Major de Singapour, avec une note moyenne de 0,98.",
+     "Au Major, Astralis est passé 3-1 en Stage 2 avant de finir dernier de la Stage 3.",
+     "Staehr quitte Astralis, annoncé proche de Falcons, mais devrait encore disputer PGL Bucarest avec l’équipe.",
+     "Le roster attendu : phzy, ryu, siuhy, Anlelele et Dawy, avec NEO comme entraîneur ; Astralis est 21e du classement HLTV."
+    ],
+    "ctx": [
+     "Le roster attendu ne compterait plus aucun joueur danois, une rupture pour une organisation dont l’identité s’est construite autour de joueurs danois. Dawy dispute encore DraculaN Season 8 avec Inner Circle avant tout départ."
+    ],
+    "analysis": [
+     "Sportivement, Astralis remplace un pilier par un prospect au fort potentiel et confirme un joueur testé en conditions de Major. Le résultat de Singapour, bon départ puis élimination, montre une équipe capable de rivaliser mais encore fragile.",
+     "Économiquement, un effectif entièrement international élargit le public potentiel mais affaiblit l’ancrage national qui servait d’argument auprès des partenaires danois. Pour Falcons, l’arrivée annoncée de Staehr renforcerait encore un recrutement offensif."
+    ],
+    "watch": [
+     "L’officialisation par Astralis après PGL Bucarest.",
+     "La confirmation de la destination de Staehr chez Falcons."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "According to HLTV and Dust2.dk, Dawy and Anlelele’s moves to Astralis are near-complete, with no official announcement as of December 14.",
+     "Dawy, a 19-year-old Ukrainian, plays for Inner Circle; he was third in HLTV’s November prospects ranking after topping it in September and October.",
+     "Anlelele, a 26-year-old Vietnamese player, plays for Sashi and stood in for jabbi with Astralis at the PGL Singapore Major, averaging a 0.98 rating.",
+     "At the Major, Astralis went 3-1 in Stage 2 before finishing last in Stage 3.",
+     "Staehr is leaving Astralis, heavily linked with Falcons, but is still expected to play PGL Bucharest with the team.",
+     "The expected roster: phzy, ryu, siuhy, Anlelele and Dawy, with NEO as coach; Astralis are ranked 21st by HLTV."
+    ],
+    "ctx": [
+     "The expected roster would have no Danish players, a break for an organization whose identity was built around Danish talent. Dawy is still playing DraculaN Season 8 with Inner Circle before any move."
+    ],
+    "analysis": [
+     "Competitively, Astralis replace a cornerstone with a high-ceiling prospect and lock in a player tested in Major conditions. The Singapore run, a strong start followed by elimination, shows a team able to compete but still fragile.",
+     "Commercially, a fully international roster widens the potential audience but weakens the national roots that were a selling point for Danish partners. For Falcons, landing Staehr would add to an already aggressive recruitment drive."
+    ],
+    "watch": [
+     "Astralis’ official announcement after PGL Bucharest.",
+     "Confirmation of Staehr’s move to Falcons."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "بحسب HLTV وDust2.dk، اقتربت صفقتا انتقال Dawy وAnlelele إلى Astralis من الاكتمال، دون إعلان رسمي حتى 14 ديسمبر.",
+     "Dawy لاعب أوكراني يبلغ 19 عامًا ويلعب لـ Inner Circle، وحلّ ثالثًا في تصنيف المواهب لدى HLTV لشهر نوفمبر بعد تصدره في سبتمبر وأكتوبر.",
+     "Anlelele لاعب فيتنامي يبلغ 26 عامًا ويلعب لـ Sashi، وحلّ بديلًا لـ jabbi مع Astralis في PGL Major سنغافورة بمعدل تقييم 0.98.",
+     "في الـ Major، حقق Astralis نتيجة 3-1 في المرحلة الثانية قبل أن يحل أخيرًا في المرحلة الثالثة.",
+     "يغادر Staehr فريق Astralis مع ربطه بقوة بـ Falcons، لكن يُتوقع أن يشارك مع الفريق في PGL Bucharest.",
+     "التشكيلة المتوقعة: phzy وryu وsiuhy وAnlelele وDawy، مع NEO مدربًا؛ ويحتل Astralis المركز 21 في تصنيف HLTV."
+    ],
+    "ctx": [
+     "لن تضم التشكيلة المتوقعة أي لاعب دنماركي، وهو تحول لمؤسسة بُنيت هويتها حول المواهب الدنماركية. ولا يزال Dawy يشارك مع Inner Circle في DraculaN Season 8 قبل أي انتقال."
+    ],
+    "analysis": [
+     "رياضيًا، يستبدل Astralis ركيزة أساسية بموهبة واعدة ويثبّت لاعبًا خاض اختبار الـ Major. وتُظهر مشاركة سنغافورة، ببدايتها القوية ثم خروجها، فريقًا قادرًا على المنافسة لكنه لا يزال هشًا.",
+     "تجاريًا، توسّع التشكيلة الدولية بالكامل الجمهور المحتمل لكنها تُضعف الارتباط الوطني الذي كان حجة لدى الشركاء الدنماركيين. أما Falcons فسيعزز ضم Staehr سياسة تعاقداتها الهجومية."
+    ],
+    "watch": [
+     "الإعلان الرسمي من Astralis بعد PGL Bucharest.",
+     "تأكيد انتقال Staehr إلى Falcons."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "据HLTV和Dust2.dk报道，Dawy和Anlelele加盟Astralis的交易已接近完成，截至12月14日尚未官宣。",
+     "Dawy是19岁的乌克兰选手，效力于Inner Circle；他在HLTV新秀榜9月和10月排名第一，11月排名第三。",
+     "Anlelele是26岁的越南选手，效力于Sashi，曾在PGL Major新加坡站替补jabbi为Astralis出战，平均Rating为0.98。",
+     "在该Major上，Astralis在第二阶段取得3-1战绩，随后在第三阶段排名垫底。",
+     "Staehr将离开Astralis，传闻将加盟Falcons，但预计仍会随队出战PGL Bucharest。",
+     "预计阵容为phzy、ryu、siuhy、Anlelele和Dawy，教练NEO；Astralis目前在HLTV排名第21。"
+    ],
+    "ctx": [
+     "预计阵容中将不再有丹麦选手，这对一支以丹麦选手为核心建立身份的俱乐部来说是一次转折。Dawy在转会前仍将随Inner Circle参加DraculaN Season 8。"
+    ],
+    "analysis": [
+     "竞技层面，Astralis用一名高潜力新秀取代核心选手，并留下一位经过Major检验的选手。新加坡Major先强后弱的表现说明这支队伍有竞争力，但仍不稳定。",
+     "商业层面，全国际化阵容能扩大潜在受众，却削弱了对丹麦赞助商而言重要的本土属性。对Falcons来说，若签下Staehr，将进一步强化其激进的引援策略。"
+    ],
+    "watch": [
+     "PGL Bucharest之后Astralis的官宣。",
+     "Staehr加盟Falcons的确认。"
     ]
    }
   }
