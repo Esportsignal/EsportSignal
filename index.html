@@ -232,7 +232,12 @@ article.card { display:block; }
 .mv-tag.ext { font-size:.76rem; font-weight:600; color:var(--accent2); }
 .contact-link { background:none; border:none; padding:0; font:inherit; color:var(--accent2); cursor:pointer; text-decoration:underline; }
 @media (max-width:760px) { .tools-bar { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-inline:-1rem; padding-inline:1rem; } .tools-bar::-webkit-scrollbar { display:none; } .tool { flex-shrink:0; } .tr-table th:nth-child(2), .tr-table td:nth-child(2) { display:none; } .tr-table td.nw { white-space:normal; width:6.5rem; } }
-.perma-link { display:block; margin-top:.9rem; font-size:.8rem; color:var(--muted); }
+.perma-btn { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.15rem; margin-top:1.3rem; min-height:64px; padding:.8rem 1.2rem; border-radius:16px; background:var(--accent); color:#fff; text-decoration:none; text-align:center; box-shadow:0 6px 18px rgba(124,110,245,.28); transition:transform .15s, box-shadow .15s; }
+.perma-btn span { font-size:1.08rem; font-weight:700; }
+.perma-btn small { font-size:.8rem; opacity:.88; }
+.perma-btn:hover { transform:translateY(-1px); box-shadow:0 8px 22px rgba(124,110,245,.36); }
+.perma-btn:focus-visible { outline:3px solid var(--accent2); outline-offset:3px; }
+.perma-btn + .source-link { background:transparent; color:var(--accent2); border:1px solid var(--border); }
 .source-url { display:block; font-size:.7rem; color:var(--dim); margin-top:.5rem; word-break:break-all; }
 
 .foot { font-size:.74rem; color:var(--dim); line-height:1.6; margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--border); max-width:72ch; }
@@ -477,7 +482,7 @@ const I18N = {
     theme_dark:'Passer au thème sombre', theme_light:'Passer au thème clair', lang_aria:'Langue',
     updated:d => `Données au ${d}`,
     foot:(a,b) => `Chaque info renvoie vers sa source d’origine (Sheep Esports, éditeurs, presse spécialisée). Les résumés et les encadrés « Notre lecture » sont rédigés par Esport Signal. Archive du ${a} au ${b}.`,
-    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`, perma:'Page de cette info', tool_transfers:'Tableau des transferts', tool_cal:'Ajouter le calendrier à mon agenda', tool_cal_short:'＋ Ajouter à mon agenda', tool_rss:'Alertes RSS', tool_rss_game:g => `Alertes RSS : ${g}`, tr_sub:n => `${n} mouvements suivis depuis janvier 2026, du plus récent au plus ancien.`, mv_off:'Officiel', mv_press:'Selon la presse', mv_rumor:'Rumeur', mv_ext:'Prolongation', mv_out:'Départ', mv_bench:'Mis sur le banc', mv_coach:'Staff', mv_new:'Arrivée', mv_free:'Libre', contact:'Contact & support', contact_title:'Contacter le support', contact_desc:'Une question sur le site ou la newsletter, une erreur à signaler, une demande de partenariat ? Écrivez-nous, nous vous répondrons dès que possible.', contact_soon:'L’adresse de contact sera bientôt disponible.', contact_write:'Écrire au support', col_date:'Date', col_game:'Jeu', col_story:'Info', tr_note:'Cliquez sur une ligne pour lire le résumé et la source.', tr_empty:'Aucun transfert suivi pour ce jeu pour l’instant.',
+    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`, perma:'Lire l’analyse complète', perma_sub:'Faits en détail, contexte et analyse', tool_transfers:'Tableau des transferts', tool_cal:'Ajouter le calendrier à mon agenda', tool_cal_short:'＋ Ajouter à mon agenda', tool_rss:'Alertes RSS', tool_rss_game:g => `Alertes RSS : ${g}`, tr_sub:n => `${n} mouvements suivis depuis janvier 2026, du plus récent au plus ancien.`, mv_off:'Officiel', mv_press:'Selon la presse', mv_rumor:'Rumeur', mv_ext:'Prolongation', mv_out:'Départ', mv_bench:'Mis sur le banc', mv_coach:'Staff', mv_new:'Arrivée', mv_free:'Libre', contact:'Contact & support', contact_title:'Contacter le support', contact_desc:'Une question sur le site ou la newsletter, une erreur à signaler, une demande de partenariat ? Écrivez-nous, nous vous répondrons dès que possible.', contact_soon:'L’adresse de contact sera bientôt disponible.', contact_write:'Écrire au support', col_date:'Date', col_game:'Jeu', col_story:'Info', tr_note:'Cliquez sur une ligne pour lire le résumé et la source.', tr_empty:'Aucun transfert suivi pour ce jeu pour l’instant.',
     more:n => `Afficher plus (${n} restante${n>1?'s':''})`, empty:'Aucune information pour ces filtres sur cette période.',
     see_all:'Voir tout l’historique', count:n => `${n} information${n>1?'s':''}`, sec_count:n => `${n} info${n>1?'s':''}`,
     rm_game:'Retirer le filtre jeu', rm_cat:'Retirer le filtre catégorie', clear_search:'Effacer la recherche',
@@ -503,7 +508,7 @@ const I18N = {
     theme_dark:'Switch to dark theme', theme_light:'Switch to light theme', lang_aria:'Language',
     updated:d => `Data as of ${d}`,
     foot:(a,b) => `Every story links to its original source (Sheep Esports, publishers, specialist press). Summaries and “Our take” notes are written by Esport Signal. Archive from ${a} to ${b}.`,
-    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`, perma:'Page for this story', tool_transfers:'Transfer tracker', tool_cal:'Add the calendar to my agenda', tool_cal_short:'＋ Add to my calendar', tool_rss:'RSS alerts', tool_rss_game:g => `RSS alerts: ${g}`, tr_sub:n => `${n} moves tracked since January 2026, newest first.`, mv_off:'Official', mv_press:'Reported', mv_rumor:'Rumour', mv_ext:'Extension', mv_out:'Departure', mv_bench:'Benched', mv_coach:'Staff', mv_new:'Signing', mv_free:'Free agent', contact:'Contact & support', contact_title:'Contact support', contact_desc:'A question about the site or the newsletter, an error to report, a partnership request? Write to us and we will get back to you as soon as possible.', contact_soon:'Our contact address will be available soon.', contact_write:'Email support', col_date:'Date', col_game:'Game', col_story:'Story', tr_note:'Click a row to read the summary and the source.', tr_empty:'No transfers tracked for this game yet.',
+    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`, perma:'Read the full analysis', perma_sub:'Detailed facts, background and analysis', tool_transfers:'Transfer tracker', tool_cal:'Add the calendar to my agenda', tool_cal_short:'＋ Add to my calendar', tool_rss:'RSS alerts', tool_rss_game:g => `RSS alerts: ${g}`, tr_sub:n => `${n} moves tracked since January 2026, newest first.`, mv_off:'Official', mv_press:'Reported', mv_rumor:'Rumour', mv_ext:'Extension', mv_out:'Departure', mv_bench:'Benched', mv_coach:'Staff', mv_new:'Signing', mv_free:'Free agent', contact:'Contact & support', contact_title:'Contact support', contact_desc:'A question about the site or the newsletter, an error to report, a partnership request? Write to us and we will get back to you as soon as possible.', contact_soon:'Our contact address will be available soon.', contact_write:'Email support', col_date:'Date', col_game:'Game', col_story:'Story', tr_note:'Click a row to read the summary and the source.', tr_empty:'No transfers tracked for this game yet.',
     more:n => `Show more (${n} left)`, empty:'No stories for these filters in this period.',
     see_all:'See the full archive', count:n => `${n} stor${n>1?'ies':'y'}`, sec_count:n => `${n} stor${n>1?'ies':'y'}`,
     rm_game:'Remove game filter', rm_cat:'Remove category filter', clear_search:'Clear search',
@@ -529,7 +534,7 @@ const I18N = {
     theme_dark:'切换到深色主题', theme_light:'切换到浅色主题', lang_aria:'语言',
     updated:d => `数据更新至${d}`,
     foot:(a,b) => `每条资讯都附有原始来源链接（Sheep Esports、游戏厂商、专业媒体）。摘要和“我们的解读”由Esport Signal撰写。资料范围：${a}至${b}。`,
-    source:'来源：', signal:'重磅', take:'我们的解读', read_on:s => `在${s}阅读原文`, perma:'本条资讯页面', tool_transfers:'转会一览', tool_cal:'将赛事日历添加到我的日历', tool_cal_short:'＋ 添加到我的日历', tool_rss:'RSS订阅', tool_rss_game:g => `RSS订阅：${g}`, tr_sub:n => `自2026年1月以来共追踪${n}条人员变动，按时间倒序排列。`, mv_off:'官宣', mv_press:'媒体消息', mv_rumor:'传闻', mv_ext:'续约', mv_out:'离队', mv_bench:'下放替补', mv_coach:'教练组', mv_new:'加盟', mv_free:'自由身', contact:'联系与支持', contact_title:'联系客服', contact_desc:'对网站或电子报有疑问、发现错误或有合作意向？请给我们写信，我们会尽快回复。', contact_soon:'联系邮箱即将公布。', contact_write:'发邮件联系客服', col_date:'日期', col_game:'游戏', col_story:'资讯', tr_note:'点击任意一行查看摘要和来源。', tr_empty:'该游戏暂无转会记录。',
+    source:'来源：', signal:'重磅', take:'我们的解读', read_on:s => `在${s}阅读原文`, perma:'阅读完整分析', perma_sub:'事件详情、背景与深度分析', tool_transfers:'转会一览', tool_cal:'将赛事日历添加到我的日历', tool_cal_short:'＋ 添加到我的日历', tool_rss:'RSS订阅', tool_rss_game:g => `RSS订阅：${g}`, tr_sub:n => `自2026年1月以来共追踪${n}条人员变动，按时间倒序排列。`, mv_off:'官宣', mv_press:'媒体消息', mv_rumor:'传闻', mv_ext:'续约', mv_out:'离队', mv_bench:'下放替补', mv_coach:'教练组', mv_new:'加盟', mv_free:'自由身', contact:'联系与支持', contact_title:'联系客服', contact_desc:'对网站或电子报有疑问、发现错误或有合作意向？请给我们写信，我们会尽快回复。', contact_soon:'联系邮箱即将公布。', contact_write:'发邮件联系客服', col_date:'日期', col_game:'游戏', col_story:'资讯', tr_note:'点击任意一行查看摘要和来源。', tr_empty:'该游戏暂无转会记录。',
     more:n => `显示更多（还有${n}条）`, empty:'该时间段内没有符合筛选条件的资讯。',
     see_all:'查看全部资料', count:n => `${n}条资讯`, sec_count:n => `${n}条`,
     rm_game:'移除游戏筛选', rm_cat:'移除类别筛选', clear_search:'清除搜索',
@@ -556,7 +561,7 @@ const I18N = {
     theme_dark:'التبديل إلى الوضع الداكن', theme_light:'التبديل إلى الوضع الفاتح', lang_aria:'اللغة',
     updated:d => `البيانات حتى ${d}`,
     foot:(a,b) => `كل خبر مرفق برابط مصدره الأصلي (Sheep Esports، الناشرون، الصحافة المتخصصة). الملخصات وفقرات «قراءتنا» من تحرير Esport Signal. الأرشيف من ${a} إلى ${b}.`,
-    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`, perma:'صفحة هذا الخبر', tool_transfers:'جدول الانتقالات', tool_cal:'أضف التقويم إلى مفكرتي', tool_cal_short:'＋ أضف إلى مفكرتي', tool_rss:'تنبيهات RSS', tool_rss_game:g => `تنبيهات RSS: ${g}`, tr_sub:n => `${n} انتقالًا ومستجدًا منذ يناير 2026، من الأحدث إلى الأقدم.`, mv_off:'رسمي', mv_press:'حسب الإعلام', mv_rumor:'شائعة', mv_ext:'تمديد', mv_out:'رحيل', mv_bench:'إلى دكة البدلاء', mv_coach:'الجهاز الفني', mv_new:'انضمام', mv_free:'لاعب حر', contact:'التواصل والدعم', contact_title:'تواصل مع الدعم', contact_desc:'لديك سؤال عن الموقع أو النشرة، أو خطأ تريد الإبلاغ عنه، أو طلب شراكة؟ راسلنا وسنرد عليك في أقرب وقت.', contact_soon:'سيتوفر عنوان التواصل قريبًا.', contact_write:'راسل الدعم', col_date:'التاريخ', col_game:'اللعبة', col_story:'الخبر', tr_note:'اضغط على أي سطر لقراءة الملخص والمصدر.', tr_empty:'لا توجد انتقالات مرصودة لهذه اللعبة حتى الآن.',
+    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`, perma:'اقرأ التحليل الكامل', perma_sub:'الوقائع بالتفصيل والسياق والتحليل', tool_transfers:'جدول الانتقالات', tool_cal:'أضف التقويم إلى مفكرتي', tool_cal_short:'＋ أضف إلى مفكرتي', tool_rss:'تنبيهات RSS', tool_rss_game:g => `تنبيهات RSS: ${g}`, tr_sub:n => `${n} انتقالًا ومستجدًا منذ يناير 2026، من الأحدث إلى الأقدم.`, mv_off:'رسمي', mv_press:'حسب الإعلام', mv_rumor:'شائعة', mv_ext:'تمديد', mv_out:'رحيل', mv_bench:'إلى دكة البدلاء', mv_coach:'الجهاز الفني', mv_new:'انضمام', mv_free:'لاعب حر', contact:'التواصل والدعم', contact_title:'تواصل مع الدعم', contact_desc:'لديك سؤال عن الموقع أو النشرة، أو خطأ تريد الإبلاغ عنه، أو طلب شراكة؟ راسلنا وسنرد عليك في أقرب وقت.', contact_soon:'سيتوفر عنوان التواصل قريبًا.', contact_write:'راسل الدعم', col_date:'التاريخ', col_game:'اللعبة', col_story:'الخبر', tr_note:'اضغط على أي سطر لقراءة الملخص والمصدر.', tr_empty:'لا توجد انتقالات مرصودة لهذه اللعبة حتى الآن.',
     more:n => `عرض المزيد (${n} متبقية)`, empty:'لا توجد أخبار لهذه التصفية في هذه الفترة.',
     see_all:'عرض كل الأرشيف', count:n => `عدد الأخبار: ${n}`, sec_count:n => `${n}`,
     rm_game:'إزالة تصفية اللعبة', rm_cat:'إزالة تصفية الفئة', clear_search:'مسح البحث',
@@ -792,6 +797,13 @@ function renderSidebar() {
     : `<p class="agenda-txt">${t('agenda_empty')}</p>`;
 }
 
+function pagePath(a, l) {
+  if (typeof window.PERMALINK === 'function') return window.PERMALINK(a, l);
+  const b = l === 'fr' ? 'actu' : l + '/news';
+  let sl = String(l === 'fr' ? a.title : (a.title_en || a.title)).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  if (sl.length > 70) { sl = sl.slice(0, 70); const i = sl.lastIndexOf('-'); if (i > 0) sl = sl.slice(0, i); }
+  return SITE_BASE + '/' + b + '/' + a.id + (sl ? '-' + sl : '') + '.html';
+}
 let lastFocus = null;
 function openModal(id, keepFocus) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;
@@ -810,9 +822,9 @@ function openModal(id, keepFocus) {
     <div class="modal-meta">${fmtLong(a.date)} · ${esc(a.source)}</div>
     <div class="modal-body">${esc(L(a,'body'))}</div>
     <div class="modal-take"><strong>${t('take')}</strong>${esc(L(a,'take'))}</div>
+    <a class="perma-btn" href="${esc(pagePath(a, LANG))}" target="${SITE_BASE ? '_blank' : '_self'}" rel="noopener"><span>${esc(t('perma'))}</span><small>${esc(t('perma_sub'))}</small></a>
     <a class="source-link" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(t('read_on')(a.source))} ↗</a>
-    <span class="source-url">${esc(host)}</span>
-    ${typeof window.PERMALINK === 'function' ? `<a class="perma-link" href="${esc(window.PERMALINK(a, LANG))}">${esc(t('perma'))}</a>` : ''}`;
+    <span class="source-url">${esc(host)}</span>`;
   document.getElementById('overlay').classList.add('open');
   if (!keepFocus) document.querySelector('.modal-x').focus();
 }

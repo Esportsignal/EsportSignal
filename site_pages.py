@@ -102,7 +102,7 @@ T = {
         tagline="La veille esport des professionnels", home="Accueil", games="Jeux", teams="Équipes", about="À propos",
         legal="Mentions légales", privacy="Confidentialité", rss="Flux RSS", live="Ouvrir le fil en direct",
         source="Source :", read_on="Lire l’article original sur {s}", take="Notre lecture", signal="Signal fort",
-        related="À lire aussi", count="{n} information{s}", all_games="Tous les jeux", all_teams="Toutes les équipes",
+        related="À lire aussi", d_facts="Les faits en détail", d_ctx="Le contexte", d_an="Notre analyse", d_watch="À surveiller", d_thread="Le fil de l’histoire", count="{n} information{s}", all_games="Tous les jeux", all_teams="Toutes les équipes",
         game_h1="{g} : l’actualité esport", game_title="{g} : actualité esport, résultats et mercato | Esport Signal",
         game_desc="Toute l’actualité esport {g} depuis janvier 2026 : résultats, transferts, business et skins, résumés avec un lien vers chaque source.",
         game_intro="{n} informations depuis janvier 2026, de la plus récente à la plus ancienne. Chaque résumé renvoie vers sa source.",
@@ -127,7 +127,7 @@ T = {
         tagline="Esports intelligence for professionals", home="Home", games="Games", teams="Teams", about="About",
         legal="Legal notice (FR)", privacy="Privacy", rss="RSS feed", live="Open the live feed",
         source="Source:", read_on="Read the original article on {s}", take="Our take", signal="Big story",
-        related="Related stories", count="{n} stor{s}", all_games="All games", all_teams="All teams",
+        related="Related stories", d_facts="The facts in detail", d_ctx="Background", d_an="Our analysis", d_watch="What to watch", d_thread="How the story unfolded", count="{n} stor{s}", all_games="All games", all_teams="All teams",
         game_h1="{g} esports news", game_title="{g} esports news, results and transfers | Esport Signal",
         game_desc="All the {g} esports news since January 2026: results, transfers, business and skins, summarised with a link to every source.",
         game_intro="{n} stories since January 2026, newest first. Every summary links to its source.",
@@ -152,7 +152,7 @@ T = {
         tagline="رصد الرياضات الإلكترونية للمحترفين", home="الرئيسية", games="الألعاب", teams="الفرق", about="من نحن",
         legal="الإشعار القانوني (بالفرنسية)", privacy="الخصوصية (بالإنجليزية)", rss="موجز RSS", live="افتح الموجز المباشر",
         source="المصدر:", read_on="اقرأ المقال الأصلي على {s}", take="قراءتنا", signal="خبر بارز",
-        related="اقرأ أيضًا", count="{n} خبر", all_games="كل الألعاب", all_teams="كل الفرق",
+        related="اقرأ أيضًا", d_facts="الوقائع بالتفصيل", d_ctx="السياق", d_an="تحليلنا", d_watch="ما يجب متابعته", d_thread="تسلسل القصة", count="{n} خبر", all_games="كل الألعاب", all_teams="كل الفرق",
         game_h1="أخبار الرياضات الإلكترونية: {g}", game_title="{g}: أخبار ونتائج وانتقالات | Esport Signal",
         game_desc="كل أخبار الرياضات الإلكترونية الخاصة بـ {g} منذ يناير 2026: النتائج والانتقالات والأعمال، مع رابط لكل مصدر.",
         game_intro="{n} خبرًا منذ يناير 2026، من الأحدث إلى الأقدم. كل ملخص يحيل إلى مصدره.",
@@ -180,7 +180,7 @@ T["zh"] = dict(
     tagline="面向从业者的电竞资讯", home="首页", games="游戏", teams="战队", about="关于我们",
     legal="法律声明（法语）", privacy="隐私政策（英语）", rss="RSS订阅", live="打开实时资讯",
     source="来源：", read_on="在{s}阅读原文", take="我们的解读", signal="重磅",
-    related="相关阅读", count="{n}条资讯", all_games="全部游戏", all_teams="全部战队",
+    related="相关阅读", d_facts="事件详情", d_ctx="背景", d_an="深度分析", d_watch="后续看点", d_thread="事件脉络", count="{n}条资讯", all_games="全部游戏", all_teams="全部战队",
     game_h1="{g}电竞资讯", game_title="{g}电竞资讯、赛果与转会 | Esport Signal",
     game_desc="2026年1月以来{g}的全部电竞资讯：赛果、转会、商业与皮肤，每条摘要均附来源链接。",
     game_intro="自2026年1月以来共{n}条资讯，按时间倒序排列。每条摘要均附有来源链接。",
@@ -247,6 +247,35 @@ def F(a, field, lang):
     if lang == "fr":
         return a[field]
     return a.get(f"{field}_{lang}") or a[field]
+
+
+def deep_get(a, lang):
+    d = a.get("deep" if lang == "fr" else f"deep_{lang}")
+    return d if isinstance(d, dict) else None
+
+
+def deep_html(a, lang, t, take, art_teams, arts):
+    """Sections détaillées de la page d'une info (faits, contexte, analyse, à surveiller, fil)."""
+    d = deep_get(a, lang)
+    out = ""
+    if d and d.get("facts"):
+        out += f'<section class="dsec"><h2>{e(t["d_facts"])}</h2><ul class="facts">' + "".join(f"<li>{e(x)}</li>" for x in d["facts"]) + "</ul></section>"
+    if d and d.get("ctx"):
+        out += f'<section class="dsec"><h2>{e(t["d_ctx"])}</h2>' + "".join(f"<p>{e(x)}</p>" for x in (d["ctx"] if isinstance(d["ctx"], list) else [d["ctx"]])) + "</section>"
+    an = (d or {}).get("analysis") or []
+    out += f'<section class="dsec analysis"><h2>{e(t["d_an"] if an else t["take"])}</h2><p class="take-lead">{e(take)}</p>' + "".join(f"<p>{e(x)}</p>" for x in an) + "</section>"
+    if d and d.get("watch"):
+        out += f'<section class="dsec"><h2>{e(t["d_watch"])}</h2><ul class="watch">' + "".join(f"<li>{e(x)}</li>" for x in d["watch"]) + "</ul></section>"
+    # Fil de l'histoire : autres infos sur la même équipe
+    mine = {s for s, _ in art_teams.get(a["id"], [])}
+    if mine:
+        thread = sorted([x for x in arts if x["id"] != a["id"] and mine & {s for s, _ in art_teams.get(x["id"], [])}],
+                        key=lambda x: (x["date"], x["id"]), reverse=True)[:6]
+        if thread:
+            out += f'<section class="dsec"><h2>{e(t["d_thread"])}</h2><ol class="thread">' + "".join(
+                f'<li><time datetime="{x["date"]}">{fmt_date(x["date"], lang)}</time><a href="/{article_path(x, lang)}">{e(F(x, "title", lang))}</a></li>'
+                for x in thread) + "</ol></section>"
+    return out
 
 
 def article_path(a, lang):
@@ -524,9 +553,9 @@ def build(root, data):
                 f'{cr}<article class="story"><div class="card-meta"><span class="tag tag-{a["cat"]}">{e(CATS[lang][a["cat"]])}</span>'
                 f'<time class="card-date" datetime="{a["date"]}">{fmt_date(a["date"], lang)}</time>'
                 f'<a class="card-game" href="/{game_path(g, lang)}"><span class="dot" style="background:{GAME_COLOR[g]}"></span>{e(GAME_LABEL[lang][g])}</a>{sig}</div>'
-                f'<h1>{e(title)}</h1><p class="story-body">{e(body)}</p>'
-                f'<div class="take"><strong>{e(t["take"])}</strong>{e(take)}</div>'
-                f'<a class="source-btn" href="{e(a["url"])}" rel="noopener nofollow" target="_blank">{e(t["read_on"].format(s=a["source"]))} ↗</a>'
+                f'<h1>{e(title)}</h1><p class="story-body lede">{e(body)}</p>'
+                + deep_html(a, lang, t, take, art_teams, arts)
+                + f'<a class="source-btn" href="{e(a["url"])}" rel="noopener nofollow" target="_blank">{e(t["read_on"].format(s=a["source"]))} ↗</a>'
                 f'{team_links}</article>'
                 + (f'<section class="related"><h2>{e(t["related"])}</h2>{rel}</section>' if rel else ""))
             ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": title[:110],
@@ -949,6 +978,22 @@ a{color:inherit}
 .source-btn:hover{opacity:.9}
 .team-links{margin-top:1.2rem;font-size:.86rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.35rem .7rem;align-items:baseline}
 .team-links a{color:var(--accent2)}
+.lede{font-size:1.12rem;color:var(--text)}
+.dsec{margin-top:1.8rem;max-width:68ch}
+.dsec h2{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;margin-bottom:.6rem}
+.dsec p{font-size:1rem;line-height:1.75;margin-bottom:.8rem}
+.facts,.watch{padding-inline-start:1.2rem;display:grid;gap:.5rem;line-height:1.65}
+.facts li::marker{color:var(--accent2)}
+.watch{list-style:none;padding:0}.watch li{padding:.65rem .9rem;border-radius:12px;background:var(--bg2);border:1px solid var(--border)}
+.analysis{background:rgba(124,110,245,.06);border:1px solid rgba(124,110,245,.2);border-radius:16px;padding:1.1rem 1.25rem .4rem}
+.take-lead{font-weight:600;color:var(--accent2)}
+.thread{list-style:none;padding:0;display:grid;gap:.15rem;border-inline-start:2px solid var(--border);padding-inline-start:1rem}
+.thread li{display:flex;flex-direction:column;gap:.1rem;padding:.4rem 0}
+.thread time{font-size:.78rem;color:var(--muted)}.thread a{color:var(--text);text-decoration:none;font-weight:500}.thread a:hover{color:var(--accent2);text-decoration:underline}
+:root[lang="ar"] .dsec h2{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700}
+:root[lang|="zh"] .dsec h2{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif;font-weight:700}
+:root[lang="ar"] .dsec p,:root[lang|="zh"] .dsec p{line-height:1.9}
+.source-btn{font-size:1rem;padding:.8rem 1.4rem}
 .related{margin-top:2.4rem}.related h2{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:.8rem}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.6rem;margin-bottom:1.6rem}
 .tile{display:flex;align-items:center;gap:.55rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.75rem .9rem;text-decoration:none;box-shadow:var(--shadow)}

@@ -52,6 +52,22 @@ a{color:inherit}
 .source-btn:hover{opacity:.9}
 .team-links{margin-top:1.2rem;font-size:.86rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.35rem .7rem;align-items:baseline}
 .team-links a{color:var(--accent2)}
+.lede{font-size:1.12rem;color:var(--text)}
+.dsec{margin-top:1.8rem;max-width:68ch}
+.dsec h2{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;margin-bottom:.6rem}
+.dsec p{font-size:1rem;line-height:1.75;margin-bottom:.8rem}
+.facts,.watch{padding-inline-start:1.2rem;display:grid;gap:.5rem;line-height:1.65}
+.facts li::marker{color:var(--accent2)}
+.watch{list-style:none;padding:0}.watch li{padding:.65rem .9rem;border-radius:12px;background:var(--bg2);border:1px solid var(--border)}
+.analysis{background:rgba(124,110,245,.06);border:1px solid rgba(124,110,245,.2);border-radius:16px;padding:1.1rem 1.25rem .4rem}
+.take-lead{font-weight:600;color:var(--accent2)}
+.thread{list-style:none;padding:0;display:grid;gap:.15rem;border-inline-start:2px solid var(--border);padding-inline-start:1rem}
+.thread li{display:flex;flex-direction:column;gap:.1rem;padding:.4rem 0}
+.thread time{font-size:.78rem;color:var(--muted)}.thread a{color:var(--text);text-decoration:none;font-weight:500}.thread a:hover{color:var(--accent2);text-decoration:underline}
+:root[lang="ar"] .dsec h2{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700}
+:root[lang|="zh"] .dsec h2{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif;font-weight:700}
+:root[lang="ar"] .dsec p,:root[lang|="zh"] .dsec p{line-height:1.9}
+.source-btn{font-size:1rem;padding:.8rem 1.4rem}
 .related{margin-top:2.4rem}.related h2{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:.8rem}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.6rem;margin-bottom:1.6rem}
 .tile{display:flex;align-items:center;gap:.55rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.75rem .9rem;text-decoration:none;box-shadow:var(--shadow)}
