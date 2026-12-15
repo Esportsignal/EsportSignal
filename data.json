@@ -4893,7 +4893,7 @@
      "In the Swiss stage, KC beat Anyone’s Legend (LPL first seed), lost to LYON and Bilibili Gaming, then won two decisive Bo3s 2-0 against CTBC Flying Oyster and Movistar KOI.",
      "After G2’s elimination by Hanwha Life, KC was the last European club standing. In the quarter-final it lost the first two games (23-7 and 20-9 in kills), won the third and dropped the fourth.",
      "Peyz (T1) finished the series at 35 kills and 3 deaths. For KC, Kyeahoo posted a 7.09 KDA in the Swiss stage and Caliste an average of 755 damage per minute.",
-     "According to Media365, KC is the second French organisation to reach the Worlds main stage, after Against All Authority, finalists in 2011."
+     "According to Media365, KC is the second French organisation to reach the Worlds knockout stage, after Against All Authority, finalists in 2011."
     ],
     "ctx": [
      "KC had beaten T1 3-0 at MSI in late June and then in a Bo3 at the Esports World Cup in Paris, before losing the final to Dplus KIA. In Bo5s, it took only one game in seven from T1 this season."
@@ -4913,7 +4913,7 @@
      "في المرحلة السويسرية تغلبت KC على Anyone’s Legend (أول LPL)، وخسرت أمام LYON وBilibili Gaming، ثم فازت في مباراتين حاسمتين 2-0 على CTBC Flying Oyster وMovistar KOI.",
      "بعد إقصاء G2 على يد Hanwha Life، أصبحت KC آخر نادٍ أوروبي في البطولة. وفي ربع النهائي خسرت المباراتين الأوليين (23-7 و20-9 في القتلات)، وفازت بالثالثة ثم خسرت الرابعة.",
      "أنهى Peyz (T1) السلسلة بـ35 قتلة مقابل 3 موتات. ومن جهة KC، سجّل Kyeahoo معدل KDA بلغ 7.09 في المرحلة السويسرية، وCaliste بمعدل 755 ضررًا في الدقيقة.",
-     "بحسب Media365، تُعد KC ثاني منظمة فرنسية تبلغ المرحلة النهائية من Worlds بعد Against All Authority، وصيف 2011."
+     "بحسب Media365، تُعد KC ثاني منظمة فرنسية تبلغ الأدوار الإقصائية في Worlds بعد Against All Authority، وصيف 2011."
     ],
     "ctx": [
      "كانت KC قد تغلبت على T1 بنتيجة 3-0 في MSI أواخر يونيو، ثم في سلسلة من ثلاث مباريات في كأس العالم للرياضات الإلكترونية بباريس، قبل أن تخسر النهائي أمام Dplus KIA. أما في سلاسل الخمس مباريات، فلم تنتزع من T1 سوى مباراة واحدة من سبع هذا الموسم."
@@ -4933,7 +4933,7 @@
      "瑞士轮中，KC击败LPL头号种子Anyone’s Legend，负于LYON和Bilibili Gaming，随后在两场生死BO3中分别以2比0击败CTBC Flying Oyster和Movistar KOI。",
      "G2被韩华生命淘汰后，KC成为最后一支欧洲队伍。八强赛中KC先丢两局（击杀比23比7、20比9），扳回第三局，第四局再负。",
      "T1的Peyz整个系列赛35杀3死。KC方面，Kyeahoo瑞士轮KDA达7.09，Caliste分均伤害755。",
-     "据Media365报道，KC是继2011年亚军Against All Authority之后第二个进入全球总决赛正赛阶段的法国俱乐部。"
+     "据Media365报道，KC是继2011年亚军Against All Authority之后第二个进入全球总决赛淘汰赛阶段的法国俱乐部。"
     ],
     "ctx": [
      "KC曾在6月底的MSI上3比0击败T1，又在巴黎电竞世界杯BO3中战胜T1，随后在决赛负于Dplus KIA。本赛季BO5对阵T1时，KC七局只赢一局。"
@@ -8021,7 +8021,87 @@
    "take_ar": "من الفعاليات القليلة خارج الموسم التي تجمع T1 بأندية أوروبية.",
    "title_zh": "Red Bull League of Its Own将于12月5日在巴塞罗那举行，T1、G2、KC和KOI参赛",
    "body_zh": "这是第四届赛事，也是首次在西班牙举办，将在Olímpic Arena Badalona进行一天的比赛。",
-   "take_zh": "这是少数让T1与欧洲俱乐部同场的休赛期赛事之一。"
+   "take_zh": "这是少数让T1与欧洲俱乐部同场的休赛期赛事之一。",
+   "deep": {
+    "facts": [
+     "La quatrième édition de la Red Bull League of Its Own aura lieu le samedi 5 décembre 2026 à l’Olímpic Arena Badalona, près de Barcelone, sur une seule journée.",
+     "C’est la première fois que l’événement se tient en Espagne : les éditions précédentes ont eu lieu en Allemagne et en France (Paris en 2024), puis à Munich en 2025, au SAP Garden de 10 000 places.",
+     "Quatre équipes participent : T1, G2 Esports, la Karmine Corp et Movistar KOI, toutes qualifiées pour les Worlds 2026. Contrairement aux éditions précédentes, aucune équipe de deuxième division n’est invitée.",
+     "Les billets sont en vente sur le site de Red Bull. Le format n’a pas encore été détaillé à l’annonce.",
+     "Les streamers Caedrel, Ibai, Kameto, NoWay et Baiano coanimeront l’événement depuis la salle."
+    ],
+    "ctx": [
+     "Créée en 2023, la League of Its Own mise sur des affiches inédites et un ton festif. En 2025, T1 avait affronté toutes les équipes sauf la KC."
+    ],
+    "analysis": [
+     "Réunir T1 et trois des plus grands clubs européens sans enjeu sportif est un pur produit de marque : Red Bull capte l’audience de l’intersaison, la période la plus creuse du calendrier, avec des créateurs de contenu qui démultiplient la portée.",
+     "Le choix de Barcelone s’explique par la base de fans de Movistar KOI et la force des streamers espagnols comme Ibai. Pour les sponsors, ce type d’événement offre une exposition internationale à moindre risque que les compétitions officielles."
+    ],
+    "watch": [
+     "Le format détaillé et les affiches de la journée.",
+     "L’audience cumulée avec les co-streams."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The fourth Red Bull League of Its Own will take place on Saturday 5 December 2026 at the Olímpic Arena Badalona near Barcelona, over a single day.",
+     "It is the event’s first time in Spain: previous editions were held in Germany and France (Paris in 2024), then in Munich in 2025 at the 10,000-seat SAP Garden.",
+     "Four teams take part: T1, G2 Esports, Karmine Corp and Movistar KOI, all qualified for Worlds 2026. Unlike previous editions, no tier-two team is invited.",
+     "Tickets are on sale on Red Bull’s website. The format had not been detailed at the announcement.",
+     "Streamers Caedrel, Ibai, Kameto, NoWay and Baiano will co-stream the event from the arena."
+    ],
+    "ctx": [
+     "Launched in 2023, League of Its Own relies on unusual match-ups and a festive tone. In 2025, T1 played every team except KC."
+    ],
+    "analysis": [
+     "Bringing T1 and three of Europe’s biggest clubs together with nothing at stake is a pure brand product: Red Bull captures off-season attention, the quietest period of the calendar, with creators multiplying its reach.",
+     "Barcelona makes sense given Movistar KOI’s fanbase and the strength of Spanish streamers like Ibai. For sponsors, such events offer international exposure at lower risk than official competitions."
+    ],
+    "watch": [
+     "The detailed format and match-ups.",
+     "Total viewership including co-streams."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تُقام النسخة الرابعة من Red Bull League of Its Own يوم السبت 5 ديسمبر 2026 في Olímpic Arena Badalona قرب برشلونة، على مدى يوم واحد.",
+     "إنها أول مرة يُقام فيها الحدث في إسبانيا: أُقيمت النسخ السابقة في ألمانيا وفرنسا (باريس 2024)، ثم في ميونيخ عام 2025 في SAP Garden التي تتسع لـ10,000 متفرج.",
+     "تشارك أربعة فرق: T1 وG2 Esports وKarmine Corp وMovistar KOI، وجميعها متأهلة إلى Worlds 2026. وعلى عكس النسخ السابقة، لا يُدعى أي فريق من الدرجة الثانية.",
+     "التذاكر معروضة على موقع Red Bull، ولم تُكشف الصيغة عند الإعلان.",
+     "سيشارك صناع المحتوى Caedrel وIbai وKameto وNoWay وBaiano في البث من الصالة."
+    ],
+    "ctx": [
+     "انطلقت League of Its Own في 2023 وتعتمد على مواجهات غير معتادة وأجواء احتفالية. وفي 2025 واجه T1 كل الفرق ما عدا KC."
+    ],
+    "analysis": [
+     "جمع T1 وثلاثة من أكبر الأندية الأوروبية دون رهان رياضي منتج تسويقي خالص: تستقطب Red Bull اهتمام فترة التوقف، الأكثر ركودًا في الروزنامة، مع صناع محتوى يضاعفون الانتشار.",
+     "يُفسَّر اختيار برشلونة بقاعدة جماهير Movistar KOI وقوة صناع المحتوى الإسبان مثل Ibai. وبالنسبة للرعاة، توفر هذه الأحداث ظهورًا دوليًا بمخاطر أقل من المسابقات الرسمية."
+    ],
+    "watch": [
+     "الصيغة التفصيلية ومواجهات اليوم.",
+     "إجمالي المشاهدة مع البث المشترك."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "第四届Red Bull League of Its Own将于2026年12月5日（周六）在巴塞罗那附近的Olímpic Arena Badalona举行，为期一天。",
+     "这是该活动首次落地西班牙：此前在德国和法国（2024年巴黎）举办，2025年则在慕尼黑可容纳1万人的SAP Garden举行。",
+     "四支队伍参赛：T1、G2 Esports、Karmine Corp和Movistar KOI，均已晋级2026全球总决赛。与以往不同，本届不邀请次级联赛队伍。",
+     "门票已在红牛官网发售，宣布时尚未公布赛制。",
+     "主播Caedrel、Ibai、Kameto、NoWay和Baiano将在现场联合直播。"
+    ],
+    "ctx": [
+     "League of Its Own创办于2023年，主打平时难得一见的对阵和轻松氛围。2025年，T1与除KC外的所有队伍都交了手。"
+    ],
+    "analysis": [
+     "让T1与三家欧洲豪门在无竞技压力下同台，是纯粹的品牌产品：红牛借助内容创作者扩大声量，抓住了赛历最冷清的休赛期关注度。",
+     "选址巴塞罗那，源于Movistar KOI的粉丝基础和Ibai等西班牙主播的影响力。对赞助商而言，这类活动以比正式赛事更低的风险获得国际曝光。"
+    ],
+    "watch": [
+     "具体赛制与当天对阵。",
+     "包括联合直播在内的总收视。"
+    ]
+   }
   },
   {
    "date": "2026-09-20",
@@ -8043,7 +8123,87 @@
    "take_ar": "أربعة ألقاب LEC متتالية لـ G2: الفارق مع بقية أوروبا يتسع، ما يفسر تعاقدات KC الطموحة لعام 2027.",
    "title_zh": "G2 3-0击败Movistar KOI，包揽2026年LEC全部三个冠军",
    "body_zh": "在尼斯，G2赢得夏季赛和第20个欧洲冠军。继LEC Versus和春季赛之后，它包揽了整个赛季。G2、KOI和KC代表LEC出征全球总决赛。",
-   "take_zh": "G2连续四次夺得LEC冠军：与欧洲其他队伍的差距进一步拉大，这也解释了KC在2027年的激进引援。"
+   "take_zh": "G2连续四次夺得LEC冠军：与欧洲其他队伍的差距进一步拉大，这也解释了KC在2027年的激进引援。",
+   "deep": {
+    "facts": [
+     "Le 20 septembre à Nice, G2 a battu Movistar KOI 3-0 en finale du Summer Split de LEC.",
+     "Labrov est élu MVP de la finale, pour la première fois. C’est le premier titre de Perkz comme entraîneur principal de G2, lui qui avait gagné huit titres régionaux et le MSI 2019 comme joueur.",
+     "G2 remporte ainsi les trois titres LEC de 2026 (Versus, Spring et Summer). C’est son 20e titre régional depuis 2016, en 24 finales disputées : un record dans l’histoire de la LEC.",
+     "Caps gagne son 18e titre, le plus grand nombre pour un joueur dans la région.",
+     "Pour les Worlds 2026, G2 est première tête de série européenne, Movistar KOI deuxième et la Karmine Corp troisième."
+    ],
+    "ctx": [
+     "À l’international en 2026, G2 avait fini 2e du First Stand et 4e du MSI. L’équipe a ensuite été éliminée en phase suisse des Worlds, ce qui a déclenché une refonte presque totale de l’effectif."
+    ],
+    "analysis": [
+     "La domination de G2 en Europe est totale, mais l’écart avec les meilleures équipes asiatiques reste visible : c’est tout le paradoxe d’un club qui gagne tout dans sa région sans convertir à l’international.",
+     "Pour les concurrents, cette suprématie explique les recrutements agressifs de l’intersaison, à commencer par la KC qui a fait venir SkewMond, le jungler de G2. Pour la LEC, une hiérarchie trop figée est un risque d’audience."
+    ],
+    "watch": [
+     "Les résultats de G2 aux Worlds 2026.",
+     "L’effet de la refonte de G2 sur l’équilibre de la LEC 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 20 September in Nice, G2 beat Movistar KOI 3-0 in the LEC Summer Split final.",
+     "Labrov was named Finals MVP for the first time. It is Perkz’s first title as G2 head coach, after eight regional titles and MSI 2019 as a player.",
+     "G2 thus wins all three LEC titles of 2026 (Versus, Spring and Summer). It is its 20th regional title since 2016 from 24 finals: a record in LEC history.",
+     "Caps wins his 18th title, the most for any player in the region.",
+     "For Worlds 2026, G2 is Europe’s first seed, Movistar KOI second and Karmine Corp third."
+    ],
+    "ctx": [
+     "Internationally in 2026, G2 finished second at First Stand and fourth at MSI. The team then went out in the Worlds Swiss stage, triggering an almost complete roster overhaul."
+    ],
+    "analysis": [
+     "G2’s dominance in Europe is total, but the gap to the best Asian teams remains visible: the paradox of a club that wins everything at home without converting internationally.",
+     "For rivals, this supremacy explains the aggressive off-season moves, starting with KC signing G2’s jungler SkewMond. For the LEC, an overly fixed pecking order is an audience risk."
+    ],
+    "watch": [
+     "G2’s results at Worlds 2026.",
+     "How G2’s overhaul affects the balance of LEC 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 20 سبتمبر في نيس، تغلّب G2 على Movistar KOI بنتيجة 3-0 في نهائي Summer Split في LEC.",
+     "اختير Labrov أفضل لاعب في النهائي لأول مرة. وهو أول لقب لـPerkz كمدرب رئيسي لـG2، بعد أن فاز كلاعب بثمانية ألقاب إقليمية وبـMSI 2019.",
+     "يحرز G2 بذلك ألقاب LEC الثلاثة في 2026 (Versus وSpring وSummer). وهو لقبه الإقليمي العشرون منذ 2016 من 24 نهائيًا، وهو رقم قياسي في تاريخ LEC.",
+     "يحرز Caps لقبه الثامن عشر، وهو الأكبر للاعب في المنطقة.",
+     "في Worlds 2026 يحمل G2 التصنيف الأول أوروبيًا، وMovistar KOI الثاني، وKarmine Corp الثالث."
+    ],
+    "ctx": [
+     "دوليًا في 2026، حلّ G2 ثانيًا في First Stand ورابعًا في MSI. ثم خرج من المرحلة السويسرية في Worlds، ما أدى إلى إعادة بناء شبه كاملة للتشكيلة."
+    ],
+    "analysis": [
+     "هيمنة G2 في أوروبا كاملة، لكن الفجوة مع أفضل الفرق الآسيوية ما زالت واضحة: هذه مفارقة نادٍ يفوز بكل شيء في منطقته دون أن يترجم ذلك دوليًا.",
+     "بالنسبة للمنافسين، تفسّر هذه الهيمنة الصفقات الجريئة خلال فترة التوقف، بدءًا بتعاقد KC مع لاعب غابة G2 ‏SkewMond. أما بالنسبة لـLEC، فإن تراتبية جامدة تمثل خطرًا على الجماهيرية."
+    ],
+    "watch": [
+     "نتائج G2 في Worlds 2026.",
+     "أثر إعادة بناء G2 على توازن LEC 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "9月20日在尼斯，G2在LEC夏季赛决赛中3比0击败Movistar KOI。",
+     "Labrov首次当选决赛MVP。这是Perkz担任G2主教练后的首个冠军，他作为选手曾获得八个赛区冠军和2019年MSI冠军。",
+     "G2由此包揽2026年LEC全部三个冠军（Versus、春季赛和夏季赛）。这是G2自2016年以来24次进决赛拿到的第20个赛区冠军，创LEC历史纪录。",
+     "Caps拿下个人第18个冠军，为赛区选手之最。",
+     "2026全球总决赛中，G2为欧洲一号种子，Movistar KOI为二号种子，Karmine Corp为三号种子。"
+    ],
+    "ctx": [
+     "2026年国际赛上，G2在First Stand获得亚军、在MSI获得第四。随后G2在全球总决赛瑞士轮出局，引发了几乎全面的阵容重组。"
+    ],
+    "analysis": [
+     "G2在欧洲完全统治，但与亚洲顶级队伍的差距依然明显：这是一家在本赛区包揽一切、却难以在国际赛兑现的俱乐部的矛盾。",
+     "这种统治也解释了对手在休赛期的激进引援，首先是KC签下G2打野SkewMond。对LEC而言，格局过于固化会带来收视风险。"
+    ],
+    "watch": [
+     "G2在2026全球总决赛的成绩。",
+     "G2重组对2027年LEC格局的影响。"
+    ]
+   }
   },
   {
    "date": "2026-09-19",
@@ -8065,7 +8225,87 @@
    "take_ar": "انتهاء التجربة بعد موسم واحد رغم ارتفاع المشاهدات، والدرجة الثانية الأوروبية تفقد واجهتها.",
    "title_zh": "LEC Versus在2027年不会回归",
    "body_zh": "LEC负责人Artem Bykov在尼斯接受Sheep Esports采访时确认，联赛将恢复经典的10队赛制，明年不计划纳入ERL队伍。",
-   "take_zh": "尽管收视有所增长，这一实验仅持续一个赛季。欧洲二级联赛失去了展示舞台。"
+   "take_zh": "尽管收视有所增长，这一实验仅持续一个赛季。欧洲二级联赛失去了展示舞台。",
+   "deep": {
+    "facts": [
+     "Interrogé par Sheep Esports le 19 septembre lors des finales du Summer à Nice, le commissaire de la LEC Artem Bykov a confirmé que la LEC Versus ne reviendrait pas en 2027.",
+     "La ligue revient à son format classique à dix équipes pour l’hiver. Aucune nouvelle intégration d’équipes d’ERL n’est prévue l’an prochain.",
+     "Riot préfère laisser des organisateurs tiers monter des compétitions mêlant équipes de LEC et d’ERL, en citant le World Star Challengers Invitational.",
+     "La LEC Versus, qui remplaçait le Winter Split en 2026, avait intégré deux équipes d’ERL, Karmine Corp Blue et Los Ratones ; G2 a remporté sa seule édition.",
+     "Bykov a aussi abordé la baisse de l’audience moyenne du Summer par rapport à 2025, en l’expliquant notamment par un nombre de jours de diffusion plus élevé qui dilue les pics."
+    ],
+    "ctx": [
+     "La LEC reprendra le 15 janvier 2027 avec un calendrier serré, des semaines de compétition sur cinq jours et des « Roadtrips » dans plusieurs villes européennes."
+    ],
+    "analysis": [
+     "Mettre fin à l’expérience après une seule saison prive les équipes d’ERL d’une vitrine directe face aux meilleures équipes européennes, qui avait révélé l’attrait d’équipes comme Los Ratones.",
+     "Riot privilégie la stabilité du produit LEC et de ses partenaires. Les clubs d’ERL devront compter sur des tournois tiers pour exister à ce niveau, avec des revenus moins garantis."
+    ],
+    "watch": [
+     "Le format définitif du LEC Winter 2027.",
+     "L’émergence de compétitions tierces entre LEC et ERL."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Speaking to Sheep Esports on 19 September at the Summer finals in Nice, LEC commissioner Artem Bykov confirmed LEC Versus will not return in 2027.",
+     "The league goes back to its classic ten-team format for winter. No new integration of ERL teams is planned next year.",
+     "Riot prefers to let third-party organisers run competitions mixing LEC and ERL teams, citing the World Star Challengers Invitational.",
+     "LEC Versus, which replaced the Winter Split in 2026, included two ERL teams, Karmine Corp Blue and Los Ratones; G2 won its only edition.",
+     "Bykov also addressed the drop in Summer average viewership versus 2025, partly explaining it by more broadcast days diluting peaks."
+    ],
+    "ctx": [
+     "The LEC returns on 15 January 2027 with a tight schedule, five-day competition weeks and “Roadtrips” to several European cities."
+    ],
+    "analysis": [
+     "Ending the experiment after one season removes a direct showcase for ERL teams against Europe’s best, one that had revealed the appeal of teams like Los Ratones.",
+     "Riot is prioritising the stability of the LEC product and its partners. ERL clubs will need third-party events to exist at that level, with less guaranteed revenue."
+    ],
+    "watch": [
+     "The final LEC Winter 2027 format.",
+     "The emergence of third-party LEC–ERL competitions."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في حديث مع Sheep Esports يوم 19 سبتمبر خلال نهائيات Summer في نيس، أكد مفوض LEC أرتيم بيكوف أن LEC Versus لن تعود في 2027.",
+     "يعود الدوري إلى صيغته الكلاسيكية بعشرة فرق في الشتاء، ولا يُخطط لدمج جديد لفرق ERL في العام المقبل.",
+     "تفضّل Riot ترك منظمين مستقلين ينظمون مسابقات تجمع فرق LEC وERL، مستشهدة بـWorld Star Challengers Invitational.",
+     "ضمّت LEC Versus، التي حلّت محل Winter Split في 2026، فريقين من ERL هما Karmine Corp Blue وLos Ratones، وفاز G2 بنسختها الوحيدة.",
+     "تطرق بيكوف أيضًا إلى تراجع متوسط مشاهدة Summer مقارنة بـ2025، مفسرًا ذلك جزئيًا بزيادة أيام البث التي تخفف أثر الذروات."
+    ],
+    "ctx": [
+     "تعود LEC في 15 يناير 2027 بجدول مزدحم وأسابيع منافسة من خمسة أيام و«رحلات» إلى عدة مدن أوروبية."
+    ],
+    "analysis": [
+     "إنهاء التجربة بعد موسم واحد يحرم فرق ERL من واجهة مباشرة أمام أفضل فرق أوروبا، وهي واجهة كشفت جاذبية فرق مثل Los Ratones.",
+     "تفضّل Riot استقرار منتج LEC وشركائه. وسيتعين على أندية ERL الاعتماد على بطولات مستقلة للحضور على هذا المستوى بعائدات أقل ضمانًا."
+    ],
+    "watch": [
+     "الصيغة النهائية لـLEC Winter 2027.",
+     "ظهور مسابقات مستقلة تجمع LEC وERL."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "9月19日在尼斯夏季赛总决赛期间，LEC联赛主席Artem Bykov接受Sheep Esports采访时确认，LEC Versus不会在2027年回归。",
+     "冬季将恢复传统的十队赛制，明年也不计划再次引入ERL队伍。",
+     "Riot更希望由第三方主办方举办LEC与ERL队伍同台的赛事，并以World Star Challengers Invitational为例。",
+     "2026年取代冬季赛的LEC Versus曾引入两支ERL队伍——Karmine Corp Blue和Los Ratones，唯一一届由G2夺冠。",
+     "Bykov还谈到夏季赛平均收视低于2025年，部分原因是直播天数增加，稀释了峰值。"
+    ],
+    "ctx": [
+     "LEC将于2027年1月15日回归，赛程紧凑，每个比赛周持续五天，并将前往多个欧洲城市举办“巡回赛”。"
+    ],
+    "analysis": [
+     "仅一季就结束试验，让ERL队伍失去了直接对阵欧洲顶级队伍的舞台，而这个舞台曾让Los Ratones等队伍大放异彩。",
+     "Riot优先考虑LEC产品及合作伙伴的稳定。ERL俱乐部要想在这一层级露面，只能依靠第三方赛事，收入保障也更少。"
+    ],
+    "watch": [
+     "2027年LEC冬季赛的最终赛制。",
+     "LEC与ERL之间第三方赛事的出现。"
+    ]
+   }
   },
   {
    "date": "2026-09-19",
@@ -8087,7 +8327,87 @@
    "take_ar": "سيلعب هذا الثنائي في الفريق نفسه عام 2027 مع Gentle Mates.",
    "title_zh": "首届2v2世界锦标赛：Atow和zen 4-3击败Falcons双胞胎",
    "body_zh": "作为唯一由两家不同俱乐部选手组成的组合，Atow和zen赢得火箭联盟史上首届2v2世界锦标赛，每人获得5万美元。",
-   "take_zh": "这对组合2027年将在Gentle Mates成为队友。"
+   "take_zh": "这对组合2027年将在Gentle Mates成为队友。",
+   "deep": {
+    "facts": [
+     "Atow et zen ont remporté le premier Mondial 2v2 de l’histoire de Rocket League, le cinquième jour des Mondiaux RLCS 2026 à Fort Worth, en battant 4-3 en finale les jumeaux de Team Falcons, Rw9 et Kiileerrz.",
+     "Les deux Français étaient le seul duo composé de joueurs de deux clubs différents (la Karmine Corp pour Atow, Vitality pour zen). Ils touchent 50 000 $ chacun.",
+     "Les demi-finales se sont jouées le 17 septembre et la finale le 19 septembre, avec quatre équipes.",
+     "zen devient le premier joueur sacré dans deux modes de jeu, après son titre en 3v3 avec Vitality en 2022-23. Avant le tournoi, il était devenu le premier joueur à dépasser 2 900 puis 3 000 MMR en classé 2v2.",
+     "En 3v3, zen avait été éliminé entre la 9e et la 12e place avec Vitality lors de ce même Mondial."
+    ],
+    "ctx": [
+     "Le Mondial 2v2 a été ajouté au programme des Mondiaux RLCS en 2026, aux côtés du 1v1 et du 3v3 principal."
+    ],
+    "analysis": [
+     "Ce titre a valeur de test grandeur nature : quelques semaines plus tard, Atow et zen se retrouvent dans la même équipe chez Gentle Mates, avec Vatira. Leur complémentarité, déjà prouvée au plus haut niveau, rend le projet crédible.",
+     "Pour Psyonix, ajouter des formats 1v1 et 2v2 multiplie les histoires et les titres individuels pendant les Mondiaux, ce qui enrichit le contenu pour les diffuseurs et les sponsors."
+    ],
+    "watch": [
+     "Les résultats d’Atow, zen et Vatira chez Gentle Mates.",
+     "Le maintien du Mondial 2v2 en 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Atow and zen won Rocket League’s first ever 2v2 Worlds on day five of the RLCS 2026 World Championship in Fort Worth, beating Team Falcons twins Rw9 and Kiileerrz 4-3 in the final.",
+     "The two Frenchmen were the only duo made up of players from two different clubs (Karmine Corp for Atow, Vitality for zen). They earn $50,000 each.",
+     "The semi-finals were played on 17 September and the final on 19 September, with four teams.",
+     "zen becomes the first player crowned in two game modes, after his 3v3 title with Vitality in 2022-23. Before the event, he became the first player to pass 2,900 and then 3,000 MMR in 2v2 ranked.",
+     "In 3v3, zen had gone out 9th–12th with Vitality at the same Worlds."
+    ],
+    "ctx": [
+     "The 2v2 Worlds were added to the RLCS World Championship programme in 2026, alongside 1v1 and the main 3v3 event."
+    ],
+    "analysis": [
+     "This title was a full-scale trial: weeks later Atow and zen were teammates at Gentle Mates, alongside Vatira. Their chemistry, proven at the top level, made the project credible.",
+     "For Psyonix, adding 1v1 and 2v2 formats multiplies storylines and individual titles at Worlds, enriching content for broadcasters and sponsors."
+    ],
+    "watch": [
+     "Results for Atow, zen and Vatira at Gentle Mates.",
+     "Whether the 2v2 Worlds continue in 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "فاز Atow وzen بأول بطولة عالم 2v2 في تاريخ Rocket League، في اليوم الخامس من بطولة العالم RLCS 2026 في فورت وورث، بعد التغلب في النهائي 4-3 على توأمَي Team Falcons ‏Rw9 وKiileerrz.",
+     "كان الفرنسيان الثنائي الوحيد المكوّن من لاعبين من ناديين مختلفين (Karmine Corp لـAtow وVitality لـzen)، ويحصل كل منهما على 50,000 دولار.",
+     "أُقيم نصف النهائي في 17 سبتمبر والنهائي في 19 سبتمبر بمشاركة أربعة فرق.",
+     "أصبح zen أول لاعب يتوّج في نمطين، بعد لقبه في 3v3 مع Vitality موسم 2022-23. وقبل البطولة أصبح أول لاعب يتجاوز 2,900 ثم 3,000 نقطة MMR في تصنيف 2v2.",
+     "في 3v3 خرج zen مع Vitality بين المركزين التاسع والثاني عشر في البطولة نفسها."
+    ],
+    "ctx": [
+     "أُضيفت بطولة العالم 2v2 إلى برنامج بطولة العالم RLCS في 2026، إلى جانب 1v1 والبطولة الرئيسية 3v3."
+    ],
+    "analysis": [
+     "كان هذا اللقب اختبارًا بالحجم الكامل: بعد أسابيع أصبح Atow وzen زميلين في Gentle Mates مع Vatira. وانسجامهما المثبت على أعلى مستوى يمنح المشروع مصداقية.",
+     "بالنسبة لـPsyonix، تضاعف إضافة نمطَي 1v1 و2v2 القصص والألقاب الفردية خلال بطولة العالم، ما يثري المحتوى للمذيعين والرعاة."
+    ],
+    "watch": [
+     "نتائج Atow وzen وVatira مع Gentle Mates.",
+     "استمرار بطولة العالم 2v2 في 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "在沃斯堡举行的RLCS 2026世界锦标赛第五天，Atow和zen在决赛中以4比3击败Team Falcons的双胞胎Rw9和Kiileerrz，夺得火箭联盟史上首届2v2世界冠军。",
+     "两位法国选手是唯一一对来自不同俱乐部的组合（Atow属Karmine Corp，zen属Vitality），每人获得5万美元。",
+     "半决赛于9月17日进行，决赛于9月19日进行，共四支队伍参赛。",
+     "继2022-23赛季随Vitality夺得3v3世界冠军后，zen成为首位在两种模式中夺冠的选手。赛前他还成为首位在2v2排位中突破2900、继而突破3000 MMR的选手。",
+     "在同届3v3赛事中，zen随Vitality获得第9至12名。"
+    ],
+    "ctx": [
+     "2v2世界赛于2026年加入RLCS世界锦标赛，与1v1和主赛事3v3并列。"
+    ],
+    "analysis": [
+     "这一冠军堪称实战检验：几周后Atow和zen与Vatira一起成为Gentle Mates队友。两人在最高水平上证明的默契让这个项目更具说服力。",
+     "对Psyonix而言，增加1v1和2v2让世界赛期间的故事线和个人荣誉成倍增加，为转播方和赞助商提供了更丰富的内容。"
+    ],
+    "watch": [
+     "Atow、zen和Vatira在Gentle Mates的成绩。",
+     "2v2世界赛是否会在2027年保留。"
+    ]
+   }
   },
   {
    "date": "2026-09-19",
@@ -8109,7 +8429,87 @@
    "take_ar": "KC متأهلة أصلًا إلى بطولة العالم، لكن هذه الخسارة 3-0 على أرضها تثير الشكوك.",
    "title_zh": "LEC夏季赛：Movistar KOI在尼斯3-0击败KC",
    "body_zh": "在败者组决赛中，KOI在法国观众面前没让KC赢下一局。Caliste当选夏季赛MVP。",
-   "take_zh": "KC虽已获得全球总决赛资格，但这场主场0-3令人担忧。"
+   "take_zh": "KC虽已获得全球总决赛资格，但这场主场0-3令人担忧。",
+   "deep": {
+    "facts": [
+     "À Nice, Movistar KOI a battu la Karmine Corp 3-0 en finale du loser bracket du Summer de LEC, devant un public français qui a sifflé l’équipe espagnole.",
+     "La première manche a été la plus disputée, lancée par un coup de pied de Lee Sin d’Elyoya ; dans la deuxième, l’ADC de KOI a fini à 16/1/2 sur Caitlyn ; la troisième a été une domination de KOI.",
+     "Elyoya, jungler de KOI, a été désigné joueur du match pour ses parties sur Lee Sin et Qiyana.",
+     "Avec ce succès, KOI se qualifie pour la finale contre G2 et pour la phase principale des Worlds 2026 ; la KC devra passer par le Play-In.",
+     "La KC avait fini la saison régulière invaincue et avait été à une manche du titre en Winter comme en Spring ; KOI a été sa bête noire toute l’année."
+    ],
+    "ctx": [
+     "Le lendemain, G2 a battu KOI 3-0 en finale, comme en 2025, pour son troisième titre de l’année. Caliste a été élu MVP du Summer Split."
+    ],
+    "analysis": [
+     "Perdre 3-0 à domicile, devant son public, après une saison régulière parfaite, révèle une difficulté en séries à élimination face à un adversaire bien préparé : c’est la troisième fois de l’année que la KC échoue tout près d’un titre.",
+     "Sportivement, le passage par le Play-In a finalement servi la KC, qui a atteint les quarts de finale des Worlds. Mais ce revers a pesé sur les choix de l’intersaison, avec le recrutement de SkewMond."
+    ],
+    "watch": [
+     "Le Play-In des Worlds pour la KC à Los Angeles.",
+     "La finale G2 – KOI du lendemain."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "In Nice, Movistar KOI beat Karmine Corp 3-0 in the LEC Summer lower-bracket final, in front of a French crowd that booed the Spanish side.",
+     "Game one was the closest, opened up by an Elyoya Lee Sin kick; in game two KOI’s ADC finished 16/1/2 on Caitlyn; game three was a KOI stomp.",
+     "KOI jungler Elyoya was named player of the match for his Lee Sin and Qiyana games.",
+     "With the win, KOI reached the final against G2 and the Worlds 2026 main event; KC had to go through the Play-In.",
+     "KC had gone unbeaten in the regular split and came within one game of the title in both Winter and Spring; KOI was its bogey team all year."
+    ],
+    "ctx": [
+     "The next day, G2 beat KOI 3-0 in the final, as in 2025, for its third title of the year. Caliste was named Summer Split MVP."
+    ],
+    "analysis": [
+     "Losing 3-0 at home after a perfect regular season reveals a problem in elimination series against a well-prepared opponent: the third time this year KC fell just short of a title.",
+     "In sporting terms, the Play-In route eventually served KC, which reached the Worlds quarter-finals. But the setback weighed on off-season choices, including signing SkewMond."
+    ],
+    "watch": [
+     "KC’s Worlds Play-In in Los Angeles.",
+     "The G2–KOI final the next day."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في نيس تغلّب Movistar KOI على Karmine Corp بنتيجة 3-0 في نهائي الجهة السفلى من Summer في LEC، أمام جمهور فرنسي استهجن الفريق الإسباني.",
+     "كانت المباراة الأولى الأكثر تقاربًا وحسمتها ركلة Lee Sin من Elyoya، وفي الثانية أنهى لاعب المسار السفلي في KOI بنتيجة 16/1/2 بشخصية Caitlyn، والثالثة كانت سحقًا لـKOI.",
+     "اختير لاعب الغابة في KOI ‏Elyoya أفضل لاعب في المواجهة بفضل أدائه بـLee Sin وQiyana.",
+     "بهذا الفوز تأهل KOI إلى النهائي أمام G2 وإلى المرحلة الرئيسية من Worlds 2026، فيما اضطرت KC إلى المرور بـPlay-In.",
+     "كانت KC قد أنهت الموسم المنتظم دون هزيمة واقتربت بمباراة واحدة من اللقب في Winter وSpring، وكان KOI عقدتها طوال العام."
+    ],
+    "ctx": [
+     "في اليوم التالي تغلّب G2 على KOI بنتيجة 3-0 في النهائي، كما في 2025، محرزًا لقبه الثالث في العام. واختير Caliste أفضل لاعب في Summer Split."
+    ],
+    "analysis": [
+     "الخسارة 3-0 على أرضها بعد موسم منتظم مثالي تكشف صعوبة في السلاسل الإقصائية أمام خصم محضّر جيدًا: إنها المرة الثالثة هذا العام التي تقترب فيها KC من لقب دون أن تحرزه.",
+     "رياضيًا، خدم المرور بـPlay-In فريق KC في النهاية إذ بلغ ربع نهائي Worlds. لكن هذه الانتكاسة أثّرت في خيارات فترة التوقف، ومنها التعاقد مع SkewMond."
+    ],
+    "watch": [
+     "Play-In الخاص بـKC في Worlds بلوس أنجلوس.",
+     "نهائي G2 وKOI في اليوم التالي."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "在尼斯，Movistar KOI在LEC夏季赛败者组决赛中3比0击败Karmine Corp，现场法国观众对这支西班牙队伍报以嘘声。",
+     "第一局最为胶着，Elyoya的李青一记回旋踢打开局面；第二局KOI的ADC用凯特琳打出16/1/2；第三局KOI完全碾压。",
+     "KOI打野Elyoya凭借李青和奇亚娜的表现当选本场最佳。",
+     "取胜后KOI晋级决赛对阵G2，并锁定2026全球总决赛正赛资格；KC则需参加入围赛。",
+     "KC常规赛保持不败，在冬季赛和春季赛都与冠军仅一局之遥；KOI则是KC全年的克星。"
+    ],
+    "ctx": [
+     "次日，G2在决赛中3比0击败KOI（与2025年如出一辙），拿下年内第三冠。Caliste当选夏季赛MVP。"
+    ],
+    "analysis": [
+     "常规赛全胜后在主场0比3落败，暴露了KC在淘汰赛中面对准备充分对手时的短板：这是KC今年第三次与冠军擦肩而过。",
+     "竞技上，走入围赛之路最终帮助KC打进全球总决赛八强。但这次失利影响了休赛期的决策，包括签下SkewMond。"
+    ],
+    "watch": [
+     "KC在洛杉矶的全球总决赛入围赛。",
+     "次日的G2对KOI决赛。"
+    ]
+   }
   },
   {
    "date": "2026-09-18",
@@ -8131,7 +8531,87 @@
    "take_ar": "موسم كبير لـ nass الذي توصّل Vitality إلى اتفاق معه لعام 2027.",
    "title_zh": "1v1世界锦标赛：nass（Gentle Mates）击败卫冕冠军Nwpo",
    "body_zh": "这位摩洛哥选手以4-2赢得决赛和5万美元。他还曾随Gentle Mates赢得3v3波士顿Major。",
-   "take_zh": "nass迎来丰收赛季，Vitality已与他就2027年达成协议。"
+   "take_zh": "nass迎来丰收赛季，Vitality已与他就2027年达成协议。",
+   "deep": {
+    "facts": [
+     "Le Marocain Nassim « nass » Bali (Gentle Mates) a battu 4-2 en finale du Mondial 1v1 de Rocket League le tenant du titre Hisham « Nwpo » Alqadi (Twisted Minds), et touche 50 000 $.",
+     "Il jouait son premier tournoi 1v1 en LAN. Il s’était qualifié en gagnant le tournoi européen, avec une finale 4-3 contre zen, puis avait battu le Brésilien diaz 4-2 en demi-finale.",
+     "La dotation du Mondial 1v1 a presque doublé pour atteindre 85 000 $, chacun des quatre participants (nass, diaz, kv1 et Nwpo) recevant au moins 10 000 $.",
+     "Nwpo, 19 ans, avait été le premier champion du monde 1v1 la saison précédente, en battant le Français Mawkzy 4-1.",
+     "Le même jour, nass avait aussi gagné avec Gentle Mates (Oski et Archie) contre Man City Esports en playoffs du 3v3."
+    ],
+    "ctx": [
+     "nass avait remporté le Major de Boston en 3v3 avec Gentle Mates en février 2026. Quelques semaines après ce titre, il s’est engagé avec Vitality pour 2027."
+    ],
+    "analysis": [
+     "Gagner un titre mondial dès sa première LAN en 1v1 confirme le niveau mécanique exceptionnel de nass, déjà vainqueur d’un Major par équipe. C’est un profil rare, capable de briller dans les deux formats.",
+     "Pour Vitality, qui a recruté nass pour 2027, c’est un joueur à forte valeur médiatique. Le 1v1 offre aussi aux joueurs une visibilité individuelle utile pour négocier leurs contrats."
+    ],
+    "watch": [
+     "Les débuts de nass chez Vitality en 2027.",
+     "Le format du Mondial 1v1 l’an prochain."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Morocco’s Nassim “nass” Bali (Gentle Mates) beat defending champion Hisham “Nwpo” Alqadi (Twisted Minds) 4-2 in the Rocket League 1v1 Worlds final, earning $50,000.",
+     "It was his first 1v1 event on a LAN stage. He qualified by winning the European event with a 4-3 final over zen, then beat Brazil’s diaz 4-2 in the semi-final.",
+     "The 1v1 Worlds prize pool almost doubled to $85,000, with each of the four players (nass, diaz, kv1 and Nwpo) guaranteed at least $10,000.",
+     "Nwpo, 19, had been the first 1v1 world champion the previous season, beating France’s Mawkzy 4-1.",
+     "The same day, nass also won with Gentle Mates (Oski and Archie) against Man City Esports in the 3v3 playoffs."
+    ],
+    "ctx": [
+     "nass had won the Boston Major in 3v3 with Gentle Mates in February 2026. Weeks after this title, he agreed terms with Vitality for 2027."
+    ],
+    "analysis": [
+     "Winning a world title at his first 1v1 LAN confirms nass’s exceptional mechanics, already a team Major winner. It is a rare profile able to shine in both formats.",
+     "For Vitality, which signed nass for 2027, he is a high-profile player. 1v1 also gives players individual visibility that helps in contract talks."
+    ],
+    "watch": [
+     "nass’s Vitality debut in 2027.",
+     "Next year’s 1v1 Worlds format."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب المغربي نسيم «nass» بالي (Gentle Mates) على حامل اللقب هشام «Nwpo» القاضي (Twisted Minds) بنتيجة 4-2 في نهائي بطولة العالم 1v1 في Rocket League، وحصل على 50,000 دولار.",
+     "كانت هذه أول بطولة 1v1 حضورية له. وتأهل بفوزه بالبطولة الأوروبية بنهائي 4-3 على zen، ثم تغلب على البرازيلي diaz بنتيجة 4-2 في نصف النهائي.",
+     "تضاعفت جوائز بطولة العالم 1v1 تقريبًا لتبلغ 85,000 دولار، مع ضمان 10,000 دولار على الأقل لكل من المشاركين الأربعة (nass وdiaz وkv1 وNwpo).",
+     "كان Nwpo (19 عامًا) أول بطل للعالم في 1v1 الموسم الماضي بعد فوزه على الفرنسي Mawkzy بنتيجة 4-1.",
+     "في اليوم نفسه فاز nass أيضًا مع Gentle Mates (Oski وArchie) على Man City Esports في الأدوار الإقصائية لـ3v3."
+    ],
+    "ctx": [
+     "كان nass قد فاز بماجور بوسطن في 3v3 مع Gentle Mates في فبراير 2026. وبعد أسابيع من هذا اللقب اتفق مع Vitality لعام 2027."
+    ],
+    "analysis": [
+     "الفوز بلقب عالمي في أول بطولة 1v1 حضورية يؤكد المهارات الاستثنائية لـnass، الفائز أصلًا بماجور جماعي. إنه لاعب نادر قادر على التألق في الصيغتين.",
+     "بالنسبة لـVitality الذي تعاقد معه لعام 2027، يمثل nass قيمة إعلامية عالية. كما يمنح نمط 1v1 اللاعبين ظهورًا فرديًا مفيدًا في مفاوضات العقود."
+    ],
+    "watch": [
+     "ظهور nass الأول مع Vitality في 2027.",
+     "صيغة بطولة العالم 1v1 في العام المقبل."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "摩洛哥选手Nassim“nass”Bali（Gentle Mates）在火箭联盟1v1世界赛决赛中以4比2击败卫冕冠军Hisham“Nwpo”Alqadi（Twisted Minds），获得5万美元。",
+     "这是他首次参加1v1线下赛。他在欧洲区决赛中4比3击败zen获得资格，半决赛又以4比2战胜巴西选手diaz。",
+     "1v1世界赛奖金几乎翻倍至8.5万美元，四名参赛者（nass、diaz、kv1和Nwpo）每人保底1万美元。",
+     "19岁的Nwpo上赛季以4比1击败法国选手Mawkzy，成为首位1v1世界冠军。",
+     "同一天，nass还与Gentle Mates队友Oski和Archie在3v3季后赛中击败Man City Esports。"
+    ],
+    "ctx": [
+     "nass曾于2026年2月随Gentle Mates夺得波士顿Major 3v3冠军。夺得此冠几周后，他与Vitality就2027年达成协议。"
+    ],
+    "analysis": [
+     "首次1v1线下赛就夺得世界冠军，证明了这位团队Major冠军出众的操作水平。他是两种赛制都能出彩的罕见选手。",
+     "对签下nass的Vitality来说，他具有很高的话题价值。1v1赛事也让选手获得个人曝光，有助于合同谈判。"
+    ],
+    "watch": [
+     "nass在2027年的Vitality首秀。",
+     "明年1v1世界赛的赛制。"
+    ]
+   }
   },
   {
    "id": 178,
@@ -8153,7 +8633,87 @@
    "take_ar": "ميدالية برونزية لفرنسا ونهائي قياسي في المشاهدات: نظام المنتخبات يبقى منتجًا ناجحًا لـ Blizzard.",
    "title_zh": "守望先锋世界杯：韩国击败沙特，法国获得第三",
    "body_zh": "在阿纳海姆的BlizzCon上，韩国在决赛中4-1击败沙特阿拉伯，第四次夺冠，也是2018年以来的首冠。法国在半决赛中将韩国拖入第五张地图，随后以3-1击败瑞典获得季军。",
-   "take_zh": "法国获得铜牌，决赛创下收视纪录：国家队赛事依然是暴雪的优质产品。"
+   "take_zh": "法国获得铜牌，决赛创下收视纪录：国家队赛事依然是暴雪的优质产品。",
+   "deep": {
+    "facts": [
+     "La finale de la Coupe du monde Overwatch 2026 s’est jouée le dimanche 13 septembre : la Corée du Sud bat l’Arabie saoudite 4-1.",
+     "En demi-finales, la Corée a battu la France 3-2 et l’Arabie saoudite a balayé la Suède 3-0. La France prend la 3e place en battant la Suède 3-1.",
+     "En quarts de finale, la Corée avait battu les États-Unis 3-0, la France l’Australie 3-0 et l’Arabie saoudite l’Espagne 3-1.",
+     "Kim « Simple » Ji-sung est élu MVP.",
+     "La Corée gagne son quatrième titre après 2016, 2017 et 2018 ; avec cinq médailles, c’est le pays le plus titré de l’histoire de la compétition."
+    ],
+    "ctx": [
+     "La Coupe du monde Overwatch, interrompue après 2019, a été relancée par Blizzard ces dernières années. L’édition 2026 a eu lieu pendant la BlizzCon à Anaheim."
+    ],
+    "analysis": [
+     "La finale de l’Arabie saoudite confirme l’essor de ce pays dans l’esport, porté par les investissements publics et l’Esports World Cup. Pour Blizzard, une affiche Corée-Arabie saoudite élargit l’audience au Moyen-Orient.",
+     "Le bronze de la France, après avoir poussé les Coréens jusqu’à la cinquième carte, est un résultat de premier plan pour la scène française d’Overwatch, souvent moins exposée que celles de LoL ou Valorant."
+    ],
+    "watch": [
+     "L’édition 2027 de la Coupe du monde Overwatch.",
+     "La place des joueurs français dans l’OWCS 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The 2026 Overwatch World Cup final was played on Sunday 13 September: South Korea beat Saudi Arabia 4-1.",
+     "In the semi-finals, Korea beat France 3-2 and Saudi Arabia swept Sweden 3-0. France took third place by beating Sweden 3-1.",
+     "In the quarter-finals, Korea beat the United States 3-0, France beat Australia 3-0 and Saudi Arabia beat Spain 3-1.",
+     "Kim “Simple” Ji-sung was named MVP.",
+     "Korea wins its fourth title after 2016, 2017 and 2018; with five medals, it is the most successful nation in the competition’s history."
+    ],
+    "ctx": [
+     "The Overwatch World Cup, halted after 2019, has been revived by Blizzard in recent years. The 2026 edition took place during BlizzCon in Anaheim."
+    ],
+    "analysis": [
+     "Saudi Arabia’s run to the final confirms the country’s rise in esports, driven by public investment and the Esports World Cup. For Blizzard, a Korea–Saudi Arabia final broadens its audience in the Middle East.",
+     "France’s bronze, after taking Korea to a fifth map, is a top result for the French Overwatch scene, often less exposed than LoL or Valorant."
+    ],
+    "watch": [
+     "The 2027 Overwatch World Cup.",
+     "French players’ place in OWCS 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم نهائي كأس العالم لـOverwatch 2026 يوم الأحد 13 سبتمبر، وفازت كوريا الجنوبية على السعودية 4-1.",
+     "في نصف النهائي تغلبت كوريا على فرنسا 3-2، واكتسحت السعودية السويد 3-0. وحلّت فرنسا ثالثة بفوزها على السويد 3-1.",
+     "في ربع النهائي تغلبت كوريا على الولايات المتحدة 3-0، وفرنسا على أستراليا 3-0، والسعودية على إسبانيا 3-1.",
+     "اختير كيم «Simple» جي-سونغ أفضل لاعب.",
+     "تحرز كوريا لقبها الرابع بعد 2016 و2017 و2018، وبخمس ميداليات هي الدولة الأكثر تتويجًا في تاريخ المسابقة."
+    ],
+    "ctx": [
+     "توقفت كأس العالم لـOverwatch بعد 2019، ثم أعادت Blizzard إطلاقها في السنوات الأخيرة. وأُقيمت نسخة 2026 خلال BlizzCon في أناهايم."
+    ],
+    "analysis": [
+     "يؤكد بلوغ السعودية النهائي صعودها في الرياضات الإلكترونية، المدعوم بالاستثمار العام وكأس العالم للرياضات الإلكترونية. وبالنسبة لـBlizzard، يوسّع نهائي كوريا والسعودية جمهورها في الشرق الأوسط.",
+     "تُعد برونزية فرنسا، بعد أن جرّت كوريا إلى الخريطة الخامسة، نتيجة بارزة للمشهد الفرنسي في Overwatch الأقل ظهورًا عادةً من LoL أو Valorant."
+    ],
+    "watch": [
+     "نسخة 2027 من كأس العالم لـOverwatch.",
+     "مكانة اللاعبين الفرنسيين في OWCS 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年守望先锋世界杯决赛于9月13日（周日）进行：韩国以4比1击败沙特阿拉伯。",
+     "半决赛中，韩国3比2击败法国，沙特3比0横扫瑞典。法国在季军赛中3比1战胜瑞典。",
+     "八强赛中，韩国3比0胜美国，法国3比0胜澳大利亚，沙特3比1胜西班牙。",
+     "Kim“Simple”Ji-sung当选MVP。",
+     "继2016、2017、2018年后，韩国第四次夺冠；凭借五枚奖牌，成为赛事史上最成功的国家。"
+    ],
+    "ctx": [
+     "守望先锋世界杯在2019年后停办，近年由暴雪重启。2026年赛事在阿纳海姆暴雪嘉年华期间举行。"
+    ],
+    "analysis": [
+     "沙特打进决赛，印证了该国在公共投资和电竞世界杯推动下的电竞崛起。对暴雪而言，韩国对沙特的决赛扩大了其在中东的受众。",
+     "法国将韩国拖入第五图后拿下铜牌，对通常不如英雄联盟和无畏契约受关注的法国守望先锋圈来说是一项重要成绩。"
+    ],
+    "watch": [
+     "2027年守望先锋世界杯。",
+     "法国选手在2027年OWCS中的位置。"
+    ]
+   }
   },
   {
    "date": "2026-09-13",
@@ -8175,7 +8735,83 @@
    "take_ar": "إدراج UFA في الحلبة الرسمية يعزز مكانة فرنسا في مشهد ألعاب القتال.",
    "title_zh": "法国UFA 2026：NoahTheProdigy获得Capcom Cup 13资格",
    "body_zh": "这位效力Twisted Minds的美国选手赢得Ultimate Fighting Arena的街头霸王6项目冠军，该站今年新加入Capcom Pro Tour Premier赛事，他也因此获得Capcom Cup 13的参赛资格。",
-   "take_zh": "UFA加入官方巡回赛，提升了法国在格斗游戏领域的地位。"
+   "take_zh": "UFA加入官方巡回赛，提升了法国在格斗游戏领域的地位。",
+   "deep": {
+    "facts": [
+     "L’Américain NoahTheProdigy (Twisted Minds), 23 ans, a remporté le tournoi Street Fighter 6 de l’UFA 2026, les 12 et 13 septembre.",
+     "L’UFA est une étape Premier du Capcom Pro Tour 2026, qui compte huit tournois de ce niveau dans la saison.",
+     "Sa victoire le qualifie pour la Capcom Cup 13.",
+     "La Capcom Cup 13 se tiendra en mars 2027 au Ryogoku Kokugikan de Tokyo, avec 48 joueurs qualifiés via le Capcom Pro Tour : les vainqueurs des étapes Premier et les huit premiers du classement aux points."
+    ],
+    "ctx": [
+     "L’Ultimate Fighting Arena est le plus grand rendez-vous français des jeux de combat. Son intégration au circuit officiel de Capcom en fait une étape qualificative internationale, au même titre qu’Evo France à Nice en octobre."
+    ],
+    "analysis": [
+     "Avec l’UFA et Evo France, la France accueille deux étapes Premier en un mois : une reconnaissance de son public et de ses organisateurs, et une opportunité pour les marques locales d’accéder à un circuit mondial.",
+     "La victoire d’un joueur de Twisted Minds illustre aussi l’investissement des structures saoudiennes dans les jeux de combat, longtemps portés par des joueurs indépendants."
+    ],
+    "watch": [
+     "La Capcom Cup 13 à Tokyo en mars 2027.",
+     "La reconduction de l’UFA dans le Capcom Pro Tour 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "American NoahTheProdigy (Twisted Minds), 23, won the Street Fighter 6 tournament at UFA 2026 on 12–13 September.",
+     "UFA is a Premier stop of the 2026 Capcom Pro Tour, which has eight events of that level in the season.",
+     "The win qualifies him for Capcom Cup 13.",
+     "Capcom Cup 13 will be held in March 2027 at Tokyo’s Ryogoku Kokugikan, with 48 players qualified through the Capcom Pro Tour: Premier winners and the top eight in season points."
+    ],
+    "ctx": [
+     "Ultimate Fighting Arena is France’s biggest fighting-game event. Joining Capcom’s official circuit makes it an international qualifier, like Evo France in Nice in October."
+    ],
+    "analysis": [
+     "With UFA and Evo France, France hosts two Premier stops in a month: recognition of its audience and organisers, and a chance for local brands to tap into a global circuit.",
+     "A Twisted Minds player winning also shows Saudi organisations investing in fighting games, long driven by independent players."
+    ],
+    "watch": [
+     "Capcom Cup 13 in Tokyo in March 2027.",
+     "Whether UFA stays on the 2027 Capcom Pro Tour."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "فاز الأمريكي NoahTheProdigy (Twisted Minds)، 23 عامًا، ببطولة Street Fighter 6 في UFA 2026 يومي 12 و13 سبتمبر.",
+     "تُعد UFA محطة Premier في Capcom Pro Tour 2026، الذي يضم ثماني بطولات من هذا المستوى في الموسم.",
+     "يؤهله الفوز إلى Capcom Cup 13.",
+     "تُقام Capcom Cup 13 في مارس 2027 في Ryogoku Kokugikan بطوكيو بمشاركة 48 لاعبًا متأهلًا عبر Capcom Pro Tour: الفائزون بمحطات Premier والثمانية الأوائل في ترتيب النقاط."
+    ],
+    "ctx": [
+     "Ultimate Fighting Arena أكبر حدث فرنسي لألعاب القتال، وإدراجها في الدائرة الرسمية لـCapcom يجعلها محطة تأهيل دولية، على غرار Evo France في نيس في أكتوبر."
+    ],
+    "analysis": [
+     "مع UFA وEvo France تستضيف فرنسا محطتين من فئة Premier خلال شهر: اعتراف بجمهورها ومنظميها، وفرصة للعلامات المحلية للوصول إلى دائرة عالمية.",
+     "يُظهر فوز لاعب من Twisted Minds أيضًا استثمار المنظمات السعودية في ألعاب القتال، التي طالما اعتمدت على لاعبين مستقلين."
+    ],
+    "watch": [
+     "Capcom Cup 13 في طوكيو في مارس 2027.",
+     "استمرار UFA في Capcom Pro Tour 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "23岁的美国选手NoahTheProdigy（Twisted Minds）在9月12日至13日的UFA 2026上夺得《街头霸王6》冠军。",
+     "UFA是2026年卡普空职业巡回赛的Premier级别赛事，本赛季共有八站该级别赛事。",
+     "这一冠军让他获得Capcom Cup 13参赛资格。",
+     "Capcom Cup 13将于2027年3月在东京两国国技馆举行，48名选手通过卡普空职业巡回赛晋级：包括各Premier赛事冠军和赛季积分榜前八。"
+    ],
+    "ctx": [
+     "Ultimate Fighting Arena是法国最大的格斗游戏赛事。加入卡普空官方巡回赛后，它与10月在尼斯举行的Evo France一样，成为国际资格赛。"
+    ],
+    "analysis": [
+     "UFA加上Evo France，法国一个月内承办两站Premier赛事：这是对其观众和主办方的认可，也让本地品牌有机会接触全球赛事。",
+     "Twisted Minds选手夺冠，也体现了沙特俱乐部对格斗游戏的投入，而这一领域长期依靠独立选手支撑。"
+    ],
+    "watch": [
+     "2027年3月在东京举行的Capcom Cup 13。",
+     "UFA是否继续留在2027年卡普空职业巡回赛中。"
+    ]
+   }
   },
   {
    "date": "2026-09-13",
@@ -8197,7 +8833,87 @@
    "take_ar": "ثاني لقب كبير لـ Legacy هذا العام. للمتابعة: اعترفت FISSURE في نوفمبر بتأخر دفع الجوائز.",
    "title_zh": "FISSURE Playground：Legacy在中国3-0横扫G2",
    "body_zh": "Legacy赢得在苏州举行、奖金100万美元的FISSURE赛事。G2在决赛中一张地图未赢。",
-   "take_zh": "Legacy年度第二个大赛冠军。值得注意的是，FISSURE在11月承认奖金发放存在延迟。"
+   "take_zh": "Legacy年度第二个大赛冠军。值得注意的是，FISSURE在11月承认奖金发放存在延迟。",
+   "deep": {
+    "facts": [
+     "Le 13 septembre à Suzhou, en Chine, Legacy a battu G2 3-0 en finale du FISSURE Playground #3 : Ancient 13-9, Mirage 13-10 et Dust2 13-4.",
+     "Le Brésilien Bruno « latto » Rebelatto est élu MVP, avec 69 éliminations sur la finale.",
+     "Selon Strafe, G2 avait éliminé FURIA et BetBoom en playoffs. C’était sa première finale depuis 370 jours.",
+     "Legacy signe son troisième trophée en environ un an, et le troisième en Chine, après les CS Asia Championships 2026 (3-1 contre Falcons) et la BetBoom RUSH B! Summit 2026.",
+     "Legacy avait aussi fini 3e de l’Esports World Cup 2026. L’AWPer try (Santino Rigal) a récemment rejoint l’équipe."
+    ],
+    "ctx": [
+     "Le dernier titre de G2 remontait à la BLAST Open Fall 2025, gagnée contre Vitality le 7 septembre 2025. FISSURE a reconnu en novembre des dettes de cash prize sur des tournois CS2 et Dota 2, et ce tournoi en Chine a aidé à en rembourser une partie."
+    ],
+    "analysis": [
+     "Legacy confirme sa progression parmi les équipes de deuxième rang capables de gagner des tournois à un million de dollars, avec une réussite particulière en Chine.",
+     "Pour les équipes, ce titre rappelle l’enjeu financier des tournois tiers : la valeur d’un cash prize dépend aussi de la solidité de l’organisateur, comme l’a montré l’affaire FISSURE quelques semaines plus tard."
+    ],
+    "watch": [
+     "Le versement effectif des gains de ce tournoi.",
+     "Les résultats de Legacy au Major de Singapour."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 13 September in Suzhou, China, Legacy beat G2 3-0 in the FISSURE Playground #3 final: Ancient 13-9, Mirage 13-10 and Dust2 13-4.",
+     "Brazil’s Bruno “latto” Rebelatto was named MVP with 69 kills in the final.",
+     "According to Strafe, G2 had knocked out FURIA and BetBoom in the playoffs. It was its first final in 370 days.",
+     "Legacy wins its third trophy in about a year, and third in China, after CS Asia Championships 2026 (3-1 over Falcons) and BetBoom RUSH B! Summit 2026.",
+     "Legacy had also finished third at the 2026 Esports World Cup. AWPer try (Santino Rigal) recently joined the team."
+    ],
+    "ctx": [
+     "G2’s last title was BLAST Open Fall 2025, won against Vitality on 7 September 2025. In November FISSURE acknowledged prize-money debts from CS2 and Dota 2 events, and this tournament in China helped repay part of them."
+    ],
+    "analysis": [
+     "Legacy confirms its rise among second-tier teams able to win $1 million events, with particular success in China.",
+     "For teams, the title is a reminder of the financial stakes of third-party events: the value of prize money also depends on the organiser’s solidity, as the FISSURE affair showed weeks later."
+    ],
+    "watch": [
+     "Actual payment of this event’s winnings.",
+     "Legacy’s results at the Singapore Major."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 13 سبتمبر في سوتشو بالصين، تغلّب Legacy على G2 بنتيجة 3-0 في نهائي FISSURE Playground #3: ‏Ancient 13-9، وMirage 13-10، وDust2 13-4.",
+     "اختير البرازيلي برونو «latto» ريبيلاتو أفضل لاعب بـ69 قتلة في النهائي.",
+     "بحسب Strafe، أقصى G2 فريقي FURIA وBetBoom في الأدوار الإقصائية، وكان هذا أول نهائي له منذ 370 يومًا.",
+     "يحرز Legacy ثالث لقب له خلال نحو عام، والثالث في الصين، بعد CS Asia Championships 2026 (3-1 على Falcons) وBetBoom RUSH B! Summit 2026.",
+     "حلّ Legacy أيضًا ثالثًا في كأس العالم للرياضات الإلكترونية 2026، وانضم إليه مؤخرًا القناص try (سانتينو ريغال)."
+    ],
+    "ctx": [
+     "كان آخر لقب لـG2 هو BLAST Open Fall 2025 الذي فاز به على Vitality في 7 سبتمبر 2025. واعترفت FISSURE في نوفمبر بديون جوائز في بطولات CS2 وDota 2، وساعدت هذه البطولة في الصين على سداد جزء منها."
+    ],
+    "analysis": [
+     "يؤكد Legacy صعوده بين فرق الصف الثاني القادرة على الفوز ببطولات بمليون دولار، مع نجاح لافت في الصين.",
+     "بالنسبة للفرق، يذكّر هذا اللقب بالرهان المالي للبطولات المستقلة: فقيمة الجائزة تتوقف أيضًا على متانة المنظم، كما أظهرت قضية FISSURE بعد أسابيع."
+    ],
+    "watch": [
+     "الدفع الفعلي لجوائز هذه البطولة.",
+     "نتائج Legacy في ماجور سنغافورة."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "9月13日在中国苏州，Legacy在FISSURE Playground #3决赛中3比0击败G2：Ancient 13比9、Mirage 13比10、Dust2 13比4。",
+     "巴西选手Bruno“latto”Rebelatto以决赛69杀当选MVP。",
+     "据Strafe报道，G2在季后赛淘汰了FURIA和BetBoom，这是其370天来首次进入决赛。",
+     "Legacy约一年内第三次夺冠，三座奖杯均在中国获得，此前分别是CS Asia Championships 2026（3比1胜Falcons）和BetBoom RUSH B! Summit 2026。",
+     "Legacy还在2026年电竞世界杯获得第三名，狙击手try（Santino Rigal）刚刚加盟。"
+    ],
+    "ctx": [
+     "G2上一个冠军是2025年9月7日击败Vitality夺得的BLAST Open Fall 2025。FISSURE于11月承认拖欠CS2和Dota 2赛事奖金，而此次中国赛事帮助其偿还了部分欠款。"
+    ],
+    "analysis": [
+     "Legacy巩固了其作为能赢得百万美元赛事的二线强队的地位，在中国的战绩尤为亮眼。",
+     "对战队来说，这一冠军也提醒了第三方赛事的财务风险：奖金的价值还取决于主办方是否稳健，几周后的FISSURE事件就是例证。"
+    ],
+    "watch": [
+     "本届赛事奖金能否实际到账。",
+     "Legacy在新加坡Major的表现。"
+    ]
+   }
   },
   {
    "date": "2026-09-07",
@@ -8219,7 +8935,83 @@
    "take_ar": "محطة تاريخية للنادي الأكثر متابعة في فرنسا.",
    "title_zh": "Karmine Corp首次晋级全球总决赛",
    "body_zh": "KC以3-1击败GiantX，确保首次参加英雄联盟全球总决赛。",
-   "take_zh": "对法国最受关注的俱乐部而言，这是历史性的一步。"
+   "take_zh": "对法国最受关注的俱乐部而言，这是历史性的一步。",
+   "deep": {
+    "facts": [
+     "La Karmine Corp a battu GIANTX 3-1 au premier tour des playoffs du Summer Split de LEC, ce qui lui garantit une place aux Worlds 2026.",
+     "C’est la première qualification de l’histoire du club pour le championnat du monde de League of Legends.",
+     "La KC sera troisième représentante de la LEC, derrière G2 et Movistar KOI, et devra donc passer par le Play-In à Los Angeles à partir du 15 octobre.",
+     "Avant les Worlds, l’équipe a préparé le tournoi en bootcamp à Séoul."
+    ],
+    "ctx": [
+     "Arrivée en LEC en 2024 après le rachat d’une place de partenaire, la KC avait gagné son premier titre européen en 2025. En 2026, elle a terminé la saison régulière invaincue et atteint la finale de l’Esports World Cup."
+    ],
+    "analysis": [
+     "Une première qualification aux Worlds est un cap symbolique pour le club le plus suivi de France : elle donne accès à l’audience mondiale de l’événement et valorise les partenariats.",
+     "Pour l’esport français, le parcours qui a suivi est historique : la KC ira jusqu’en quart de finale, le meilleur résultat d’un club français depuis 2011."
+    ],
+    "watch": [
+     "Le Play-In des Worlds à Los Angeles.",
+     "L’effet de la qualification sur les audiences et les partenaires de la KC."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Karmine Corp beat GIANTX 3-1 in the first round of the LEC Summer Split playoffs, securing a place at Worlds 2026.",
+     "It is the club’s first ever qualification for the League of Legends World Championship.",
+     "KC will be the LEC’s third seed, behind G2 and Movistar KOI, and will therefore go through the Play-In in Los Angeles from 15 October.",
+     "Before Worlds, the team prepared in a bootcamp in Seoul."
+    ],
+    "ctx": [
+     "Having entered the LEC in 2024 by buying a partner slot, KC won its first European title in 2025. In 2026 it went unbeaten in the regular season and reached the Esports World Cup final."
+    ],
+    "analysis": [
+     "A first Worlds qualification is a symbolic milestone for France’s most-followed club: it brings access to the event’s global audience and boosts partnerships.",
+     "For French esports, what followed was historic: KC reached the quarter-finals, the best result for a French club since 2011."
+    ],
+    "watch": [
+     "The Worlds Play-In in Los Angeles.",
+     "The effect of qualification on KC’s audiences and partners."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّبت Karmine Corp على GIANTX بنتيجة 3-1 في الدور الأول من الأدوار الإقصائية لـSummer Split في LEC، ما ضمن لها مقعدًا في Worlds 2026.",
+     "إنه أول تأهل في تاريخ النادي إلى بطولة العالم لـLeague of Legends.",
+     "ستكون KC ثالث ممثلي LEC بعد G2 وMovistar KOI، ولذلك ستمر بـPlay-In في لوس أنجلوس ابتداءً من 15 أكتوبر.",
+     "قبل Worlds استعد الفريق في معسكر في سيول."
+    ],
+    "ctx": [
+     "دخلت KC إلى LEC في 2024 بشراء مقعد شراكة، وفازت بأول لقب أوروبي في 2025. وفي 2026 أنهت الموسم المنتظم دون هزيمة وبلغت نهائي كأس العالم للرياضات الإلكترونية."
+    ],
+    "analysis": [
+     "يمثل أول تأهل إلى Worlds محطة رمزية لأكثر الأندية متابعة في فرنسا، إذ يفتح الباب أمام الجمهور العالمي للحدث ويعزز قيمة الشراكات.",
+     "وبالنسبة للرياضات الإلكترونية الفرنسية، جاء ما تلاه تاريخيًا: بلغت KC ربع النهائي، وهي أفضل نتيجة لنادٍ فرنسي منذ 2011."
+    ],
+    "watch": [
+     "Play-In الخاص بـWorlds في لوس أنجلوس.",
+     "أثر التأهل على جماهيرية KC وشركائها."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Karmine Corp在LEC夏季赛季后赛首轮以3比1击败GIANTX，锁定2026全球总决赛资格。",
+     "这是俱乐部历史上首次晋级英雄联盟全球总决赛。",
+     "KC将作为LEC三号种子（排在G2和Movistar KOI之后），因此需从10月15日起在洛杉矶参加入围赛。",
+     "全球总决赛前，队伍在首尔集训。"
+    ],
+    "ctx": [
+     "KC于2024年通过购买合作伙伴席位进入LEC，2025年首夺欧洲冠军。2026年常规赛保持不败，并打进电竞世界杯决赛。"
+    ],
+    "analysis": [
+     "首次晋级全球总决赛，对法国关注度最高的俱乐部来说意义重大：它能接触赛事的全球观众，并提升合作价值。",
+     "对法国电竞而言，之后的征程堪称历史性：KC打进八强，创下2011年以来法国俱乐部的最佳成绩。"
+    ],
+    "watch": [
+     "洛杉矶的全球总决赛入围赛。",
+     "晋级对KC观众和合作伙伴的影响。"
+    ]
+   }
   },
   {
    "date": "2026-09-06",
@@ -8241,7 +9033,87 @@
    "take_ar": "لقبان متتاليان لـ Spirit بعد كأس العالم للرياضات الإلكترونية: الفريق يدخل الخريف مرشحًا أول.",
    "title_zh": "BLAST Open Porto：Spirit向MOUZ复仇",
    "body_zh": "全程不败的Spirit在BLAST Bounty五周后，于决赛中3-1击败MOUZ。donk再次当选MVP。",
-   "take_zh": "继EWC之后Spirit连夺两冠，以夺冠热门身份进入秋季赛程。"
+   "take_zh": "继EWC之后Spirit连夺两冠，以夺冠热门身份进入秋季赛程。",
+   "deep": {
+    "facts": [
+     "Le 6 septembre à la Super Bock Arena de Porto, Team Spirit a battu MOUZ 3-1 en finale de la BLAST Open Porto 2026.",
+     "Spirit a gagné la première carte 13-8 et la deuxième en laissant quatre manches à MOUZ, perdu Mirage 11-13, puis conclu sur la quatrième carte.",
+     "En phase de groupes, Spirit a battu DENDELE, FURIA et G2, puis Team Falcons 2-0 en demi-finale, sans perdre une seule carte en trois BO3.",
+     "MOUZ avait battu Spirit en finale de la BLAST Bounty Summer 2026, cinq semaines plus tôt.",
+     "C’est le deuxième trophée de suite pour Spirit, après sa victoire à l’Esports World Cup à Paris."
+    ],
+    "ctx": [
+     "Team Falcons avait éliminé Spirit au Major de Cologne. Spirit arrivait à Porto juste après son titre à l’Esports World Cup."
+    ],
+    "analysis": [
+     "Deux titres d’affilée et une revanche sur MOUZ installent Spirit comme l’équipe en forme de la fin d’été. Le collectif autour de donk montre une domination nette, avec très peu de cartes concédées.",
+     "Pour BLAST, une finale de revanche entre deux équipes de premier plan est un bon produit. Pour MOUZ, c’est une deuxième finale de suite contre Spirit, signe d’une régularité qui manque encore d’un titre face à ce rival."
+    ],
+    "watch": [
+     "La capacité de Spirit à enchaîner sur les prochains grands tournois.",
+     "La réponse de MOUZ et de Falcons, ses deux principaux rivaux de l’été."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 6 September at Porto’s Super Bock Arena, Team Spirit beat MOUZ 3-1 in the BLAST Open Porto 2026 final.",
+     "Spirit won the first map 13-8 and the second while conceding four rounds, lost Mirage 11-13, then closed it out on the fourth map.",
+     "In the group stage Spirit beat DENDELE, FURIA and G2, then Team Falcons 2-0 in the semi-final, without dropping a map across three Bo3s.",
+     "MOUZ had beaten Spirit in the BLAST Bounty Summer 2026 final five weeks earlier.",
+     "It is Spirit’s second straight trophy, after winning the Esports World Cup in Paris."
+    ],
+    "ctx": [
+     "Team Falcons had knocked Spirit out of the Cologne Major. Spirit came to Porto straight after its Esports World Cup title."
+    ],
+    "analysis": [
+     "Two titles in a row and revenge on MOUZ make Spirit the in-form team of late summer. The collective around donk shows clear dominance, conceding very few maps.",
+     "For BLAST, a rematch final between two top teams is a strong product. For MOUZ, it is a second straight final against Spirit, a sign of consistency that still lacks a title against this rival."
+    ],
+    "watch": [
+     "Whether Spirit can keep it going at the next big events.",
+     "How MOUZ and Falcons, its two main summer rivals, respond."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 6 سبتمبر في Super Bock Arena ببورتو، تغلّب Team Spirit على MOUZ بنتيجة 3-1 في نهائي BLAST Open Porto 2026.",
+     "فاز Spirit بالخريطة الأولى 13-8 وبالثانية تاركًا أربع جولات فقط لـMOUZ، وخسر Mirage بنتيجة 11-13، ثم حسم اللقب في الخريطة الرابعة.",
+     "في دور المجموعات تغلّب Spirit على DENDELE وFURIA وG2، ثم على Team Falcons بنتيجة 2-0 في نصف النهائي، دون خسارة أي خريطة في ثلاث سلاسل.",
+     "كان MOUZ قد هزم Spirit في نهائي BLAST Bounty Summer 2026 قبل خمسة أسابيع.",
+     "هذا ثاني لقب متتالٍ لـSpirit بعد فوزه بكأس العالم للرياضات الإلكترونية في باريس."
+    ],
+    "ctx": [
+     "كان Team Falcons قد أقصى Spirit من ماجور كولونيا، ووصل Spirit إلى بورتو مباشرة بعد لقبه في كأس العالم للرياضات الإلكترونية."
+    ],
+    "analysis": [
+     "لقبان متتاليان وثأر من MOUZ يجعلان Spirit الفريق الأفضل حالًا في أواخر الصيف. وتُظهر المجموعة حول donk هيمنة واضحة مع خسارة عدد قليل جدًا من الخرائط.",
+     "بالنسبة لـBLAST، يمثل نهائي الثأر بين فريقين من الصف الأول منتجًا قويًا. وبالنسبة لـMOUZ، هو النهائي الثاني على التوالي أمام Spirit، دليل على ثبات ينقصه لقب أمام هذا المنافس."
+    ],
+    "watch": [
+     "قدرة Spirit على مواصلة التتويج في البطولات الكبرى المقبلة.",
+     "رد MOUZ وFalcons، أبرز منافسيه هذا الصيف."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "9月6日在波尔图Super Bock Arena，Team Spirit在BLAST Open Porto 2026决赛中以3比1击败MOUZ。",
+     "Spirit首图13比8获胜，第二图只让MOUZ拿到4个回合，Mirage以11比13失利，第四图锁定胜局。",
+     "小组赛Spirit击败DENDELE、FURIA和G2，半决赛2比0战胜Team Falcons，三个BO3一图未失。",
+     "五周前，MOUZ曾在BLAST Bounty Summer 2026决赛中击败Spirit。",
+     "继在巴黎夺得电竞世界杯冠军后，这是Spirit的第二个连续冠军。"
+    ],
+    "ctx": [
+     "Team Falcons曾在科隆Major淘汰Spirit。Spirit刚在电竞世界杯夺冠后便来到波尔图。"
+    ],
+    "analysis": [
+     "两连冠加上向MOUZ复仇，让Spirit成为夏末状态最好的队伍。以donk为核心的团队统治力明显，丢图极少。",
+     "对BLAST而言，两支顶级队伍的复仇决赛是优质产品。对MOUZ来说，这是连续第二次在决赛对阵Spirit，说明状态稳定，但仍缺一座击败这一对手的冠军。"
+    ],
+    "watch": [
+     "Spirit能否在接下来的大赛中延续势头。",
+     "夏季两大对手MOUZ和Falcons的回应。"
+    ]
+   }
   },
   {
    "date": "2026-09-02",
@@ -8263,7 +9135,87 @@
    "take_ar": "وفق Sheep Esports، قد يكون Galions آخر بطل لـ LFL بصيغتها الحالية.",
    "title_zh": "LFL夏季赛：Galions 3-1击败TLN Pirates，队史首冠",
    "body_zh": "今年两次在决赛中输给Solary之后，Galions终于赢得LFL冠军。两届卫冕冠军Solary早早被TLN Pirates和Skillcamp淘汰。",
-   "take_zh": "据Sheep Esports报道，Galions可能是现行赛制下最后一个LFL冠军。"
+   "take_zh": "据Sheep Esports报道，Galions可能是现行赛制下最后一个LFL冠军。",
+   "deep": {
+    "facts": [
+     "Le 2 septembre, Galions a battu TLN Pirates 3-1 en finale du Summer de LFL et remporte le premier titre de LFL de son histoire sous ce nom.",
+     "Galions avait perdu les deux finales précédentes de l’année contre Solary. Cette fois, Solary, double tenant du titre, a été éliminé dès les playoffs par TLN Pirates et Skillcamp et finit 5e-6e.",
+     "En playoffs, Galions avait déjà battu TLN Pirates 3-0 le 26 août ; TLN était revenu en éliminant la Karmine Corp Blue 3-2.",
+     "Ce titre s’ajoute à la victoire de Galions à l’EMEA Masters Spring.",
+     "Avant de s’appeler Galions, la structure a connu d’autres noms dans la ligue française (Team GO, et GamersOrigin auparavant)."
+    ],
+    "ctx": [
+     "HARPOON a rejoint Galions en 2025. Webedia, organisateur de la LFL depuis 2019, avait annoncé en août son retrait pour 2027, ce qui pèse sur l’avenir de la ligue."
+    ],
+    "analysis": [
+     "Après deux finales perdues contre Solary, le titre récompense la constance de Galions sur toute l’année, déjà vainqueur de l’EMEA Masters Spring. L’absence de Solary en finale relativise un peu l’exploit, mais Galions avait battu TLN deux fois en playoffs.",
+     "Selon Sheep Esports, Galions pourrait être le dernier champion de la LFL dans son format actuel. La LFL a depuis trouvé un nouvel organisateur, Gozulting, avec des montées et descentes à chaque split dès 2027."
+    ],
+    "watch": [
+     "L’EMEA Masters Summer, prochaine échéance européenne de Galions.",
+     "Le nouveau format de la LFL 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 2 September, Galions beat TLN Pirates 3-1 in the LFL Summer final, winning the first LFL title in its history under that name.",
+     "Galions had lost the year’s two previous finals to Solary. This time Solary, the two-time defending champion, went out early in the playoffs to TLN Pirates and Skillcamp, finishing 5th–6th.",
+     "In the playoffs, Galions had already beaten TLN Pirates 3-0 on 26 August; TLN came back by knocking out Karmine Corp Blue 3-2.",
+     "The title adds to Galions’ EMEA Masters Spring win.",
+     "Before becoming Galions, the organisation competed in the French league under other names (Team GO, and GamersOrigin before that)."
+    ],
+    "ctx": [
+     "HARPOON joined Galions in 2025. Webedia, LFL organiser since 2019, had announced in August it would step away for 2027, clouding the league’s future."
+    ],
+    "analysis": [
+     "After two finals lost to Solary, the title rewards Galions’ consistency all year, having already won EMEA Masters Spring. Solary’s absence from the final slightly tempers the feat, but Galions beat TLN twice in the playoffs.",
+     "According to Sheep Esports, Galions could be the last LFL champion in the current format. The LFL has since found a new organiser, Gozulting, with promotion and relegation every split from 2027."
+    ],
+    "watch": [
+     "EMEA Masters Summer, Galions’ next European event.",
+     "The new LFL 2027 format."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 2 سبتمبر تغلّب Galions على TLN Pirates بنتيجة 3-1 في نهائي Summer في LFL، وأحرز أول لقب في تاريخه بهذا الاسم.",
+     "كان Galions قد خسر النهائيين السابقين في العام أمام Solary. وهذه المرة خرج Solary، حامل اللقب مرتين، مبكرًا من الأدوار الإقصائية أمام TLN Pirates وSkillcamp وحلّ بين الخامس والسادس.",
+     "في الأدوار الإقصائية كان Galions قد تغلّب على TLN Pirates بنتيجة 3-0 في 26 أغسطس، فعاد TLN بإقصاء Karmine Corp Blue بنتيجة 3-2.",
+     "يُضاف هذا اللقب إلى فوز Galions بـEMEA Masters Spring.",
+     "قبل اسم Galions، شاركت المنظمة في الدوري الفرنسي بأسماء أخرى (Team GO، ومن قبلها GamersOrigin)."
+    ],
+    "ctx": [
+     "انضم HARPOON إلى Galions في 2025. وكانت Webedia، منظمة LFL منذ 2019، قد أعلنت في أغسطس انسحابها لعام 2027، ما ألقى بظلاله على مستقبل الدوري."
+    ],
+    "analysis": [
+     "بعد نهائيين خاسرين أمام Solary، يكافئ اللقب ثبات Galions طوال العام، وهو الفائز أصلًا بـEMEA Masters Spring. ويقلل غياب Solary عن النهائي قليلًا من قيمة الإنجاز، لكن Galions تغلّب على TLN مرتين في الأدوار الإقصائية.",
+     "بحسب Sheep Esports، قد يكون Galions آخر بطل لـLFL بصيغتها الحالية. ومنذ ذلك الحين وجدت LFL منظمًا جديدًا هو Gozulting، مع صعود وهبوط في كل مرحلة ابتداءً من 2027."
+    ],
+    "watch": [
+     "EMEA Masters Summer، الاستحقاق الأوروبي التالي لـGalions.",
+     "صيغة LFL 2027 الجديدة."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "9月2日，Galions在LFL夏季赛决赛中3比1击败TLN Pirates，以这一队名首夺LFL冠军。",
+     "此前Galions在今年两次决赛中都输给了Solary。这一次，两连冠的Solary在季后赛早早被TLN Pirates和Skillcamp淘汰，排名第5至6。",
+     "季后赛中Galions已于8月26日3比0击败TLN Pirates；TLN随后3比2淘汰Karmine Corp Blue重返决赛。",
+     "这一冠军是Galions继EMEA Masters春季赛后的又一荣誉。",
+     "在更名Galions之前，该组织曾以其他名称征战法国联赛（Team GO，再早为GamersOrigin）。"
+    ],
+    "ctx": [
+     "HARPOON于2025年加盟Galions。自2019年起运营LFL的Webedia已于8月宣布2027年退出，联赛前景因此蒙上阴影。"
+    ],
+    "analysis": [
+     "在两次决赛输给Solary之后，这一冠军是对Galions全年稳定表现的回报，该队此前已赢得EMEA Masters春季赛。Solary缺席决赛让成色略打折扣，但Galions在季后赛两次击败TLN。",
+     "据Sheep Esports报道，Galions可能是现行赛制下的最后一个LFL冠军。此后LFL找到了新运营方Gozulting，并将从2027年起每个赛段实行升降级。"
+    ],
+    "watch": [
+     "Galions的下一项欧洲赛事EMEA Masters夏季赛。",
+     "2027年LFL新赛制。"
+    ]
+   }
   },
   {
    "date": "2026-08-30",
@@ -8285,7 +9237,87 @@
    "take_ar": "من أكبر عمليات العودة هذا الموسم. عودة N4RRATE وترقية ZE1SH إلى مدرب رئيسي غيّرتا كل شيء.",
    "title_zh": "Karmine Corp 3-1击败Team Liquid，夺得VCT EMEA Stage 2冠军",
    "body_zh": "在Stage 1五场比赛一胜未得之后，KC在巴塞罗那拿下首个VCT奖杯，并以欧洲头号种子身份晋级上海冠军赛。",
-   "take_zh": "本赛季最大的逆转之一。N4RRATE的回归和ZE1SH升任主教练改变了一切。"
+   "take_zh": "本赛季最大的逆转之一。N4RRATE的回归和ZE1SH升任主教练改变了一切。",
+   "deep": {
+    "facts": [
+     "Le 30 août, la Karmine Corp a battu Team Liquid 3-1 en finale du Stage 2 du VCT EMEA : Sunset 13-7, Ascent 13-6, Lotus 7-13, puis Summit 13-10.",
+     "Grâce à son avantage de double bannissement, la KC avait retiré Split et Abyss du choix des cartes.",
+     "dos9 est élu MVP de la finale.",
+     "C’est le premier trophée VCT de la KC, qui avait commencé le Stage 1 avec zéro victoire en cinq matchs, à la dernière place.",
+     "La KC se qualifie pour Champions Shanghai comme première tête de série EMEA, sa première participation. Liquid, finaliste, obtient sa deuxième qualification de suite."
+    ],
+    "ctx": [
+     "Entre les deux stages, N4RRATE, écarté par Sentinels en mars, a rejoint l’équipe, et ZE1SH est devenu entraîneur principal au début du Stage 2."
+    ],
+    "analysis": [
+     "Passer de la dernière place à un titre en quelques mois est l’une des remontées les plus spectaculaires de la saison. Elle valide des ajustements ciblés, un joueur et un entraîneur, plutôt qu’une reconstruction complète.",
+     "Pour la KC, ce trophée renforce sa crédibilité sportive sur Valorant, où son image reposait surtout jusque-là sur son public."
+    ],
+    "watch": [
+     "Les Champions de Shanghai, première participation de la KC.",
+     "Le maintien de l’effectif pour 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 30 August, Karmine Corp beat Team Liquid 3-1 in the VCT EMEA Stage 2 final: Sunset 13-7, Ascent 13-6, Lotus 7-13, then Summit 13-10.",
+     "Using its double-ban advantage, KC removed Split and Abyss from the map pool.",
+     "dos9 was named Grand Final MVP.",
+     "It is KC’s first VCT trophy, after starting Stage 1 with zero wins in five matches, last in the standings.",
+     "KC qualifies for Champions Shanghai as EMEA’s top seed, its first appearance. Runner-up Liquid secures a second straight qualification."
+    ],
+    "ctx": [
+     "Between the two stages, N4RRATE, dropped by Sentinels in March, joined the team, and ZE1SH became head coach at the start of Stage 2."
+    ],
+    "analysis": [
+     "Going from last place to a title in a few months is one of the season’s most spectacular turnarounds. It validates targeted changes, one player and one coach, rather than a full rebuild.",
+     "For KC, the trophy strengthens its sporting credibility in Valorant, where its image had until then rested mostly on its fanbase."
+    ],
+    "watch": [
+     "Champions Shanghai, KC’s first appearance.",
+     "Whether the roster stays together for 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 30 أغسطس تغلّبت Karmine Corp على Team Liquid بنتيجة 3-1 في نهائي المرحلة الثانية من VCT EMEA: ‏Sunset 13-7، وAscent 13-6، وLotus 7-13، ثم Summit 13-10.",
+     "بفضل ميزة الحظر المزدوج، استبعدت KC خريطتي Split وAbyss.",
+     "اختير dos9 أفضل لاعب في النهائي.",
+     "هذا أول لقب لـKC في VCT بعد أن بدأت المرحلة الأولى بلا أي فوز في خمس مباريات وفي المركز الأخير.",
+     "تتأهل KC إلى Champions شنغهاي بصفتها المصنفة الأولى في EMEA، وهي مشاركتها الأولى. ويحصل Liquid الوصيف على تأهله الثاني على التوالي."
+    ],
+    "ctx": [
+     "بين المرحلتين انضم N4RRATE، الذي استغنى عنه Sentinels في مارس، إلى الفريق، وأصبح ZE1SH مدربًا رئيسيًا مع بداية المرحلة الثانية."
+    ],
+    "analysis": [
+     "الانتقال من المركز الأخير إلى اللقب في أشهر قليلة من أكثر التحولات إثارة في الموسم، ويثبت جدوى تعديلات محددة، لاعب ومدرب، بدل إعادة بناء كاملة.",
+     "بالنسبة لـKC، يعزز هذا اللقب مصداقيتها الرياضية في Valorant، حيث كانت صورتها تعتمد حتى الآن أساسًا على جمهورها."
+    ],
+    "watch": [
+     "Champions شنغهاي، المشاركة الأولى لـKC.",
+     "بقاء التشكيلة نفسها في 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "8月30日，Karmine Corp在VCT EMEA第二阶段决赛中以3比1击败Team Liquid：Sunset 13比7、Ascent 13比6、Lotus 7比13、Summit 13比10。",
+     "KC利用双禁图优势，禁掉了Split和Abyss。",
+     "dos9当选总决赛MVP。",
+     "这是KC首个VCT冠军，而该队第一阶段开局五战全败、排名垫底。",
+     "KC以EMEA头号种子身份首次晋级上海全球冠军赛。亚军Liquid连续第二年晋级。"
+    ],
+    "ctx": [
+     "两个阶段之间，3月被Sentinels裁掉的N4RRATE加盟，ZE1SH在第二阶段开始时出任主教练。"
+    ],
+    "analysis": [
+     "几个月内从垫底到夺冠，是本赛季最惊人的逆转之一，证明了一名选手加一名教练的精准调整胜过全面重建。",
+     "对KC而言，这座奖杯增强了其在无畏契约项目上的竞技公信力，此前该队的形象主要依靠庞大的粉丝群。"
+    ],
+    "watch": [
+     "KC首次参加的上海全球冠军赛。",
+     "阵容能否在2027年保持不变。"
+    ]
+   }
   },
   {
    "date": "2026-08-29",
@@ -8307,7 +9339,87 @@
    "take_ar": "Psyonix تصحح المسار سريعًا تحت ضغط لاعبين مثل Retals، مع الإبقاء على نموذج التمويل الجماعي.",
    "title_zh": "火箭联盟世界赛捆绑包：巴黎争议后70%收入归战队",
    "body_zh": "在巴黎，三名按数据获奖的选手虽然早早出局，却各自拿到超过9万美元。世界赛捆绑包70%的净收入将按名次分给20支战队，30%用于12个个人奖项。",
-   "take_zh": "在Retals等选手施压下，Psyonix迅速纠偏，同时保留众筹模式。"
+   "take_zh": "在Retals等选手施压下，Psyonix迅速纠偏，同时保留众筹模式。",
+   "deep": {
+    "facts": [
+     "Au Major de Paris, 50 % des ventes nettes du bundle allaient à toutes les équipes à parts égales, et 50 % aux lauréats de trois récompenses statistiques.",
+     "crr, oaly et Chronic ont ainsi touché chacun 91 657,50 $, alors que leurs équipes avaient été éliminées tôt.",
+     "Le joueur Retals a publiquement critiqué ce système, qui récompensait des statistiques individuelles sans lien avec le classement.",
+     "Pour les Mondiaux, toutes les ventes nettes du bundle (en vente du 1er au 23 septembre pour 1 100 crédits) vont aux joueurs et équipes : 70 % aux 20 équipes selon leur classement final, 30 % à 12 récompenses individuelles.",
+     "Les récompenses statistiques ne sont accessibles qu’aux joueurs dont l’équipe atteint le top 8. Selon Strafe, chaque lauréat devrait toucher environ un quart des sommes de Paris."
+    ],
+    "ctx": [
+     "Les Mondiaux RLCS 2026 se sont déroulés à Fort Worth. Les 12 récompenses comprennent trois prix attribués par un jury (MVP, MVP de la finale, révélation) et neuf prix statistiques en 3v3, 2v2 et 1v1. Le bundle contient notamment un sticker, des roues et un boost en édition limitée."
+    ],
+    "analysis": [
+     "Psyonix a corrigé vite un système qui récompensait les statistiques au détriment des résultats. Le nouveau partage lie les revenus au classement, ce qui protège l’intérêt sportif tout en gardant une part pour les performances individuelles.",
+     "Pour les clubs Rocket League, dont les revenus sont modestes, ces bundles sont une ressource importante. Le maintien du financement participatif montre que l’éditeur veut associer les fans à l’économie des équipes."
+    ],
+    "watch": [
+     "Les montants finalement versés aux équipes après les Mondiaux.",
+     "Le modèle retenu pour les bundles du RLCS 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "At the Paris Major, 50% of net bundle sales went equally to all teams and 50% to the winners of three stat awards.",
+     "crr, oaly and Chronic each received $91,657.50 although their teams had gone out early.",
+     "Player Retals publicly criticised the system, which rewarded individual stats unrelated to placement.",
+     "For Worlds, all net bundle sales (on sale from 1 to 23 September for 1,100 credits) go to players and teams: 70% to the 20 teams by final placement, 30% to 12 individual awards.",
+     "Stat awards are only open to players whose team reaches the top eight. According to Strafe, each winner should receive about a quarter of the Paris amounts."
+    ],
+    "ctx": [
+     "RLCS 2026 Worlds took place in Fort Worth. The 12 awards include three panel awards (MVP, Finals MVP, Breakthrough) and nine stat awards across 3v3, 2v2 and 1v1. The bundle includes a limited-edition decal, wheels and boost."
+    ],
+    "analysis": [
+     "Psyonix quickly fixed a system that rewarded stats over results. The new split ties revenue to placement, protecting competitive integrity while keeping a share for individual performance.",
+     "For Rocket League clubs, whose revenues are modest, these bundles are an important resource. Keeping the crowdfunding model shows the publisher wants fans involved in team economics."
+    ],
+    "watch": [
+     "The amounts finally paid to teams after Worlds.",
+     "The bundle model chosen for RLCS 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في ماجور باريس ذهب 50% من صافي مبيعات الحزمة إلى كل الفرق بالتساوي، و50% إلى الفائزين بثلاث جوائز إحصائية.",
+     "حصل كل من crr وoaly وChronic على 91,657.50 دولارًا رغم خروج فرقهم مبكرًا.",
+     "انتقد اللاعب Retals هذا النظام علنًا، إذ كان يكافئ إحصاءات فردية لا علاقة لها بالترتيب.",
+     "في بطولة العالم تذهب كل صافي مبيعات الحزمة (المعروضة من 1 إلى 23 سبتمبر مقابل 1,100 رصيد) إلى اللاعبين والفرق: 70% إلى الفرق الـ20 حسب الترتيب النهائي، و30% إلى 12 جائزة فردية.",
+     "لا تُمنح الجوائز الإحصائية إلا للاعبين الذين بلغت فرقهم الثمانية الأوائل. وبحسب Strafe، سيحصل كل فائز على نحو ربع مبالغ باريس."
+    ],
+    "ctx": [
+     "أُقيمت بطولة العالم RLCS 2026 في فورت وورث. وتضم الجوائز الـ12 ثلاث جوائز تمنحها لجنة (أفضل لاعب، وأفضل لاعب في النهائي، والاكتشاف) وتسع جوائز إحصائية في 3v3 و2v2 و1v1. وتضم الحزمة ملصقًا وعجلات ودفعة بإصدار محدود."
+    ],
+    "analysis": [
+     "صحّحت Psyonix بسرعة نظامًا كان يكافئ الإحصاءات على حساب النتائج. ويربط التقسيم الجديد العائدات بالترتيب، ما يحمي النزاهة الرياضية مع الإبقاء على حصة للأداء الفردي.",
+     "بالنسبة لأندية Rocket League ذات العائدات المتواضعة، تمثل هذه الحزم موردًا مهمًا. ويُظهر الإبقاء على التمويل الجماعي رغبة الناشر في إشراك الجماهير في اقتصاد الفرق."
+    ],
+    "watch": [
+     "المبالغ المدفوعة فعليًا للفرق بعد بطولة العالم.",
+     "نموذج الحزم المعتمد في RLCS 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "巴黎Major的礼包净收入中，50%平分给所有参赛队伍，另50%分给三个数据奖项的得主。",
+     "crr、oaly和Chronic每人因此获得91,657.50美元，而他们的队伍早早出局。",
+     "选手Retals公开批评这一机制，认为它奖励与排名无关的个人数据。",
+     "世界赛礼包（9月1日至23日发售，售价1,100信用点）的全部净收入归选手和队伍：70%按最终排名分给20支队伍，30%用于12个个人奖项。",
+     "只有所在队伍进入前八的选手才有资格获得数据奖项。据Strafe估计，每位获奖者的奖金约为巴黎时的四分之一。"
+    ],
+    "ctx": [
+     "RLCS 2026世界锦标赛在沃斯堡举行。12个奖项包括3个评审奖（MVP、总决赛MVP、最佳新人）和9个涵盖3v3、2v2、1v1的数据奖。礼包包含限定贴花、轮胎和尾焰。"
+    ],
+    "analysis": [
+     "Psyonix迅速修正了重数据轻成绩的机制。新的分配方式将收入与排名挂钩，在保护竞技公平的同时保留了个人表现的奖励。",
+     "对收入有限的火箭联盟俱乐部而言，这类礼包是重要资源。保留众筹模式说明厂商希望让粉丝参与到战队经济中。"
+    ],
+    "watch": [
+     "世界赛后实际分给战队的金额。",
+     "2027年RLCS礼包采用的模式。"
+    ]
+   }
   },
   {
    "date": "2026-08-23",
@@ -8329,7 +9441,87 @@
    "take_ar": "Vitality يخرج من ربع النهائي على أرضه.",
    "title_zh": "EWC CS2：Spirit在Accor Arena 3-1击败FUT",
    "body_zh": "Spirit赢得巴黎电竞世界杯反恐精英项目冠军和60万美元。八强赛中，该队以2-1淘汰了Vitality。",
-   "take_zh": "Vitality在主场止步八强。"
+   "take_zh": "Vitality在主场止步八强。",
+   "deep": {
+    "facts": [
+     "Team Spirit a battu FUT Esports 3-1 en finale du tournoi Counter-Strike de l’Esports World Cup 2026, le 23 août à l’Accor Arena de Paris.",
+     "FUT a gagné Cache 13-11, puis Spirit s’est imposé sur Anubis (16-13) et Ancient (16-14), toutes deux en prolongation, avant de conclure sur Nuke 13-5.",
+     "Avec 2 millions de dollars, c’était la plus grosse dotation CS2 de la saison : 600 000 $ pour Spirit et 340 000 $ pour FUT.",
+     "donk, 19 ans, a joué les 17 cartes du tournoi ; il avait déjà été le meilleur joueur de la PGL Astana en mai.",
+     "Le tournoi réunissait 32 équipes à partir du 12 août. FUT Esports est un club basé en France."
+    ],
+    "ctx": [
+     "L’Accor Arena avait déjà accueilli le Major de Paris en 2023. Le même mois, Spirit a aussi gagné The International 2026 sur Dota 2."
+    ],
+    "analysis": [
+     "Le doublé Counter-Strike à l’EWC et Dota 2 à The International, le même jour, place Spirit au sommet des clubs multi-jeux. Les deux prolongations gagnées montrent aussi sa solidité dans les moments serrés.",
+     "La finale de FUT, club basé en France, a offert au public parisien un vrai enjeu local. Pour l’EWC, une finale à l’Accor Arena, déjà salle du Major de Paris 2023, valide le choix de Paris comme ville hôte."
+    ],
+    "watch": [
+     "La BLAST Open Porto, quelques jours plus tard.",
+     "Le retour de l’EWC à Riyad en 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Team Spirit beat FUT Esports 3-1 in the Esports World Cup 2026 Counter-Strike final on 23 August at Paris’ Accor Arena.",
+     "FUT won Cache 13-11, then Spirit took Anubis (16-13) and Ancient (16-14), both in overtime, before closing it out on Nuke 13-5.",
+     "With $2 million, it was the biggest CS2 prize pool of the season: $600,000 for Spirit and $340,000 for FUT.",
+     "donk, 19, played all 17 maps of the event; he had already been the best player at PGL Astana in May.",
+     "The tournament brought together 32 teams from 12 August. FUT Esports is a France-based club."
+    ],
+    "ctx": [
+     "The Accor Arena had already hosted the Paris Major in 2023. The same month, Spirit also won The International 2026 in Dota 2."
+    ],
+    "analysis": [
+     "A Counter-Strike title at the EWC and a Dota 2 title at The International on the same day puts Spirit at the top of multi-game clubs. The two overtime wins also show its composure in tight moments.",
+     "France-based FUT’s run to the final gave the Paris crowd a real local stake. For the EWC, a final at the Accor Arena, venue of the 2023 Paris Major, validated Paris as a host city."
+    ],
+    "watch": [
+     "BLAST Open Porto, a few days later.",
+     "The EWC’s return to Riyadh in 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب Team Spirit على FUT Esports بنتيجة 3-1 في نهائي Counter-Strike في كأس العالم للرياضات الإلكترونية 2026 يوم 23 أغسطس في Accor Arena بباريس.",
+     "فاز FUT على Cache بنتيجة 13-11، ثم فاز Spirit على Anubis (16-13) وAncient (16-14) بعد الوقت الإضافي في كلتيهما، قبل أن يحسم على Nuke بنتيجة 13-5.",
+     "بمليوني دولار كانت أكبر جوائز CS2 في الموسم: 600,000 لـSpirit و340,000 لـFUT.",
+     "لعب donk (19 عامًا) الخرائط الـ17 كلها، وكان قد اختير أفضل لاعب في PGL Astana في مايو.",
+     "جمعت البطولة 32 فريقًا ابتداءً من 12 أغسطس. وFUT Esports نادٍ مقيم في فرنسا."
+    ],
+    "ctx": [
+     "سبق أن استضافت Accor Arena ماجور باريس عام 2023. وفي الشهر نفسه فاز Spirit أيضًا بـThe International 2026 في Dota 2."
+    ],
+    "analysis": [
+     "يضع لقب Counter-Strike في كأس العالم ولقب Dota 2 في The International في اليوم نفسه Spirit على قمة الأندية متعددة الألعاب، ويُظهر الفوز في وقتين إضافيين صلابته في اللحظات الحاسمة.",
+     "منح بلوغ FUT، النادي المقيم في فرنسا، النهائي الجمهور الباريسي رهانًا محليًا حقيقيًا. وبالنسبة للبطولة، أكد نهائي في Accor Arena، قاعة ماجور باريس 2023، صواب اختيار باريس."
+    ],
+    "watch": [
+     "BLAST Open Porto بعد أيام قليلة.",
+     "عودة كأس العالم للرياضات الإلكترونية إلى الرياض في 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "8月23日在巴黎Accor Arena，Team Spirit在2026年电竞世界杯CS2决赛中以3比1击败FUT Esports。",
+     "FUT先以13比11拿下Cache，Spirit随后在Anubis（16比13）和Ancient（16比14）两度加时取胜，最后在Nuke上13比5锁定胜局。",
+     "200万美元是本赛季最高的CS2奖金池：Spirit获得60万美元，FUT获得34万美元。",
+     "19岁的donk打满全部17张地图，他在5月的PGL Astana上就已是最佳选手。",
+     "赛事自8月12日起共32支队伍参加。FUT Esports是一家总部位于法国的俱乐部。"
+    ],
+    "ctx": [
+     "Accor Arena曾于2023年举办巴黎Major。同月，Spirit还在Dota 2项目夺得TI 2026冠军。"
+    ],
+    "analysis": [
+     "同一天在电竞世界杯夺得CS2冠军、在TI夺得Dota 2冠军，让Spirit登上多项目俱乐部之巅。两场加时胜利也显示了其关键时刻的稳定。",
+     "总部在法国的FUT打进决赛，让巴黎观众有了真正的本土看点。对电竞世界杯而言，在2023年巴黎Major举办地Accor Arena进行决赛，证明了选择巴黎的正确性。"
+    ],
+    "watch": [
+     "几天后的BLAST Open Porto。",
+     "2027年电竞世界杯重返利雅得。"
+    ]
+   }
   },
   {
    "date": "2026-08-23",
@@ -8351,7 +9543,87 @@
    "take_ar": "Spirit يؤكد مكانته كمرجع في Dota 2 رغم موسم متذبذب.",
    "title_zh": "2026国际邀请赛：Team Spirit 3-2击败Team Vision，第三次成为世界冠军",
    "body_zh": "在上海，Spirit逆转了决赛前保持不败的头号热门，成为首个三夺TI冠军的俱乐部，奖金约143万美元。",
-   "take_zh": "尽管赛季起伏，Spirit依然证明了自己是DOTA2的标杆。"
+   "take_zh": "尽管赛季起伏，Spirit依然证明了自己是DOTA2的标杆。",
+   "deep": {
+    "facts": [
+     "La grande finale de The International 2026 s’est jouée le dimanche 23 août à l’Oriental Sports Center de Shanghai : Team Spirit bat Team Vision 3-2, la dernière manche durant 64 minutes.",
+     "Spirit a dû passer par la phase d’élimination après une défaite contre Nigma en groupes.",
+     "La dotation totale atteignait 3,33 millions de dollars, dont 1,4 million pour Spirit ; la base de 1,6 million a été augmentée par les ventes du Compendium.",
+     "Spirit devient la première équipe à gagner trois TI ; Yatoro et Collapse sont les premiers joueurs triples vainqueurs (2021, 2023, 2026), Miposhka est triple champion en tant qu’entraîneur, Larl devient le 13e double vainqueur, et not me et rue gagnent leur première Aegis.",
+     "Vision, entraîné par Puppey (vainqueur de la première TI en 2011) et troisième en 2025, était resté invaincu jusqu’à la finale."
+    ],
+    "ctx": [
+     "Team Falcons avait remporté TI 2025. Shanghai accueillait TI pour la deuxième fois après 2019, quand la dotation dépassait 34 millions de dollars."
+    ],
+    "analysis": [
+     "Gagner après un parcours aussi tortueux confirme la force mentale de Spirit dans les séries longues. Le club devient la référence historique de Dota 2.",
+     "La comparaison des dotations est frappante : 3,33 millions contre plus de 34 millions en 2019. Le modèle de financement participatif de Valve a beaucoup perdu, ce qui réduit l’attrait financier de TI pour les clubs."
+    ],
+    "watch": [
+     "Les changements d’effectif de Spirit pour la saison 2026-2027.",
+     "L’évolution du modèle de financement de TI par Valve."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The International 2026 grand final was played on Sunday 23 August at Shanghai’s Oriental Sports Center: Team Spirit beat Team Vision 3-2, with the last game lasting 64 minutes.",
+     "Spirit had to go through the Elimination Stage after losing to Nigma in the groups.",
+     "The total prize pool reached $3.33 million, with $1.4 million for Spirit; the $1.6 million base was boosted by Compendium sales.",
+     "Spirit becomes the first team to win three TIs; Yatoro and Collapse are the first three-time winners (2021, 2023, 2026), coach Miposhka is a three-time champion, Larl becomes the 13th two-time winner, and not me and rue lift their first Aegis.",
+     "Vision, coached by Puppey (winner of the first TI in 2011) and third in 2025, had stayed unbeaten until the final."
+    ],
+    "ctx": [
+     "Team Falcons had won TI 2025. Shanghai hosted TI for the second time after 2019, when the prize pool topped $34 million."
+    ],
+    "analysis": [
+     "Winning after such a winding path confirms Spirit’s mental strength in long series. The club becomes Dota 2’s historic benchmark.",
+     "The prize pool comparison is striking: $3.33 million against over $34 million in 2019. Valve’s crowdfunding model has lost a lot, reducing TI’s financial appeal for clubs."
+    ],
+    "watch": [
+     "Spirit’s roster changes for the 2026–27 season.",
+     "How Valve’s TI funding model evolves."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم النهائي الكبير لـThe International 2026 يوم الأحد 23 أغسطس في Oriental Sports Center بشنغهاي: فاز Team Spirit على Team Vision بنتيجة 3-2، واستمرت المباراة الأخيرة 64 دقيقة.",
+     "اضطر Spirit إلى خوض المرحلة الإقصائية بعد خسارته أمام Nigma في المجموعات.",
+     "بلغ مجموع الجوائز 3.33 مليون دولار، منها 1.4 مليون لـSpirit، وقد ارتفع الأساس البالغ 1.6 مليون بفضل مبيعات Compendium.",
+     "أصبح Spirit أول فريق يفوز بثلاث نسخ من TI، وYatoro وCollapse أول لاعبين يفوزان بها ثلاث مرات (2021 و2023 و2026)، وأصبح المدرب Miposhka بطلًا ثلاث مرات، وLarl الفائز الـ13 مرتين، فيما رفع not me وrue أول Aegis لهما.",
+     "كان Vision، الذي يدربه Puppey (الفائز بأول TI عام 2011) والثالث في 2025، قد بقي دون هزيمة حتى النهائي."
+    ],
+    "ctx": [
+     "كان Team Falcons قد فاز بـTI 2025. واستضافت شنغهاي TI للمرة الثانية بعد 2019 حين تجاوزت الجوائز 34 مليون دولار."
+    ],
+    "analysis": [
+     "الفوز بعد مسار بهذا التعقيد يؤكد الصلابة الذهنية لـSpirit في السلاسل الطويلة، ليصبح النادي المرجع التاريخي في Dota 2.",
+     "المقارنة بين الجوائز لافتة: 3.33 مليون مقابل أكثر من 34 مليونًا في 2019. فقد خسر نموذج التمويل الجماعي لدى Valve الكثير، ما يقلل جاذبية TI المالية للأندية."
+    ],
+    "watch": [
+     "تغييرات تشكيلة Spirit لموسم 2026-2027.",
+     "تطور نموذج تمويل TI لدى Valve."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "TI 2026总决赛于8月23日（周日）在上海东方体育中心进行：Team Spirit以3比2击败Team Vision，决胜局持续64分钟。",
+     "Spirit在小组赛输给Nigma后，不得不经历淘汰阶段。",
+     "总奖金达333万美元，Spirit获得140万美元；160万美元的基础奖金因勇士令状销售而增加。",
+     "Spirit成为首支三夺TI的队伍；Yatoro和Collapse成为首批三冠选手（2021、2023、2026），教练Miposhka也成为三冠王，Larl成为史上第13位两冠选手，not me和rue首次捧起不朽之盾。",
+     "由Puppey（2011年首届TI冠军）执教、2025年获得季军的Vision，在决赛前保持不败。"
+    ],
+    "ctx": [
+     "Team Falcons是TI 2025冠军。上海第二次承办TI，上一次是2019年，当时奖金超过3400万美元。"
+    ],
+    "analysis": [
+     "一路曲折最终夺冠，证明了Spirit在长系列赛中的强大心理素质，该俱乐部也成为Dota 2的历史标杆。",
+     "奖金对比令人震惊：333万对比2019年的3400多万。Valve的众筹模式大幅缩水，降低了TI对俱乐部的经济吸引力。"
+    ],
+    "watch": [
+     "Spirit在2026-2027赛季的阵容变化。",
+     "Valve的TI资金模式如何演变。"
+    ]
+   }
   },
   {
    "date": "2026-08-23",
@@ -8360,20 +9632,100 @@
    "signal": false,
    "une": false,
    "title": "Esports World Cup : AG.AL champion des clubs à Paris, Falcons privé d’un troisième titre",
-   "body": "Après sept semaines à Paris, le club chinois AG.AL remporte le classement général et 7 M$, grâce à la victoire du Français Gwen en Trackmania. Emmanuel Macron a remis le trophée à l’Accor Arena.",
+   "body": "Après sept semaines à Paris, le club chinois AG.AL remporte le classement général et 7 M$, grâce à la victoire du Français Gwen en Trackmania. Emmanuel Macron a remis le trophée lors de la cérémonie de clôture.",
    "take": "La première EWC hors d’Arabie saoudite a été un succès de visibilité pour Paris. Le retour à Riyad est prévu en 2027.",
    "source": "Esports World Cup",
    "url": "https://www.esportsworldcup.com/en/press-releases/agal-crowned-ewc26-club-champion",
    "id": 67,
    "title_en": "Esports World Cup: AG.AL wins the club title in Paris, Falcons denied a third crown",
-   "body_en": "After seven weeks in Paris, Chinese club AG.AL wins the overall standings and $7M, thanks to Frenchman Gwen’s Trackmania victory. Emmanuel Macron presented the trophy at the Accor Arena.",
+   "body_en": "After seven weeks in Paris, Chinese club AG.AL wins the overall standings and $7M, thanks to Frenchman Gwen’s Trackmania victory. Emmanuel Macron presented the trophy at the closing ceremony.",
    "take_en": "The first EWC outside Saudi Arabia was a visibility success for Paris. The return to Riyadh is planned for 2027.",
    "title_ar": "كأس العالم للرياضات الإلكترونية: AG.AL بطل الأندية في باريس وFalcons يفوّت لقبه الثالث",
-   "body_ar": "بعد سبعة أسابيع في باريس، يتصدر النادي الصيني AG.AL الترتيب العام ويحصد 7 ملايين دولار بفضل فوز الفرنسي Gwen في Trackmania. وسلّم إيمانويل ماكرون الكأس في Accor Arena.",
+   "body_ar": "بعد سبعة أسابيع في باريس، يتصدر النادي الصيني AG.AL الترتيب العام ويحصد 7 ملايين دولار بفضل فوز الفرنسي Gwen في Trackmania. وسلّم إيمانويل ماكرون الكأس خلال حفل الختام.",
    "take_ar": "حققت أول نسخة خارج السعودية نجاحًا إعلاميًا لباريس، ومن المقرر أن تعود البطولة إلى الرياض في 2027.",
    "title_zh": "电竞世界杯：AG.AL在巴黎夺得俱乐部冠军，Falcons冲击三连冠失败",
-   "body_zh": "在巴黎进行七周比赛后，中国俱乐部AG.AL凭借法国选手Gwen的Trackmania冠军赢得总积分榜第一和700万美元。马克龙在Accor Arena颁发奖杯。",
-   "take_zh": "首届在沙特以外举办的EWC为巴黎带来了巨大曝光。赛事计划于2027年回归利雅得。"
+   "body_zh": "在巴黎进行七周比赛后，中国俱乐部AG.AL凭借法国选手Gwen的Trackmania冠军赢得总积分榜第一和700万美元。马克龙在闭幕式上颁发奖杯。",
+   "take_zh": "首届在沙特以外举办的EWC为巴黎带来了巨大曝光。赛事计划于2027年回归利雅得。",
+   "deep": {
+    "facts": [
+     "AG.AL remporte le Club Championship de l’Esports World Cup 2026 et ses 7 millions de dollars avec 5 300 points, devant Team Falcons (4 600), Vitality (3 300), NAVI (2 950) et Team Liquid (2 700).",
+     "Le titre s’est joué le dernier week-end : AG.AL devait finir dans le top 3 du premier tournoi Trackmania de l’EWC, et le Français Gwen l’a gagné (130 000 $).",
+     "Emmanuel Macron a remis le trophée lors de la cérémonie de clôture du 23 août, en présence du prince héritier saoudien Mohammed ben Salmane.",
+     "Bilan de l’édition : 75 millions de dollars de dotation, plus de 2 000 joueurs, 200 clubs, 25 tournois sur 24 jeux, 850 millions de spectateurs (+13 %) et 175 000 billets vendus (+94 %).",
+     "Le pic d’audience (4,3 millions) a été atteint pendant le tournoi League of Legends. L’EWC reviendra à Riyad en 2027, avec CROSSFIRE, Fortnite et PUBG déjà confirmés."
+    ],
+    "ctx": [
+     "Cette édition a été déplacée de Riyad à Paris peu de temps avant l’événement : c’était la première EWC organisée hors d’Arabie saoudite. Team Falcons avait remporté les deux premières éditions du classement des clubs."
+    ],
+    "analysis": [
+     "La victoire d’un club chinois grâce à un joueur français sur un jeu de niche montre la logique du Club Championship : la profondeur sur de nombreux jeux compte plus que la domination sur un titre phare.",
+     "Pour l’écosystème, les chiffres d’audience et de billetterie de Paris renforcent l’EWC comme événement majeur. La présence conjointe du président français et du prince héritier saoudien illustre aussi la dimension diplomatique prise par l’esport."
+    ],
+    "watch": [
+     "L’EWC 2027 à Riyad et l’élargissement du programme de clubs à 100 équipes.",
+     "La stratégie de Team Falcons pour reprendre le titre."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "AG.AL wins the Esports World Cup 2026 Club Championship and its $7 million with 5,300 points, ahead of Team Falcons (4,600), Vitality (3,300), NAVI (2,950) and Team Liquid (2,700).",
+     "The title was decided on the final weekend: AG.AL needed a top-three finish in the EWC’s first Trackmania tournament, and Frenchman Gwen won it ($130,000).",
+     "Emmanuel Macron presented the trophy at the closing ceremony on 23 August, attended by Saudi Crown Prince Mohammed bin Salman.",
+     "Edition figures: a $75 million prize pool, over 2,000 players, 200 clubs, 25 tournaments across 24 games, 850 million viewers (+13%) and 175,000 tickets sold (+94%).",
+     "Peak viewership (4.3 million) came during the League of Legends tournament. The EWC returns to Riyadh in 2027, with CROSSFIRE, Fortnite and PUBG already confirmed."
+    ],
+    "ctx": [
+     "This edition was moved from Riyadh to Paris at short notice: it was the first EWC held outside Saudi Arabia. Team Falcons had won the first two Club Championships."
+    ],
+    "analysis": [
+     "A Chinese club winning thanks to a French player in a niche game shows the Club Championship’s logic: depth across many games matters more than dominance in one flagship title.",
+     "For the ecosystem, Paris’ viewership and ticketing figures strengthen the EWC as a major event. The joint presence of the French president and the Saudi crown prince also shows the diplomatic dimension esports has taken on."
+    ],
+    "watch": [
+     "EWC 2027 in Riyadh and the club programme expanding to 100 teams.",
+     "Team Falcons’ strategy to regain the title."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز AG.AL ببطولة الأندية في كأس العالم للرياضات الإلكترونية 2026 وجائزتها البالغة 7 ملايين دولار برصيد 5,300 نقطة، متقدمًا على Team Falcons (4,600) وVitality (3,300) وNAVI (2,950) وTeam Liquid (2,700).",
+     "حُسم اللقب في عطلة نهاية الأسبوع الأخيرة: كان AG.AL بحاجة إلى المركز الثالث أو أفضل في أول بطولة Trackmania ضمن الحدث، ففاز بها الفرنسي Gwen (130,000 دولار).",
+     "سلّم إيمانويل ماكرون الكأس في حفل الختام يوم 23 أغسطس بحضور ولي العهد السعودي الأمير محمد بن سلمان.",
+     "حصيلة النسخة: جوائز بقيمة 75 مليون دولار، وأكثر من 2,000 لاعب، و200 نادٍ، و25 بطولة في 24 لعبة، و850 مليون مشاهد (+13%)، و175,000 تذكرة مباعة (+94%).",
+     "بلغت ذروة المشاهدة 4.3 مليون خلال بطولة League of Legends. وتعود البطولة إلى الرياض في 2027 مع تأكيد CROSSFIRE وFortnite وPUBG."
+    ],
+    "ctx": [
+     "نُقلت هذه النسخة من الرياض إلى باريس قبل وقت قصير من موعدها، وكانت أول نسخة تُقام خارج السعودية. وكان Team Falcons قد فاز بأول نسختين من بطولة الأندية."
+    ],
+    "analysis": [
+     "يُظهر فوز نادٍ صيني بفضل لاعب فرنسي في لعبة متخصصة منطق بطولة الأندية: العمق في ألعاب كثيرة أهم من الهيمنة على لعبة رئيسية واحدة.",
+     "بالنسبة للمنظومة، تعزز أرقام المشاهدة والتذاكر في باريس مكانة البطولة كحدث كبير. كما يجسد الحضور المشترك للرئيس الفرنسي وولي العهد السعودي البعد الدبلوماسي الذي اكتسبته الرياضات الإلكترونية."
+    ],
+    "watch": [
+     "نسخة 2027 في الرياض وتوسيع برنامج الأندية إلى 100 فريق.",
+     "استراتيجية Team Falcons لاستعادة اللقب."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "AG.AL以5,300分夺得2026年电竞世界杯俱乐部锦标赛冠军及700万美元奖金，力压Team Falcons（4,600分）、Vitality（3,300分）、NAVI（2,950分）和Team Liquid（2,700分）。",
+     "冠军在最后一个周末才决出：AG.AL需要在首届电竞世界杯Trackmania赛事中进入前三，结果法国选手Gwen直接夺冠（13万美元）。",
+     "8月23日闭幕式上，马克龙为冠军颁奖，沙特王储穆罕默德·本·萨勒曼出席。",
+     "本届数据：奖金池7500万美元，2000多名选手、200家俱乐部、24款游戏共25项赛事，观众8.5亿（同比增长13%），售出门票17.5万张（增长94%）。",
+     "收视峰值430万出现在英雄联盟赛事期间。电竞世界杯将于2027年回到利雅得，CROSSFIRE、堡垒之夜和PUBG已确认参赛。"
+    ],
+    "ctx": [
+     "本届赛事在临近开幕时由利雅得移至巴黎，是首届在沙特以外举办的电竞世界杯。Team Falcons曾夺得前两届俱乐部锦标赛冠军。"
+    ],
+    "analysis": [
+     "中国俱乐部凭借法国选手在小众项目上夺冠，体现了俱乐部锦标赛的逻辑：多项目的厚度比单一大项目的统治更重要。",
+     "对整个生态而言，巴黎的收视和票房数据巩固了电竞世界杯的大赛地位。法国总统与沙特王储同时出席，也显示出电竞所具有的外交意义。"
+    ],
+    "watch": [
+     "利雅得2027年电竞世界杯，以及俱乐部计划扩展至100支队伍。",
+     "Team Falcons夺回冠军的策略。"
+    ]
+   }
   },
   {
    "id": 180,
@@ -8395,7 +9747,87 @@
    "take_ar": "دخول Fortnite إلى كأس العالم يمنح الأندية مصدرًا جديدًا للنقاط والظهور في سباق بطولة الأندية.",
    "title_zh": "EWC堡垒之夜Reload：BIG双人组创造连冠历史",
    "body_zh": "BIG的vic0和Malibuca经过13局决赛，赢得电竞世界杯首届堡垒之夜Reload冠军。他们成为堡垒之夜史上首个连续赢得两项大型线下赛的双人组，vic0当选MVP。",
-   "take_zh": "堡垒之夜加入EWC，为俱乐部争夺俱乐部冠军提供了新的积分和曝光来源。"
+   "take_zh": "堡垒之夜加入EWC，为俱乐部争夺俱乐部冠军提供了新的积分和曝光来源。",
+   "deep": {
+    "facts": [
+     "La finale du premier Fortnite Reload Championship de l’Esports World Cup a réuni 20 duos sur 13 parties, avec un seuil de 350 points pour devenir éligible à la victoire.",
+     "vic0 et Malibuca (BIG) l’emportent avec 499 points, en concluant par une Victory Royale à 8 éliminations. Aurora termine deuxième.",
+     "BIG touche 260 000 $. vic0, élu MVP avec 32 éliminations sur les finales, reçoit un bonus de 25 000 $.",
+     "BIG devient la première équipe de l’histoire de Fortnite à gagner deux grands événements LAN d’affilée, après le Major 1 de la FNCS 2026.",
+     "Selon Euronews, le duo a été sacré lors de la dernière semaine de l’EWC à Paris."
+    ],
+    "ctx": [
+     "Le Reload est un format en duos, plus court et plus nerveux que le battle royale classique. Fortnite fait partie des jeux déjà confirmés pour l’EWC 2027 à Riyad."
+    ],
+    "analysis": [
+     "L’arrivée de Fortnite à l’EWC ouvre aux clubs une nouvelle source de points pour le Club Championship et une exposition auprès d’un public jeune. Le Reload, plus court et plus nerveux, se prête bien au format événementiel.",
+     "Pour BIG, ce doublé après le Major 1 de la FNCS confirme un duo capable de gérer la pression des grandes LAN, avec un vic0 décisif dans la dernière partie."
+    ],
+    "watch": [
+     "Le Fortnite Reload Championship 2027, prévu de nouveau à l’EWC.",
+     "La suite de la saison FNCS pour vic0 et Malibuca."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The first Fortnite Reload Championship final at the Esports World Cup featured 20 duos over 13 games, with a 350-point threshold to become eligible to win.",
+     "vic0 and Malibuca (BIG) won with 499 points, finishing with an 8-elimination Victory Royale. Aurora finished second.",
+     "BIG earns $260,000. vic0, named MVP with 32 eliminations in the finals, receives a $25,000 bonus.",
+     "BIG becomes the first team in Fortnite history to win two major LAN events in a row, after FNCS 2026 Major 1.",
+     "According to Euronews, the duo was crowned during the EWC’s final week in Paris."
+    ],
+    "ctx": [
+     "Reload is a duos format, shorter and faster than classic battle royale. Fortnite is among the games already confirmed for EWC 2027 in Riyadh."
+    ],
+    "analysis": [
+     "Fortnite’s arrival at the EWC gives clubs a new source of Club Championship points and exposure to a young audience. Reload, shorter and faster, suits the event format well.",
+     "For BIG, this double after FNCS Major 1 confirms a duo able to handle big-LAN pressure, with vic0 decisive in the final game."
+    ],
+    "watch": [
+     "The 2027 Fortnite Reload Championship, again planned at the EWC.",
+     "The rest of the FNCS season for vic0 and Malibuca."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "جمع نهائي أول Fortnite Reload Championship في كأس العالم للرياضات الإلكترونية 20 ثنائيًا على 13 مباراة، مع عتبة 350 نقطة للتأهل إلى حسم اللقب.",
+     "فاز vic0 وMalibuca (BIG) برصيد 499 نقطة، وختما بانتصار Victory Royale مع 8 إقصاءات. وحلّ Aurora ثانيًا.",
+     "يحصل BIG على 260,000 دولار، وينال vic0، أفضل لاعب بـ32 إقصاءً في النهائيات، مكافأة قدرها 25,000 دولار.",
+     "أصبح BIG أول فريق في تاريخ Fortnite يفوز بحدثين حضوريين كبيرين متتاليين بعد Major 1 في FNCS 2026.",
+     "بحسب Euronews، توّج الثنائي خلال الأسبوع الأخير من البطولة في باريس."
+    ],
+    "ctx": [
+     "Reload صيغة ثنائية أقصر وأسرع من باتل رويال التقليدي. وFortnite من الألعاب المؤكدة لنسخة 2027 في الرياض."
+    ],
+    "analysis": [
+     "يفتح دخول Fortnite إلى البطولة أمام الأندية مصدرًا جديدًا لنقاط بطولة الأندية وظهورًا أمام جمهور شاب. ويتلاءم Reload، الأقصر والأسرع، جيدًا مع صيغة الأحداث.",
+     "بالنسبة لـBIG، تؤكد هذه الثنائية بعد Major 1 في FNCS أن الثنائي قادر على تحمل ضغط البطولات الحضورية الكبرى، مع دور حاسم لـvic0 في المباراة الأخيرة."
+    ],
+    "watch": [
+     "Fortnite Reload Championship 2027 المقرر مجددًا في البطولة.",
+     "بقية موسم FNCS لـvic0 وMalibuca."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "首届电竞世界杯Fortnite Reload Championship决赛共20组双人队伍、13局比赛，达到350分即可获得夺冠资格。",
+     "vic0与Malibuca（BIG）以499分夺冠，最后一局8杀吃鸡收官。Aurora获得亚军。",
+     "BIG获得26万美元。vic0以决赛32次淘汰当选MVP，额外获得2.5万美元奖金。",
+     "继2026年FNCS Major 1之后，BIG成为堡垒之夜史上首支连续赢得两项大型线下赛的队伍。",
+     "据Euronews报道，两人在巴黎电竞世界杯最后一周夺冠。"
+    ],
+    "ctx": [
+     "Reload是双人模式，比经典大逃杀节奏更快、时长更短。堡垒之夜已确认将参加2027年利雅得电竞世界杯。"
+    ],
+    "analysis": [
+     "堡垒之夜进入电竞世界杯，为俱乐部带来新的俱乐部锦标赛积分来源和面向年轻观众的曝光。节奏更快、时长更短的Reload非常适合赛事化。",
+     "对BIG而言，继FNCS Major 1之后再夺冠，证明这对组合能够承受大型线下赛的压力，vic0在最后一局发挥决定性作用。"
+    ],
+    "watch": [
+     "2027年电竞世界杯再度举办的Fortnite Reload Championship。",
+     "vic0和Malibuca在FNCS赛季余下赛事中的表现。"
+    ]
+   }
   },
   {
    "date": "2026-08-20",
@@ -8417,7 +9849,87 @@
    "take_ar": "إخفاق نادر لـ Riot بعد أشهر من تقليص الفريق في فبراير، وعلى المنظمين الذين راهنوا على دوري 2XKO مراجعة خططهم.",
    "title_zh": "Riot将于2026年12月停止2XKO的开发",
    "body_zh": "这款英雄联盟格斗游戏将在10月推出最后一名角色，12月发布最后一个补丁，此后仍可在线游玩。",
-   "take_zh": "这是Riot罕见的失败，距2月裁减团队仅数月。押注2XKO赛事的主办方必须重新规划。"
+   "take_zh": "这是Riot罕见的失败，距2月裁减团队仅数月。押注2XKO赛事的主办方必须重新规划。",
+   "deep": {
+    "facts": [
+     "Riot a annoncé le 20 août 2026 la fin du développement actif de 2XKO, son jeu de combat en duo dans l’univers de League of Legends, en décembre 2026.",
+     "Selon le studio, la rétention des joueurs est restée stable malgré de grosses mises à jour, et le jeu coûte bien plus cher à faire fonctionner qu’il ne rapporte.",
+     "Calendrier : patch 1.3.1 le 8 septembre (Lux, tous les champions débloqués, fin du mode classé), Samira comme dernier personnage en octobre, dernier correctif en décembre.",
+     "Tous les achats faits jusqu’au 20 août seront remboursés. Les serveurs restent en ligne et le jeu reste gratuit sur PC, PlayStation 5 et Xbox Series X|S.",
+     "Le circuit officiel 2XKO Competitive Series se poursuit avec ses dotations jusqu’à sa finale en novembre 2026 ; à partir de 2027, la scène passe entièrement à la communauté."
+    ],
+    "ctx": [
+     "Riot avait déjà fortement réduit l’équipe de 2XKO en février 2026. Un pack Ultimate à 39,99 $ a été proposé avec le patch de septembre."
+    ],
+    "analysis": [
+     "Un échec rare pour Riot, qui montre que la licence League of Legends ne suffit pas à garantir le succès d’un nouveau genre. Le marché des jeux de combat reste dominé par les séries historiques.",
+     "Pour les organisateurs et joueurs qui avaient investi dans le circuit 2XKO, la bascule vers un modèle communautaire signifie des dotations bien plus faibles dès 2027. C’est un rappel du risque d’investir tôt sur un nouveau jeu."
+    ],
+    "watch": [
+     "La grande finale du circuit 2XKO en novembre 2026.",
+     "Les tournois communautaires qui prendront le relais en 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 20 August 2026, Riot announced that active development of 2XKO, its 2v2 fighting game set in the League of Legends universe, will end in December 2026.",
+     "According to the studio, player retention stayed flat despite major updates, and the game costs far more to run than it brings in.",
+     "Roadmap: patch 1.3.1 on 8 September (Lux, all champions unlocked, ranked disabled), Samira as the final character in October, and a last bug-fix patch in December.",
+     "All purchases made up to 20 August will be refunded. Servers stay online and the game remains free on PC, PlayStation 5 and Xbox Series X|S.",
+     "The official 2XKO Competitive Series continues with its prize pools until its finale in November 2026; from 2027 the scene moves entirely to the community."
+    ],
+    "ctx": [
+     "Riot had already cut the 2XKO team heavily in February 2026. A $39.99 Ultimate Bundle was offered with the September patch."
+    ],
+    "analysis": [
+     "A rare failure for Riot, showing that the League of Legends brand alone cannot guarantee success in a new genre. The fighting-game market remains dominated by long-standing series.",
+     "For organisers and players who invested in the 2XKO circuit, the switch to a community model means much smaller prize pools from 2027. It is a reminder of the risk of investing early in a new game."
+    ],
+    "watch": [
+     "The 2XKO circuit grand finale in November 2026.",
+     "The community tournaments that take over in 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أعلنت Riot في 20 أغسطس 2026 انتهاء التطوير النشط للعبة 2XKO، لعبة القتال الثنائية في عالم League of Legends، في ديسمبر 2026.",
+     "بحسب الاستوديو، بقي الاحتفاظ باللاعبين ثابتًا رغم التحديثات الكبيرة، وتكلف اللعبة تشغيلًا أكثر بكثير مما تدر.",
+     "الجدول: التحديث 1.3.1 في 8 سبتمبر (Lux وفتح جميع الأبطال وإيقاف النمط المصنف)، ثم Samira كآخر شخصية في أكتوبر، وآخر إصلاح في ديسمبر.",
+     "ستُعاد قيمة جميع المشتريات التي تمت حتى 20 أغسطس. وتبقى الخوادم متاحة واللعبة مجانية على PC وPlayStation 5 وXbox Series X|S.",
+     "تستمر 2XKO Competitive Series الرسمية بجوائزها حتى نهائيها في نوفمبر 2026، وابتداءً من 2027 ينتقل المشهد بالكامل إلى المجتمع."
+    ],
+    "ctx": [
+     "كانت Riot قد قلّصت فريق 2XKO بشكل كبير في فبراير 2026. وطُرحت حزمة Ultimate بسعر 39.99 دولارًا مع تحديث سبتمبر."
+    ],
+    "analysis": [
+     "إخفاق نادر لـRiot يُظهر أن علامة League of Legends وحدها لا تضمن النجاح في نوع جديد. فسوق ألعاب القتال ما زالت تهيمن عليها السلاسل العريقة.",
+     "بالنسبة للمنظمين واللاعبين الذين استثمروا في دائرة 2XKO، يعني التحول إلى نموذج مجتمعي جوائز أقل بكثير ابتداءً من 2027، وهو تذكير بمخاطر الاستثمار المبكر في لعبة جديدة."
+    ],
+    "watch": [
+     "النهائي الكبير لدائرة 2XKO في نوفمبر 2026.",
+     "البطولات المجتمعية التي ستتسلم المشعل في 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Riot于2026年8月20日宣布，将在2026年12月停止《2XKO》的主动开发。这是一款以英雄联盟世界为背景的2v2格斗游戏。",
+     "工作室表示，尽管推出了大型更新，玩家留存依然平平，游戏运营成本远高于收入。",
+     "路线图：9月8日1.3.1版本（加入拉克丝、解锁全部英雄、关闭排位），10月加入最后一位角色莎弥拉，12月发布最后的修复补丁。",
+     "8月20日前的所有消费将退款。服务器继续运营，游戏在PC、PlayStation 5和Xbox Series X|S上保持免费。",
+     "官方2XKO Competitive Series将保留奖金继续进行，直至2026年11月的总决赛；2027年起赛事将完全交由社区举办。"
+    ],
+    "ctx": [
+     "Riot已在2026年2月大幅缩减《2XKO》团队。9月的版本更新同时推出了39.99美元的终极礼包。"
+    ],
+    "analysis": [
+     "这是Riot少见的失败，说明仅靠英雄联盟IP无法保证新品类的成功。格斗游戏市场仍由老牌系列主导。",
+     "对投入2XKO赛事的主办方和选手来说，转为社区模式意味着2027年起奖金将大幅减少，这也提醒人们过早押注新游戏的风险。"
+    ],
+    "watch": [
+     "2026年11月的2XKO赛事总决赛。",
+     "2027年接棒的社区赛事。"
+    ]
+   }
   },
   {
    "date": "2026-08-19",
@@ -8439,7 +9951,87 @@
    "take_ar": "مؤشر سلبي لـ LFL: جمهور أقل، وفعاليات أقل، والآن بلا منظم.",
    "title_zh": "Webedia退出LFL的运营",
    "body_zh": "自2019年起担任联赛运营方的Webedia宣布退出，LFL必须为2027年寻找新的运营方。2026年联赛没有举办任何线下活动。",
-   "take_zh": "对LFL而言是个坏信号：观众减少、活动减少，如今连运营方都没有了。"
+   "take_zh": "对LFL而言是个坏信号：观众减少、活动减少，如今连运营方都没有了。",
+   "deep": {
+    "facts": [
+     "Selon Sheep Esports, Webedia n’organisera plus la LFL à partir de 2027, mettant fin à huit années d’implication depuis la création de la ligue en 2019. L’information a d’abord été révélée par le podcast On Refait Le Nash.",
+     "Webedia, qui avait aussi organisé l’EMEA Masters en 2024 et 2025, n’en était plus chargé en 2026 : l’entreprise poursuit son retrait de l’esport.",
+     "Son ancien responsable esport, Bertrand Amar, a quitté le groupe en décembre 2025 et cofondé NEO avec Matthieu Dallon ; NEO a repris l’EMEA Masters et d’autres événements.",
+     "La LFL connaissait déjà des difficultés en 2026, avec la suppression de la deuxième division, remplacée par la Nexus League au faible écho.",
+     "Le 7 décembre 2026, Riot a annoncé que Gozulting reprendrait l’organisation de la LFL et du Nexus Tour dès 2027, avec trois splits et des montées et descentes à chaque split."
+    ],
+    "ctx": [
+     "La ligue espagnole avait connu une situation comparable plus tôt dans l’année. Plusieurs organisations ont quitté la LFL pendant l’intersaison, dont Vitality.Bee et Joblife."
+    ],
+    "analysis": [
+     "Le départ de l’organisateur historique a fragilisé la LFL pendant plusieurs mois et poussé plusieurs clubs à partir. La reprise par Gozulting évite une rupture, mais avec une ligue aux moyens probablement plus réduits.",
+     "Le passage à un système de montées et descentes à chaque split rend la LFL plus ouverte, mais aussi plus incertaine pour les sponsors des clubs, qui n’ont plus de garantie de présence sur toute la saison."
+    ],
+    "watch": [
+     "Le format détaillé de la LFL 2027, annoncé en décembre.",
+     "La liste des clubs engagés pour la première saison sous Gozulting."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "According to Sheep Esports, Webedia will no longer organise the LFL from 2027, ending eight years of involvement since the league’s creation in 2019. The news was first revealed by the On Refait Le Nash podcast.",
+     "Webedia, which had also run the EMEA Masters in 2024 and 2025, was no longer in charge of it in 2026: the company is continuing its withdrawal from esports.",
+     "Its former head of esports, Bertrand Amar, left in December 2025 and co-founded NEO with Matthieu Dallon; NEO took over the EMEA Masters and other events.",
+     "The LFL was already struggling in 2026, with the removal of its second division, replaced by the little-followed Nexus League.",
+     "On 7 December 2026, Riot announced that Gozulting will take over the LFL and the Nexus Tour from 2027, with three splits and promotion and relegation every split."
+    ],
+    "ctx": [
+     "Spain’s league faced a similar situation earlier in the year. Several organisations left the LFL during the off-season, including Vitality.Bee and Joblife."
+    ],
+    "analysis": [
+     "The departure of the historic organiser weakened the LFL for several months and pushed several clubs out. Gozulting’s takeover avoids a break, but likely with a leaner league.",
+     "Moving to promotion and relegation every split makes the LFL more open, but also less predictable for club sponsors, who lose the guarantee of a full season."
+    ],
+    "watch": [
+     "The detailed LFL 2027 format, due in December.",
+     "The list of clubs taking part in the first Gozulting season."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "بحسب Sheep Esports، لن تنظم Webedia دوري LFL ابتداءً من 2027، منهيةً ثماني سنوات من المشاركة منذ إنشاء الدوري في 2019. وكان بودكاست On Refait Le Nash أول من كشف الخبر.",
+     "لم تعد Webedia، التي نظمت أيضًا EMEA Masters في 2024 و2025، مسؤولة عنها في 2026، إذ تواصل الشركة انسحابها من الرياضات الإلكترونية.",
+     "غادر مسؤولها السابق عن الرياضات الإلكترونية برتران أمار في ديسمبر 2025 وأسس NEO مع ماتيو دالون، وتسلّمت NEO تنظيم EMEA Masters وفعاليات أخرى.",
+     "كانت LFL تعاني أصلًا في 2026 بعد إلغاء الدرجة الثانية واستبدالها بـNexus League التي لم تلقَ صدى كبيرًا.",
+     "في 7 ديسمبر 2026 أعلنت Riot أن Gozulting ستتولى تنظيم LFL وNexus Tour ابتداءً من 2027، بثلاث مراحل وصعود وهبوط في كل مرحلة."
+    ],
+    "ctx": [
+     "عاش الدوري الإسباني وضعًا مشابهًا في وقت سابق من العام. وغادرت عدة منظمات LFL خلال فترة التوقف، منها Vitality.Bee وJoblife."
+    ],
+    "analysis": [
+     "أضعف رحيل المنظم التاريخي LFL لعدة أشهر ودفع عدة أندية إلى المغادرة. ويجنّب تسلّم Gozulting القطيعة، لكن على الأرجح بدوري ذي موارد أقل.",
+     "يجعل اعتماد الصعود والهبوط في كل مرحلة LFL أكثر انفتاحًا، لكنه أقل قابلية للتنبؤ لرعاة الأندية الذين يفقدون ضمان حضور موسم كامل."
+    ],
+    "watch": [
+     "الصيغة التفصيلية لـLFL 2027 المنتظرة في ديسمبر.",
+     "قائمة الأندية المشاركة في الموسم الأول تحت إدارة Gozulting."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "据Sheep Esports报道，Webedia将从2027年起不再运营LFL，结束自2019年联赛创立以来长达八年的参与。消息最早由播客On Refait Le Nash披露。",
+     "曾在2024和2025年运营EMEA Masters的Webedia，2026年已不再负责该赛事，公司正持续退出电竞领域。",
+     "其前电竞负责人Bertrand Amar于2025年12月离职，与Matthieu Dallon共同创立NEO，后者接手了EMEA Masters等赛事。",
+     "LFL在2026年已面临困难：取消了二级联赛，取而代之的Nexus League反响平平。",
+     "2026年12月7日，Riot宣布Gozulting将从2027年起接手LFL和Nexus Tour，联赛分三个赛段，每个赛段结束都有升降级。"
+    ],
+    "ctx": [
+     "西班牙联赛今年早些时候也经历过类似情况。休赛期多家组织退出LFL，包括Vitality.Bee和Joblife。"
+    ],
+    "analysis": [
+     "传统运营方的离开让LFL动荡了数月，并促使多家俱乐部退出。Gozulting接手避免了断档，但联赛资源可能更为有限。",
+     "每个赛段实行升降级让LFL更加开放，但对俱乐部赞助商来说也更难预测，因为不再保证整季都能参赛。"
+    ],
+    "watch": [
+     "12月公布的LFL 2027详细赛制。",
+     "Gozulting运营首季的参赛俱乐部名单。"
+    ]
+   }
   },
   {
    "date": "2026-08-18",
