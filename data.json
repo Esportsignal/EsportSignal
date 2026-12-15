@@ -893,7 +893,87 @@
    "take_ar": "يوسع T1 علامته خارج League of Legends، وهي ورقة قوية أمام الرعاة في سباق الأندية متعددة الألعاب.",
    "title_zh": "T1在七图大战后加冕守望先锋世界冠军",
    "body_zh": "在广州举行的OWCS世界总决赛上，T1以4-3击败ZETA DIVISION；Proud当选MVP，Crazy Raccoon获得第三。T1此前已在釜山的亚洲总决赛中4-1击败Crazy Raccoon夺冠。",
-   "take_zh": "T1的品牌影响力延伸到英雄联盟之外，这在多项目俱乐部竞争中是吸引赞助商的有力卖点。"
+   "take_zh": "T1的品牌影响力延伸到英雄联盟之外，这在多项目俱乐部竞争中是吸引赞助商的有力卖点。",
+   "deep": {
+    "facts": [
+     "Les World Finals de l’OWCS 2026 se sont jouées à Guangzhou, en Chine, avec 12 équipes au départ ; la grande finale s’est disputée au meilleur des sept cartes.",
+     "T1 a mené 3-0 (Lijiang Tower, Aatlis, Esperança) avant que ZETA DIVISION n’égalise sur Rialto, King’s Row et Watchpoint: Gimsvotn. T1 a gagné la septième carte, New Junk City, 3-1.",
+     "T1 avait battu Crazy Raccoon 3-2 en finale du winner bracket ; ZETA DIVISION avait ensuite éliminé Crazy Raccoon 3-0 en finale du loser bracket.",
+     "Classement final : 1. T1, 2. ZETA DIVISION, 3. Crazy Raccoon, 4. Dallas Fuel, 5-6. Weibo Gaming et Team Liquid, 7-8. Spacestation Gaming et Team Peps.",
+     "TSM, Twisted Minds, All Gamers et VARREL ont terminé entre la 9e et la 12e place."
+    ],
+    "ctx": [
+     "Les trois premières places reviennent à des équipes d’Asie de l’Est (Corée et Japon). Dallas Fuel, ancien club de l’Overwatch League, prend la 4e place. L’OWCS a remplacé l’Overwatch League en 2024."
+    ],
+    "analysis": [
+     "Le scénario de la finale, avec un retour de 0-3 à 3-3 de ZETA, montre la profondeur du haut niveau asiatique : l’écart entre les trois premiers est minime. Pour les organisateurs, une finale en sept cartes entre un club coréen et un club japonais est un produit fort sur les deux marchés.",
+     "Pour T1, déjà la marque la plus puissante de League of Legends, un titre mondial sur Overwatch renforce le positionnement multi-jeux. Les sponsors du club peuvent désormais activer leur partenariat sur plusieurs communautés avec un statut de champion."
+    ],
+    "watch": [
+     "Le début de l’OWCS 2027, avec le Bootcamp et le Champions Clash, et le retour des Contenders.",
+     "Les éventuels changements d’effectif chez ZETA DIVISION et Crazy Raccoon après la finale."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The OWCS 2026 World Finals were held in Guangzhou, China, with 12 teams starting; the grand final was a best-of-seven.",
+     "T1 led 3-0 (Lijiang Tower, Aatlis, Esperança) before ZETA DIVISION levelled on Rialto, King’s Row and Watchpoint: Gimsvotn. T1 won the seventh map, New Junk City, 3-1.",
+     "T1 beat Crazy Raccoon 3-2 in the upper-bracket final; ZETA DIVISION then knocked out Crazy Raccoon 3-0 in the lower-bracket final.",
+     "Final standings: 1. T1, 2. ZETA DIVISION, 3. Crazy Raccoon, 4. Dallas Fuel, 5–6. Weibo Gaming and Team Liquid, 7–8. Spacestation Gaming and Team Peps.",
+     "TSM, Twisted Minds, All Gamers and VARREL finished 9th–12th."
+    ],
+    "ctx": [
+     "The top three are all East Asian teams (Korea and Japan). Former Overwatch League club Dallas Fuel finished fourth. OWCS replaced the Overwatch League in 2024."
+    ],
+    "analysis": [
+     "The final’s script, with ZETA fighting back from 0-3 to 3-3, shows how deep the Asian top tier is: the gap between the top three is tiny. For organisers, a seven-map final between a Korean and a Japanese club is a strong product in both markets.",
+     "For T1, already League of Legends’ most powerful brand, a world title in Overwatch strengthens its multi-game positioning. The club’s sponsors can now activate across several communities with champion status."
+    ],
+    "watch": [
+     "The start of OWCS 2027, with Bootcamp, the Champions Clash and the return of Contenders.",
+     "Any roster changes at ZETA DIVISION and Crazy Raccoon after the final."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيمت النهائيات العالمية لـOWCS 2026 في غوانغجو بالصين بمشاركة 12 فريقًا، وجرى النهائي الكبير بنظام الأفضل في سبع خرائط.",
+     "تقدّم T1 بنتيجة 3-0 (Lijiang Tower وAatlis وEsperança)، ثم عادل ZETA DIVISION النتيجة على Rialto وKing’s Row وWatchpoint: Gimsvotn، قبل أن يفوز T1 بالخريطة السابعة New Junk City بنتيجة 3-1.",
+     "تغلّب T1 على Crazy Raccoon بنتيجة 3-2 في نهائي الجهة العليا، ثم أقصى ZETA DIVISION فريق Crazy Raccoon بنتيجة 3-0 في نهائي الجهة السفلى.",
+     "الترتيب النهائي: 1. T1، 2. ZETA DIVISION، 3. Crazy Raccoon، 4. Dallas Fuel، 5-6. Weibo Gaming وTeam Liquid، 7-8. Spacestation Gaming وTeam Peps.",
+     "أنهت فرق TSM وTwisted Minds وAll Gamers وVARREL البطولة بين المركزين التاسع والثاني عشر."
+    ],
+    "ctx": [
+     "المراكز الثلاثة الأولى كلها لفرق من شرق آسيا (كوريا واليابان). وحلّ Dallas Fuel، النادي السابق في Overwatch League، رابعًا. وقد حلّت OWCS محل Overwatch League في 2024."
+    ],
+    "analysis": [
+     "يُظهر سيناريو النهائي، مع عودة ZETA من 0-3 إلى 3-3، عمق المستوى الآسيوي الأعلى، إذ إن الفارق بين الثلاثة الأوائل ضئيل. وبالنسبة للمنظمين، يمثّل نهائي من سبع خرائط بين نادٍ كوري وآخر ياباني منتجًا قويًا في السوقين.",
+     "أما T1، العلامة الأقوى أصلًا في League of Legends، فيعزز لقبه العالمي في Overwatch تموضعه كنادٍ متعدد الألعاب. ويمكن لرعاة النادي الآن تفعيل شراكاتهم في عدة مجتمعات بصفة البطل."
+    ],
+    "watch": [
+     "انطلاق OWCS 2027 مع Bootcamp وChampions Clash وعودة Contenders.",
+     "أي تغييرات في تشكيلتي ZETA DIVISION وCrazy Raccoon بعد النهائي."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年OWCS全球总决赛在中国广州举行，12支队伍参赛，总决赛采用七局四胜制。",
+     "T1先在漓江塔、Aatlis和Esperança连下三图，ZETA DIVISION随后在Rialto、国王大道和监测站：格米斯沃特扳成3比3。T1在第七图New Junk City以3比1取胜。",
+     "胜者组决赛T1以3比2击败Crazy Raccoon；败者组决赛ZETA DIVISION以3比0淘汰Crazy Raccoon。",
+     "最终排名：1. T1，2. ZETA DIVISION，3. Crazy Raccoon，4. Dallas Fuel，5-6名 Weibo Gaming和Team Liquid，7-8名 Spacestation Gaming和Team Peps。",
+     "TSM、Twisted Minds、All Gamers和VARREL获得第9至12名。"
+    ],
+    "ctx": [
+     "前三名均为东亚队伍（韩国和日本）。前守望先锋联赛俱乐部Dallas Fuel获得第四名。OWCS于2024年取代了守望先锋联赛。"
+    ],
+    "analysis": [
+     "ZETA从0比3追到3比3的决赛走势，体现了亚洲顶级队伍的厚度：前三名之间差距极小。对主办方而言，韩国与日本俱乐部之间的七局大战，在两个市场都极具号召力。",
+     "对本已是英雄联盟最强品牌的T1来说，守望先锋世界冠军进一步巩固了其多项目俱乐部的定位。俱乐部赞助商如今可以冠军身份覆盖多个玩家社群。"
+    ],
+    "watch": [
+     "OWCS 2027的开局：Bootcamp、Champions Clash以及挑战者赛的回归。",
+     "决赛后ZETA DIVISION和Crazy Raccoon是否调整阵容。"
+    ]
+   }
   },
   {
    "id": 196,
@@ -915,7 +995,87 @@
    "take_ar": "ثلاث حلبات منفصلة تمنح الأندية والرعاة مداخل أكثر، مقابل جدول أكثر ازدحامًا للاعبين.",
    "title_zh": "堡垒之夜公布2027年赛程：“堡垒之夜世界锦标赛”登场",
    "body_zh": "Epic将FNCS全球总决赛更名为堡垒之夜世界锦标赛，定于2027年9月举行，Major改为资格赛。大逃杀模式回归三人组，Reload赛事将在电竞世界杯收官，并新设零建造和手游锦标赛。",
-   "take_zh": "三条独立赛道为俱乐部和赞助商提供了更多切入点，代价是选手的赛程更加密集。"
+   "take_zh": "三条独立赛道为俱乐部和赞助商提供了更多切入点，代价是选手的赛程更加密集。",
+   "deep": {
+    "facts": [
+     "Le calendrier a été publié le 5 décembre 2026 par Fortnite Competitive. Les dates peuvent encore changer.",
+     "Changements de noms : la FNCS Global Championship devient le Fortnite World Championship, les Majors FNCS deviennent des World Championship Qualifiers et la Reload Elite Series devient le Fortnite Reload Championship.",
+     "Battle Royale en trios : Qualifier 1 du 13 au 28 février, Showcase en LAN studio les 22 et 23 mai, Qualifier 2 du 17 juillet au 1er août, puis le World Championship en septembre.",
+     "Reload en duos : Qualifier 1 du 16 au 31 janvier sur la carte Oasis, Showcase les 13 et 14 mars, Qualifier 2 du 24 avril au 9 mai, puis le Reload Championship à l’Esports World Cup en juillet-août.",
+     "Un championnat Zero Build (joué en Reload, l’été) et un championnat mobile (l’été) sont ajoutés. Les dotations ne sont pas encore annoncées."
+    ],
+    "ctx": [
+     "En 2026, la grande finale de la FNCS Global Championship avait eu lieu les 26 et 27 septembre. Le passage au nom « World Championship » renvoie à la Coupe du monde Fortnite de 2019, l’événement fondateur de l’esport sur le jeu."
+    ],
+    "analysis": [
+     "Epic organise désormais trois circuits distincts : Battle Royale classique, Reload et Zero Build, plus le mobile. C’est autant de portes d’entrée pour des clubs et des sponsors qui ne pouvaient pas viser le seul circuit principal, mais aussi une dispersion du public.",
+     "L’intégration du Reload à l’Esports World Cup renforce le lien entre Epic et l’organisateur saoudien. Pour les joueurs, le calendrier devient très chargé entre janvier et août, ce qui favorise les structures capables de payer plusieurs équipes."
+    ],
+    "watch": [
+     "L’annonce des dotations et du lieu du Fortnite World Championship.",
+     "Les formats et qualifications des championnats Zero Build et mobile."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The calendar was published on 5 December 2026 by Fortnite Competitive. Dates are still subject to change.",
+     "Renames: the FNCS Global Championship becomes the Fortnite World Championship, FNCS Majors become World Championship Qualifiers, and the Reload Elite Series becomes the Fortnite Reload Championship.",
+     "Trios Battle Royale: Qualifier 1 from 13 to 28 February, a studio LAN Showcase on 22–23 May, Qualifier 2 from 17 July to 1 August, then the World Championship in September.",
+     "Duos Reload: Qualifier 1 from 16 to 31 January on the Oasis map, Showcase on 13–14 March, Qualifier 2 from 24 April to 9 May, then the Reload Championship at the Esports World Cup in July–August.",
+     "A Zero Build championship (played in Reload, in summer) and a mobile championship (summer) are added. Prize pools have not been announced yet."
+    ],
+    "ctx": [
+     "In 2026, the FNCS Global Championship grand finals took place on 26–27 September. The “World Championship” name echoes the 2019 Fortnite World Cup, the game’s founding esports event."
+    ],
+    "analysis": [
+     "Epic now runs three separate circuits: classic Battle Royale, Reload and Zero Build, plus mobile. That creates more entry points for clubs and sponsors who could not target the main circuit alone, but also splits the audience.",
+     "Bringing Reload into the Esports World Cup tightens the link between Epic and the Saudi organiser. For players, the January–August calendar becomes very busy, which favours organisations able to fund several teams."
+    ],
+    "watch": [
+     "Announcements of prize pools and the Fortnite World Championship venue.",
+     "Formats and qualification paths for the Zero Build and mobile championships."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "نشر حساب Fortnite Competitive الروزنامة في 5 ديسمبر 2026، وما زالت المواعيد قابلة للتغيير.",
+     "تغييرات في الأسماء: تصبح FNCS Global Championship بطولة Fortnite World Championship، وتصبح FNCS Majors تصفيات World Championship Qualifiers، وتصبح Reload Elite Series بطولة Fortnite Reload Championship.",
+     "Battle Royale بنظام الثلاثي: التصفيات الأولى من 13 إلى 28 فبراير، وعرض Showcase في استوديو يومي 22 و23 مايو، والتصفيات الثانية من 17 يوليو إلى 1 أغسطس، ثم بطولة العالم في سبتمبر.",
+     "Reload بنظام الثنائي: التصفيات الأولى من 16 إلى 31 يناير على خريطة Oasis، وShowcase يومي 13 و14 مارس، والتصفيات الثانية من 24 أبريل إلى 9 مايو، ثم Reload Championship ضمن كأس العالم للرياضات الإلكترونية في يوليو وأغسطس.",
+     "أُضيفت بطولة Zero Build (تُلعب في Reload صيفًا) وبطولة للهاتف (صيفًا). ولم تُعلن الجوائز بعد."
+    ],
+    "ctx": [
+     "في 2026 أُقيم النهائي الكبير لـFNCS Global Championship يومي 26 و27 سبتمبر. ويستحضر اسم «World Championship» كأس العالم لـFortnite عام 2019، الحدث المؤسس للرياضات الإلكترونية في اللعبة."
+    ],
+    "analysis": [
+     "تدير Epic الآن ثلاث دوائر منفصلة: Battle Royale الكلاسيكي وReload وZero Build، إضافة إلى الهاتف. وهذا يفتح مداخل أكثر للأندية والرعاة الذين لم يكن بوسعهم استهداف الدائرة الرئيسية وحدها، لكنه يشتت الجمهور أيضًا.",
+     "إدراج Reload في كأس العالم للرياضات الإلكترونية يوثّق العلاقة بين Epic والمنظم السعودي. وبالنسبة للاعبين، تصبح الروزنامة مزدحمة جدًا بين يناير وأغسطس، ما يصب في مصلحة المنظمات القادرة على تمويل عدة فرق."
+    ],
+    "watch": [
+     "الإعلان عن الجوائز ومكان Fortnite World Championship.",
+     "صيغ بطولتي Zero Build والهاتف ومسارات التأهل إليهما."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Fortnite Competitive于2026年12月5日公布赛历，日期仍可能调整。",
+     "更名：FNCS Global Championship改为Fortnite World Championship，FNCS Majors改为World Championship Qualifiers，Reload Elite Series改为Fortnite Reload Championship。",
+     "三人大逃杀：第一轮资格赛2月13日至28日，5月22日至23日举行线下Showcase，第二轮资格赛7月17日至8月1日，9月举行世界锦标赛。",
+     "双人Reload：第一轮资格赛1月16日至31日（Oasis地图），3月13日至14日举行Showcase，第二轮资格赛4月24日至5月9日，7月至8月在电竞世界杯举行Reload Championship。",
+     "新增Zero Build锦标赛（以Reload模式进行，夏季）和手游锦标赛（夏季）。奖金尚未公布。"
+    ],
+    "ctx": [
+     "2026年FNCS Global Championship总决赛于9月26日至27日举行。“世界锦标赛”这一名称让人想起2019年的堡垒之夜世界杯，那是该游戏电竞的奠基性赛事。"
+    ],
+    "analysis": [
+     "Epic如今运营三条独立赛道：经典大逃杀、Reload和Zero Build，外加手游。这为无法只押注主赛道的俱乐部和赞助商提供了更多入口，但也分散了观众。",
+     "将Reload纳入电竞世界杯，加深了Epic与沙特主办方的绑定。对选手而言，1月到8月的赛程将非常密集，更有利于能够同时供养多支队伍的俱乐部。"
+    ],
+    "watch": [
+     "奖金及Fortnite World Championship举办地的公布。",
+     "Zero Build和手游锦标赛的赛制与晋级路线。"
+    ]
+   }
   },
   {
    "date": "2026-12-05",
@@ -937,7 +1097,87 @@
    "take_ar": "يعيد الحدث النقاش بين الاستعراض والمنافسة خلال فترة التوقف، وهو بالنسبة لـ Red Bull واجهة للعلامة التجارية يتصدرها T1.",
    "title_zh": "Red Bull League of Its Own：巴塞罗那的一日表演赛",
    "body_zh": "T1、G2、Karmine Corp和Movistar KOI在巴达洛纳以另类赛制交手，选手们打起了不熟悉的位置。Peyz打野，Faker和Rekkles共同走下路。",
-   "take_zh": "这项赛事在休赛期再次引发表演与竞技之争。对Red Bull而言，这首先是一场由T1领衔的品牌秀。"
+   "take_zh": "这项赛事在休赛期再次引发表演与竞技之争。对Red Bull而言，这首先是一场由T1领衔的品牌秀。",
+   "deep": {
+    "facts": [
+     "L’édition 2026 du Red Bull League of Its Own s’est tenue le 5 décembre, sur une seule journée de matchs courts au format exhibition.",
+     "Quatre clubs (Karmine Corp, Movistar KOI, G2 et T1) étaient présents, ainsi que deux sélections nationales gardées secrètes jusqu’au jour J : la France et l’Espagne.",
+     "Résultats : la KC bat Movistar KOI, KOI bat G2, la France bat l’Espagne, et la KC inflige à T1 sa seule défaite de la journée. KC et T1 terminent avec deux victoires chacun.",
+     "Côté rôles : Peyz (T1) joue jungle, Rekkles et Faker partagent la voie du bas, Caps joue support aux côtés de Faker, et Rekkles change de camp pour affronter G2.",
+     "C’était la dernière émission présentée par Eefje « Sjokz » Depoortere avant sa pause prévue début 2027. Le documentaire Red Bull consacré à Los Ratones a été diffusé après l’événement."
+    ],
+    "ctx": [
+     "Le League of Its Own est un rendez-vous d’intersaison créé par Red Bull, qui réunit chaque année des équipes de premier plan dans un cadre festif. La saison régulière des ligues reprend environ un mois plus tard."
+    ],
+    "analysis": [
+     "Ce type d’événement sert d’abord les marques : Red Bull obtient T1 et Faker en tête d’affiche, et les clubs européens profitent de cette exposition pour présenter leurs nouveaux effectifs dans un cadre sans enjeu.",
+     "Les échanges de joueurs et de postes rendent les résultats peu significatifs sportivement. En revanche, l’affluence et l’intérêt pour les sélections nationales montrent qu’il existe une demande pour des formats alternatifs pendant l’intersaison."
+    ],
+    "watch": [
+     "La reprise des ligues régionales en janvier, avec les nouveaux effectifs vus à l’événement.",
+     "Le remplacement de Sjokz à la présentation pendant sa pause."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The 2026 Red Bull League of Its Own took place on 5 December as a single day of short exhibition matches.",
+     "Four clubs (Karmine Corp, Movistar KOI, G2 and T1) took part, along with two national teams kept secret until the day: France and Spain.",
+     "Results: KC beat Movistar KOI, KOI beat G2, France beat Spain, and KC handed T1 its only loss of the day. KC and T1 both finished with two wins.",
+     "Roles: Peyz (T1) played jungle, Rekkles and Faker shared the bot lane, Caps played support alongside Faker, and Rekkles switched sides to face G2.",
+     "It was Eefje “Sjokz” Depoortere’s last hosting job before her planned early-2027 break. Red Bull’s Los Ratones documentary aired after the event."
+    ],
+    "ctx": [
+     "League of Its Own is a Red Bull off-season event that brings top teams together each year in a festive setting. Regular league play resumes about a month later."
+    ],
+    "analysis": [
+     "Events like this mainly serve brands: Red Bull gets T1 and Faker as headliners, and European clubs use the exposure to show off new rosters with nothing at stake.",
+     "Player and role swaps make the results meaningless in sporting terms. The crowd and interest in the national teams, however, show demand for alternative formats during the off-season."
+    ],
+    "watch": [
+     "The return of regional leagues in January with the new rosters seen at the event.",
+     "Who replaces Sjokz as host during her break."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيمت نسخة 2026 من Red Bull League of Its Own يوم 5 ديسمبر، في يوم واحد من المباريات الاستعراضية القصيرة.",
+     "شاركت أربعة أندية (Karmine Corp وMovistar KOI وG2 وT1)، إلى جانب منتخبين وطنيين ظلّا سريين حتى يوم الحدث: فرنسا وإسبانيا.",
+     "النتائج: فاز KC على Movistar KOI، وفاز KOI على G2، وفازت فرنسا على إسبانيا، وألحق KC بـT1 خسارته الوحيدة في اليوم. وأنهى KC وT1 اليوم بانتصارين لكل منهما.",
+     "في الأدوار: لعب Peyz (T1) في الغابة، وتقاسم Rekkles وFaker المسار السفلي، ولعب Caps دور الدعم إلى جانب Faker، فيما انتقل Rekkles إلى الطرف الآخر لمواجهة G2.",
+     "كانت هذه آخر مهمة تقديم لإيفيه «Sjokz» ديبورتير قبل استراحتها المقررة مطلع 2027. وعُرض وثائقي Red Bull عن Los Ratones بعد الحدث."
+    ],
+    "ctx": [
+     "League of Its Own حدث تنظمه Red Bull بين الموسمين، يجمع كل عام فرقًا من الصف الأول في أجواء احتفالية. ويُستأنف الموسم المنتظم للدوريات بعد نحو شهر."
+    ],
+    "analysis": [
+     "يخدم هذا النوع من الأحداث العلامات التجارية أولًا: تحصل Red Bull على T1 وFaker كعنوان رئيسي، وتستغل الأندية الأوروبية هذا الظهور لتقديم تشكيلاتها الجديدة دون رهانات.",
+     "تبادل اللاعبين والمراكز يجعل النتائج بلا قيمة رياضية تُذكر. لكن الحضور الجماهيري والاهتمام بالمنتخبات يُظهران وجود طلب على صيغ بديلة خلال فترة التوقف."
+    ],
+    "watch": [
+     "عودة الدوريات الإقليمية في يناير بالتشكيلات الجديدة التي ظهرت في الحدث.",
+     "من سيخلف Sjokz في التقديم خلال استراحتها."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年Red Bull League of Its Own于12月5日举行，为期一天，均为短时表演赛。",
+     "四家俱乐部（Karmine Corp、Movistar KOI、G2、T1）参赛，另有两支直到当天才揭晓的国家队：法国和西班牙。",
+     "赛果：KC胜Movistar KOI，KOI胜G2，法国胜西班牙，KC还送给T1当天唯一一场失利。KC和T1各取两胜。",
+     "位置方面：T1的Peyz打野，Rekkles与Faker共走下路，Caps搭档Faker打辅助，Rekkles还换边对阵G2。",
+     "这是Eefje“Sjokz”Depoortere在2027年初计划休假前的最后一次主持。活动结束后播出了Red Bull关于Los Ratones的纪录片。"
+    ],
+    "ctx": [
+     "League of Its Own是Red Bull在休赛期举办的活动，每年邀请顶级队伍在轻松的氛围中同台。各赛区常规赛约一个月后重启。"
+    ],
+    "analysis": [
+     "这类活动首先服务于品牌：Red Bull请到T1和Faker作为头牌，欧洲俱乐部则借机在无压力的环境中展示新阵容。",
+     "换人换位让比赛结果几乎没有竞技意义。但现场人气和国家队带来的关注说明，休赛期存在对另类赛制的需求。"
+    ],
+    "watch": [
+     "1月各赛区联赛重启，活动中亮相的新阵容表现如何。",
+     "Sjokz休假期间由谁接替主持。"
+    ]
+   }
   },
   {
    "date": "2026-12-04",
@@ -959,7 +1199,87 @@
    "take_ar": "إعادة طرح الأزياء المحدودة وسيلة معتادة لتنشيط المبيعات في نهاية العام.",
    "title_zh": "漫威争锋周年庆：免费赠送传说级死侍皮肤",
    "body_zh": "为庆祝周年，漫威争锋免费赠送传说级死侍“Moment Stealer”服装，商店新增三款捆绑包，并从12月4日起返场往期限定皮肤。",
-   "take_zh": "返场限定皮肤是拉动年末销售的经典手段。"
+   "take_zh": "返场限定皮肤是拉动年末销售的经典手段。",
+   "deep": {
+    "facts": [
+     "Le deuxième anniversaire de Marvel Rivals a commencé le 19 novembre 2026, avec des ajouts lors des mises à jour du 26 novembre et du 4 décembre.",
+     "Le costume légendaire « Deadpool – Moment Stealer » est gratuit via l’événement Van Dyne’s: Idea Matrix (depuis le 26 novembre), où l’on crée des costumes dans un mini-jeu pour gagner une monnaie d’échange. Il est disponible jusqu’au 21 janvier 2027.",
+     "Le plateau « Pop & Win » de l’anniversaire propose notamment White Fox, Jeff the Land Shark et Rocket Raccoon, pour 2 200 Units au maximum (hors emoji). Storm et Magik y sont ajoutés du 4 décembre au 1er janvier.",
+     "Du 4 au 31 décembre, d’anciens skins limités reviennent, dont Psylocke, Deadpool « Maid-Pool », Daredevil, Luna Snow, Invisible Woman et Cloak & Dagger.",
+     "De nouveaux lots en boutique sont ajoutés le 4 décembre, dont Human Torch et Star-Lord (ce dernier jusqu’au 1er janvier 2027)."
+    ],
+    "ctx": [
+     "Marvel Rivals, développé par NetEase, est sorti fin 2024 et s’est rapidement imposé parmi les jeux de tir en équipe les plus joués. Son modèle gratuit repose sur la vente de costumes et de passes de combat."
+    ],
+    "analysis": [
+     "Offrir un skin légendaire tout en remettant en vente des costumes limités est une mécanique classique : le cadeau ramène les joueurs, la rareté pousse ceux qui sont revenus à acheter. La période des fêtes maximise l’effet.",
+     "Pour l’écosystème compétitif, la bonne santé commerciale du jeu est la condition de son financement. Un anniversaire réussi est un signal positif pour les équipes engagées dans le circuit Ignite."
+    ],
+    "watch": [
+     "Les prochaines saisons du jeu et les éventuels skins aux couleurs des équipes du circuit Ignite.",
+     "La fin des offres limitées le 31 décembre et le 1er janvier."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Marvel Rivals’ second anniversary began on 19 November 2026, with additions in the 26 November and 4 December updates.",
+     "The Legendary “Deadpool – Moment Stealer” costume is free through the Van Dyne’s: Idea Matrix event (from 26 November), where players design costumes in a mini-game to earn exchange currency. It is available until 21 January 2027.",
+     "The anniversary “Pop & Win” board includes White Fox, Jeff the Land Shark and Rocket Raccoon, for no more than 2,200 Units (excluding the emoji). Storm and Magik join it from 4 December to 1 January.",
+     "From 4 to 31 December, past limited skins return, including Psylocke, Deadpool “Maid-Pool”, Daredevil, Luna Snow, Invisible Woman and Cloak & Dagger.",
+     "New store bundles arrived on 4 December, including Human Torch and Star-Lord (the latter until 1 January 2027)."
+    ],
+    "ctx": [
+     "Marvel Rivals, developed by NetEase, launched in late 2024 and quickly became one of the most-played team shooters. Its free-to-play model relies on costume sales and battle passes."
+    ],
+    "analysis": [
+     "Giving away a Legendary skin while bringing back limited costumes is a classic mechanic: the gift brings players back, and scarcity pushes returning players to spend. The holiday period maximises the effect.",
+     "For the competitive scene, the game’s commercial health is what funds it. A successful anniversary is a good sign for the teams in the Ignite circuit."
+    ],
+    "watch": [
+     "The game’s next seasons and any skins in the colours of Ignite teams.",
+     "The end of the limited offers on 31 December and 1 January."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "انطلقت الذكرى السنوية الثانية لـMarvel Rivals في 19 نوفمبر 2026، مع إضافات في تحديثَي 26 نوفمبر و4 ديسمبر.",
+     "الزي الأسطوري «Deadpool – Moment Stealer» مجاني عبر حدث Van Dyne’s: Idea Matrix (منذ 26 نوفمبر)، حيث يصمم اللاعبون أزياء في لعبة مصغّرة لكسب عملة تبادل. ويبقى متاحًا حتى 21 يناير 2027.",
+     "تضم لوحة «Pop & Win» الخاصة بالذكرى أزياء White Fox وJeff the Land Shark وRocket Raccoon، بتكلفة لا تتجاوز 2,200 وحدة (دون الإيموجي). وتُضاف Storm وMagik من 4 ديسمبر إلى 1 يناير.",
+     "من 4 إلى 31 ديسمبر تعود أزياء محدودة سابقة، منها Psylocke وDeadpool «Maid-Pool» وDaredevil وLuna Snow وInvisible Woman وCloak & Dagger.",
+     "أُضيفت حزم جديدة إلى المتجر في 4 ديسمبر، منها Human Torch وStar-Lord (الأخيرة حتى 1 يناير 2027)."
+    ],
+    "ctx": [
+     "صدرت Marvel Rivals، من تطوير NetEase، أواخر 2024، وسرعان ما أصبحت من أكثر ألعاب التصويب الجماعي لعبًا. ويعتمد نموذجها المجاني على بيع الأزياء وبطاقات المعركة."
+    ],
+    "analysis": [
+     "منح زي أسطوري مجانًا مع إعادة طرح أزياء محدودة آلية كلاسيكية: الهدية تعيد اللاعبين، والندرة تدفع العائدين إلى الشراء. وموسم الأعياد يضاعف الأثر.",
+     "بالنسبة للمشهد التنافسي، فإن الصحة التجارية للعبة هي ما يموّله. ونجاح الذكرى السنوية مؤشر إيجابي للفرق المشاركة في دائرة Ignite."
+    ],
+    "watch": [
+     "المواسم المقبلة للعبة وأي أزياء بألوان فرق دائرة Ignite.",
+     "انتهاء العروض المحدودة في 31 ديسمبر و1 يناير."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "《漫威争锋》两周年庆典于2026年11月19日开启，11月26日和12月4日的更新又加入了新内容。",
+     "传说级时装“死侍 – Moment Stealer”可通过Van Dyne’s: Idea Matrix活动（11月26日起）免费获得：玩家在小游戏中设计服装、赚取兑换货币。领取截止2027年1月21日。",
+     "周年“Pop & Win”棋盘包含白狐、陆地鲨鱼杰夫和火箭浣熊等时装，跳过表情后最多花费2,200 Units。12月4日至1月1日新增暴风女和魔形女的时装。",
+     "12月4日至31日，多款往期限定时装返场，包括灵蝶、死侍“Maid-Pool”、夜魔侠、露娜·雪、隐形女和斗篷与匕首。",
+     "12月4日商城上架新礼包，包括霹雳火和星爵（后者截至2027年1月1日）。"
+    ],
+    "ctx": [
+     "《漫威争锋》由网易开发，2024年底上线后迅速成为最热门的团队射击游戏之一。其免费模式依靠时装和战令收入。"
+    ],
+    "analysis": [
+     "赠送传说时装同时返场限定时装是经典手法：福利拉回玩家，稀缺性促使回流玩家消费。节日季让效果最大化。",
+     "对竞技生态而言，游戏的商业健康是赛事资金的来源。成功的周年庆对参加Ignite赛事的队伍是积极信号。"
+    ],
+    "watch": [
+     "游戏后续赛季，以及是否推出Ignite战队主题时装。",
+     "限定优惠于12月31日和1月1日结束。"
+    ]
+   }
   },
   {
    "date": "2026-12-03",
@@ -981,7 +1301,87 @@
    "take_ar": "تُستخدم المظاهر أيضًا كبادرة حسن نية تجاه الجمهور الحاضر.",
    "title_zh": "全球总决赛：Riot向决赛现场观众赠送K/DA皮肤",
    "body_zh": "布鲁克林开幕式期间视线受阻引发投诉后，Riot为每张扫码入场的门票赠送K/DA Firestarter超级捆绑包和神话阿卡丽皮肤，领取截止日期为12月10日。",
-   "take_zh": "皮肤也被用作向现场观众示好的一种方式。"
+   "take_zh": "皮肤也被用作向现场观众示好的一种方式。",
+   "deep": {
+    "facts": [
+     "La cérémonie d’ouverture des Worlds 2026, présentée par Mastercard, a eu lieu le samedi 14 novembre au Barclays Center de Brooklyn. Des spectateurs se sont plaints sur les réseaux sociaux d’une vue gênée.",
+     "Riot a reconnu que l’expérience n’était pas à la hauteur d’un événement esport en direct et propose une compensation aux spectateurs de la finale.",
+     "Chaque billet scanné donne droit au Megabundle K/DA Firestarter (skins d’Ahri, Evelynn et Kai’Sa, champions, icônes et émotes) et au skin mythique K/DA Firestarter Ignition Akali.",
+     "Il faut s’inscrire sur la page dédiée de lolesports.com avec l’e-mail Ticketmaster et son Riot ID, avant le 10 décembre à 2 h (heure du Centre des États-Unis). Les comptes chinois passent par le support de Tencent.",
+     "Les joueurs qui possédaient déjà le Megabundle avant le 2 décembre sont remboursés en RP ; ceux qui ont déjà l’Akali reçoivent 40 Ancient Sparks à la place."
+    ],
+    "ctx": [
+     "Les Worlds de League of Legends sont le plus gros événement esport de Riot. Les billets de finale sont chers et très demandés, ce qui rend toute mauvaise expérience sur place particulièrement visible."
+    ],
+    "analysis": [
+     "Riot répond à un problème d’organisation physique par une compensation numérique, qui ne lui coûte presque rien à produire mais a une valeur réelle pour les fans. C’est un modèle de gestion de crise efficace pour un éditeur qui contrôle son propre catalogue d’objets virtuels.",
+     "Pour les organisateurs de grands événements, l’épisode rappelle que la visibilité dans la salle fait partie du produit vendu. Les partenaires présents dans l’arène, comme Mastercard, ont intérêt à ce que l’expérience sur place soit irréprochable."
+    ],
+    "watch": [
+     "Le lieu et l’organisation des Worlds 2027.",
+     "D’éventuels changements dans la scénographie des cérémonies de Riot."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The Worlds 2026 opening ceremony, presented by Mastercard, took place on Saturday 14 November at Barclays Center in Brooklyn. Attendees complained on social media about obstructed views.",
+     "Riot acknowledged the experience fell short of what a live esports event should be and is offering compensation to final attendees.",
+     "Each scanned ticket qualifies for the K/DA Firestarter Megabundle (Ahri, Evelynn and Kai’Sa skins, champions, icons and emotes) and the Mythic K/DA Firestarter Ignition Akali skin.",
+     "Fans must register on the dedicated lolesports.com page with their Ticketmaster email and Riot ID before 10 December at 2am CT. Chinese accounts go through Tencent support.",
+     "Players who already owned the Megabundle before 2 December get their RP refunded; those who already own the Akali receive 40 Ancient Sparks instead."
+    ],
+    "ctx": [
+     "League of Legends Worlds is Riot’s biggest esports event. Final tickets are expensive and in high demand, which makes any poor in-venue experience especially visible."
+    ],
+    "analysis": [
+     "Riot answers a physical event problem with digital compensation that costs it almost nothing to produce but has real value for fans. It is an effective crisis-management model for a publisher that controls its own catalogue of virtual items.",
+     "For big-event organisers, the episode is a reminder that sightlines are part of the product being sold. In-arena partners such as Mastercard have every interest in a flawless on-site experience."
+    ],
+    "watch": [
+     "The venue and organisation of Worlds 2027.",
+     "Any changes to how Riot stages its ceremonies."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم حفل افتتاح Worlds 2026، برعاية Mastercard، يوم السبت 14 نوفمبر في Barclays Center ببروكلين. واشتكى حاضرون عبر الشبكات الاجتماعية من حجب الرؤية.",
+     "اعترفت Riot بأن التجربة لم ترقَ إلى مستوى حدث رياضي إلكتروني مباشر، وتقدّم تعويضًا لحضور النهائي.",
+     "تمنح كل تذكرة ممسوحة عند الدخول حزمة K/DA Firestarter الكبرى (أزياء Ahri وEvelynn وKai’Sa مع الأبطال والأيقونات والإيموجي) إضافة إلى الزي الأسطوري K/DA Firestarter Ignition Akali.",
+     "يجب التسجيل في الصفحة المخصصة على lolesports.com باستخدام بريد Ticketmaster ومعرّف Riot قبل 10 ديسمبر الساعة 2 صباحًا بتوقيت وسط الولايات المتحدة. وتمر الحسابات الصينية عبر دعم Tencent.",
+     "يُعاد مبلغ RP لمن كان يملك الحزمة قبل 2 ديسمبر، ومن يملك زي Akali يحصل على 40 Ancient Sparks بدلًا منه."
+    ],
+    "ctx": [
+     "بطولة Worlds لـLeague of Legends هي أكبر أحداث Riot. وتذاكر النهائي باهظة ومطلوبة بشدة، ما يجعل أي تجربة سيئة في الصالة لافتة للانتباه بشكل خاص."
+    ],
+    "analysis": [
+     "ترد Riot على مشكلة تنظيمية على أرض الواقع بتعويض رقمي لا يكلّفها شيئًا يُذكر في الإنتاج، لكنه ذو قيمة حقيقية للجماهير. إنه نموذج فعّال لإدارة الأزمات لدى ناشر يتحكم في كتالوج عناصره الافتراضية.",
+     "بالنسبة لمنظمي الأحداث الكبرى، تذكّر هذه الواقعة بأن جودة الرؤية جزء من المنتج المباع. ولشركاء الصالة مثل Mastercard مصلحة في أن تكون التجربة الحضورية خالية من العيوب."
+    ],
+    "watch": [
+     "مكان Worlds 2027 وتنظيمها.",
+     "أي تغييرات في طريقة إخراج Riot لحفلاتها."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "由万事达卡冠名的2026全球总决赛开幕式于11月14日（周六）在布鲁克林巴克莱中心举行。有观众在社交媒体上抱怨视线被遮挡。",
+     "Riot承认现场体验未达到线下电竞赛事应有的水准，并向总决赛观众提供补偿。",
+     "每张检票入场的门票可获得K/DA Firestarter超级礼包（阿狸、伊芙琳和卡莎的皮肤及英雄、头像框和表情）以及神话皮肤K/DA Firestarter Ignition阿卡丽。",
+     "需在美国中部时间12月10日凌晨2点前，用Ticketmaster邮箱和Riot ID在lolesports.com专页登记。国服账号需通过腾讯客服办理。",
+     "12月2日前已拥有该礼包的玩家将获得等额RP退款；已拥有该阿卡丽皮肤的玩家改为获得40个远古星火。"
+    ],
+    "ctx": [
+     "英雄联盟全球总决赛是Riot规模最大的电竞赛事。决赛门票昂贵且一票难求，现场体验不佳因此格外引人注目。"
+    ],
+    "analysis": [
+     "Riot用几乎没有制作成本、但对粉丝有实际价值的数字补偿来回应线下组织问题。对于掌控自身虚拟道具库的厂商来说，这是一种高效的危机处理方式。",
+     "对大型赛事主办方而言，此事提醒他们：观赛视线本身就是所售产品的一部分。万事达卡等场馆内合作伙伴同样希望现场体验无可挑剔。"
+    ],
+    "watch": [
+     "2027全球总决赛的举办地与组织安排。",
+     "Riot在开幕式舞台设计上是否会做出调整。"
+    ]
+   }
   },
   {
    "date": "2026-12-02",
@@ -1003,7 +1403,87 @@
    "take_ar": "وصل Vitality، بطل ESL Pro League في أكتوبر، إلى الميجور مرشحًا، لكن دون ثبات 2025، ولن يبلغ المربع الذهبي.",
    "title_zh": "新加坡Major：Vitality在Stage 3首战不敌G2",
    "body_zh": "在PGL新加坡Major的Stage 3首战中，这支法国队伍1-2负于G2。在瑞士轮赛制中，三胜晋级季后赛，三负则被淘汰。",
-   "take_zh": "10月的ESL Pro League冠军Vitality以热门身份来到Major，却没有了2025年的稳定性，最终未能进入四强。"
+   "take_zh": "10月的ESL Pro League冠军Vitality以热门身份来到Major，却没有了2025年的稳定性，最终未能进入四强。",
+   "deep": {
+    "facts": [
+     "Le PGL Major Singapore réunissait 32 équipes du 24 novembre au 13 décembre, pour 1,25 million de dollars de dotation, en trois phases au format suisse avant les playoffs à huit.",
+     "Vitality a débuté la Stage 3 par une défaite 2-1 contre G2, le même jour que la défaite 2-0 de MOUZ contre FUT.",
+     "Au troisième tour, Vitality bat NAVI 2-1 (Inferno 13-10, Anubis 11-13, Cache 16-12) en remportant les quatre manches de prolongation sur Cache, avec un clutch de ZywOo en 1 contre 2 pour finir.",
+     "Le 5 décembre, Vitality bat Ninjas in Pyjamas 2-0 (Dust2 13-6, Nuke 13-5) et se qualifie pour les playoffs avec un bilan de 3-1.",
+     "Les demi-finales ont finalement opposé G2, NAVI, 1win et FURIA : Vitality s’est arrêté en quart de finale."
+    ],
+    "ctx": [
+     "Vitality avait gagné deux Majors d’affilée avant d’être éliminé en quart de finale du Major de Cologne, en juin 2026, par Team Falcons. Les Falcons, champions en titre, ont eux été éliminés dès la Stage 3 à Singapour avec un bilan de 1-3."
+    ],
+    "analysis": [
+     "Vitality a montré de la résilience après sa défaite d’entrée, mais deux Majors sans dernier carré confirment que l’équipe n’a plus la marge de 2025. La concurrence s’est resserrée, avec l’émergence de FURIA et le retour de NAVI.",
+     "Pour le club français et ses partenaires, la fin d’année est moins brillante que prévu après la victoire en ESL Pro League. La question d’ajustements d’effectif pendant l’intersaison va se poser."
+    ],
+    "watch": [
+     "Les éventuels changements chez Vitality avant la saison 2027.",
+     "Le premier grand rendez-vous de 2027, le PGL Bucharest (17 au 24 janvier)."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "PGL Major Singapore brought together 32 teams from 24 November to 13 December, with a $1.25 million prize pool, across three Swiss stages before an eight-team playoff.",
+     "Vitality opened Stage 3 with a 2-1 loss to G2, on the same day MOUZ lost 2-0 to FUT.",
+     "In round three, Vitality beat NAVI 2-1 (Inferno 13-10, Anubis 11-13, Cache 16-12), winning all four overtime rounds on Cache, with a ZywOo 1v2 clutch to finish.",
+     "On 5 December, Vitality beat Ninjas in Pyjamas 2-0 (Dust2 13-6, Nuke 13-5) to reach the playoffs with a 3-1 record.",
+     "The semi-finals ended up featuring G2, NAVI, 1win and FURIA: Vitality went out in the quarter-finals."
+    ],
+    "ctx": [
+     "Vitality had won two Majors in a row before losing in the Cologne Major quarter-finals in June 2026 to Team Falcons. Reigning champions Falcons were themselves knocked out in Stage 3 in Singapore with a 1-3 record."
+    ],
+    "analysis": [
+     "Vitality showed resilience after its opening loss, but two Majors without a top-four finish confirm the team no longer has its 2025 margin. The competition has tightened, with FURIA’s rise and NAVI’s comeback.",
+     "For the French club and its partners, the year ends less brightly than expected after the ESL Pro League win. The question of off-season roster tweaks will come up."
+    ],
+    "watch": [
+     "Any changes at Vitality before the 2027 season.",
+     "The first big event of 2027, PGL Bucharest (17–24 January)."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "جمع PGL Major Singapore بين 24 نوفمبر و13 ديسمبر 32 فريقًا بجوائز قيمتها 1.25 مليون دولار، عبر ثلاث مراحل بالنظام السويسري قبل أدوار إقصائية لثمانية فرق.",
+     "افتتح Vitality المرحلة الثالثة بخسارة 2-1 أمام G2، في اليوم نفسه الذي خسر فيه MOUZ أمام FUT بنتيجة 2-0.",
+     "في الجولة الثالثة فاز Vitality على NAVI بنتيجة 2-1 (Inferno 13-10، وAnubis 11-13، وCache 16-12)، بعد الفوز بجولات الوقت الإضافي الأربع على Cache، وختمها ZywOo بموقف حاسم واحد ضد اثنين.",
+     "في 5 ديسمبر تغلّب Vitality على Ninjas in Pyjamas بنتيجة 2-0 (Dust2 13-6 وNuke 13-5) وتأهل إلى الأدوار الإقصائية بسجل 3-1.",
+     "ضمّ نصف النهائي في النهاية G2 وNAVI و1win وFURIA، إذ توقف Vitality في ربع النهائي."
+    ],
+    "ctx": [
+     "كان Vitality قد فاز بماجورين متتاليين قبل أن يُقصى في ربع نهائي ماجور كولونيا في يونيو 2026 أمام Team Falcons. أما Falcons، حامل اللقب، فخرج بدوره من المرحلة الثالثة في سنغافورة بسجل 1-3."
+    ],
+    "analysis": [
+     "أظهر Vitality صلابة بعد خسارته الافتتاحية، لكن خوض ماجورين دون بلوغ المربع الذهبي يؤكد أن الفريق فقد الأفضلية التي امتلكها في 2025. فقد اشتدت المنافسة مع صعود FURIA وعودة NAVI.",
+     "بالنسبة للنادي الفرنسي وشركائه، جاءت نهاية العام أقل بريقًا من المتوقع بعد الفوز بـESL Pro League. وستُطرح مسألة تعديل التشكيلة خلال فترة التوقف."
+    ],
+    "watch": [
+     "أي تغييرات في Vitality قبل موسم 2027.",
+     "أول موعد كبير في 2027، بطولة PGL Bucharest (من 17 إلى 24 يناير)."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "PGL Major Singapore于11月24日至12月13日举行，32支队伍争夺125万美元奖金，先进行三个瑞士轮阶段，再进入八强淘汰赛。",
+     "Vitality在第三阶段首轮1比2不敌G2，同一天MOUZ以0比2负于FUT。",
+     "第三轮Vitality以2比1击败NAVI（Inferno 13比10，Anubis 11比13，Cache 16比12），在Cache加时中拿下全部四个回合，最后由ZywOo完成1打2残局。",
+     "12月5日，Vitality以2比0战胜Ninjas in Pyjamas（Dust2 13比6，Nuke 13比5），以3胜1负晋级淘汰赛。",
+     "最终四强为G2、NAVI、1win和FURIA，Vitality止步八强。"
+    ],
+    "ctx": [
+     "Vitality曾连夺两届Major，随后在2026年6月科隆Major八强赛中负于Team Falcons。卫冕冠军Falcons此次在新加坡第三阶段以1胜3负出局。"
+    ],
+    "analysis": [
+     "Vitality在首战失利后展现了韧性，但连续两届Major无缘四强，说明球队已不再拥有2025年的优势。随着FURIA崛起和NAVI回勇，竞争更加激烈。",
+     "对这家法国俱乐部及其赞助商来说，在夺得ESL Pro League冠军后，年末表现不如预期。休赛期是否调整阵容将成为话题。"
+    ],
+    "watch": [
+     "Vitality在2027赛季前是否调整阵容。",
+     "2027年首个大赛PGL Bucharest（1月17日至24日）。"
+    ]
+   }
   },
   {
    "date": "2026-12-01",
@@ -1025,7 +1505,83 @@
    "take_ar": "KC تحوّل موسمها التاريخي إلى منتجات مع شركائها.",
    "title_zh": "Karmine Corp限量版Red Bull罐",
    "body_zh": "为庆祝俱乐部的历史性赛季，并配合纪录片《All in Blue》，Red Bull推出印有KC英雄联盟战队形象的限量罐，12月仅在俱乐部官网销售。",
-   "take_zh": "KC正与合作伙伴一起，把历史性赛季转化为周边商品。"
+   "take_zh": "KC正与合作伙伴一起，把历史性赛季转化为周边商品。",
+   "deep": {
+    "facts": [
+     "Red Bull sort une canette en édition limitée aux couleurs de l’équipe League of Legends de la Karmine Corp.",
+     "Elle est vendue uniquement sur le site du club, karminecorp.fr, à partir de début décembre 2026. Le prix n’est pas indiqué.",
+     "La sortie accompagne le documentaire « All in Blue : Le phénomène Karmine Corp », qui retrace l’ascension du club et sort au cinéma en France le 10 décembre 2026.",
+     "Red Bull présente l’opération comme une célébration de la « saison historique » de l’équipe."
+    ],
+    "ctx": [
+     "Red Bull est partenaire de la Karmine Corp. Le club, fondé en 2020 par Kameto, Prime et Kotei, s’est imposé comme la marque esport la plus populaire en France grâce à sa communauté très mobilisée."
+    ],
+    "analysis": [
+     "Un produit en édition limitée vendu uniquement sur la boutique du club fait d’une pierre deux coups : il génère des ventes directes et amène du trafic vers le site de la KC. La rareté transforme une canette en objet de collection pour les fans.",
+     "Associé à une sortie au cinéma, le produit montre comment un club esport peut devenir une marque de divertissement à part entière, avec plusieurs sources de revenus autour d’une même histoire."
+    ],
+    "watch": [
+     "Les résultats du documentaire en salles.",
+     "D’autres produits dérivés du club avec ses partenaires pendant la saison 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Red Bull is releasing a limited-edition can in the colours of Karmine Corp’s League of Legends team.",
+     "It is sold only on the club’s website, karminecorp.fr, from early December 2026. No price is given.",
+     "The release accompanies the documentary “All in Blue: Le phénomène Karmine Corp”, which traces the club’s rise and opens in French cinemas on 10 December 2026.",
+     "Red Bull presents it as a celebration of the team’s “historic season”."
+    ],
+    "ctx": [
+     "Red Bull is a Karmine Corp partner. Founded in 2020 by Kameto, Prime and Kotei, the club has become France’s most popular esports brand thanks to its highly engaged community."
+    ],
+    "analysis": [
+     "A limited product sold only in the club’s shop does two things at once: it drives direct sales and brings traffic to KC’s website. Scarcity turns a can into a collectible for fans.",
+     "Paired with a cinema release, it shows how an esports club can become a full entertainment brand, with several revenue streams built around the same story."
+    ],
+    "watch": [
+     "How the documentary performs in cinemas.",
+     "Further club merchandise with partners during the 2027 season."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تطرح Red Bull عبوة بإصدار محدود بألوان فريق League of Legends التابع لـKarmine Corp.",
+     "تُباع حصريًا على موقع النادي karminecorp.fr ابتداءً من مطلع ديسمبر 2026، ولم يُعلن سعرها.",
+     "يرافق الإصدار الفيلم الوثائقي «All in Blue: Le phénomène Karmine Corp» الذي يروي صعود النادي، ويُعرض في دور السينما الفرنسية ابتداءً من 10 ديسمبر 2026.",
+     "تقدّم Red Bull العملية احتفاءً بما تسميه «الموسم التاريخي» للفريق."
+    ],
+    "ctx": [
+     "Red Bull شريك لـKarmine Corp. والنادي الذي أسسه Kameto وPrime وKotei عام 2020 أصبح العلامة الأكثر شعبية في الرياضات الإلكترونية بفرنسا بفضل جمهوره شديد التفاعل."
+    ],
+    "analysis": [
+     "منتج محدود يُباع في متجر النادي فقط يحقق هدفين معًا: مبيعات مباشرة وزيارات إلى موقع KC. وتحوّل الندرة العبوة إلى قطعة يجمعها المشجعون.",
+     "ومع تزامنه مع عرض سينمائي، يُظهر المنتج كيف يمكن لنادٍ رياضي إلكتروني أن يصبح علامة ترفيهية متكاملة بمصادر دخل متعددة حول القصة نفسها."
+    ],
+    "watch": [
+     "أداء الفيلم الوثائقي في دور العرض.",
+     "منتجات أخرى للنادي مع شركائه خلال موسم 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "红牛推出以Karmine Corp英雄联盟战队为主题的限量版罐装饮料。",
+     "该产品自2026年12月初起仅在俱乐部官网karminecorp.fr销售，价格未公布。",
+     "此次发售配合纪录片《All in Blue: Le phénomène Karmine Corp》，影片讲述俱乐部的崛起，于2026年12月10日在法国院线上映。",
+     "红牛称此举是为了庆祝战队的“历史性赛季”。"
+    ],
+    "ctx": [
+     "红牛是Karmine Corp的合作伙伴。该俱乐部由Kameto、Prime和Kotei于2020年创立，凭借极具凝聚力的粉丝群体，成为法国最受欢迎的电竞品牌。"
+    ],
+    "analysis": [
+     "只在俱乐部商城发售的限量产品一举两得：既带来直接销售，又为KC官网引流。稀缺性让一罐饮料变成粉丝的收藏品。",
+     "配合院线上映，这款产品展示了电竞俱乐部如何成长为完整的娱乐品牌，围绕同一个故事建立多条收入来源。"
+    ],
+    "watch": [
+     "纪录片的院线表现。",
+     "2027赛季俱乐部与合作伙伴是否推出更多周边。"
+    ]
+   }
   },
   {
    "date": "2026-12-01",
@@ -1063,7 +1619,87 @@
      "t": "transfer",
      "s": "off"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Movistar prolonge de trois ans, de 2027 à 2029, son contrat de sponsor principal (naming) avec KOI. L’annonce a été faite lors d’un stream le mardi 1er décembre.",
+     "Le roster LEC 2027 de Movistar KOI : BrokenBlade au top, Elyoya en jungle, Jojopyun au milieu, Carzzy à l’ADC et Alvaro en support, avec Tomás « Melzhet » Campelos comme entraîneur principal.",
+     "Le même jour, Movistar KOI a présenté une nouvelle équipe Counter-Strike 2, marquant son retour sur le jeu.",
+     "Les autres termes du contrat n’ont pas été rendus publics."
+    ],
+    "ctx": [
+     "Le partenariat approche ses dix ans : Movistar soutient depuis 2017 l’ancienne structure Movistar Riders, multiple championne de Superliga, et y a pris 15 % du capital en 2022. Le Movistar eSports Center de Madrid sert de base depuis 2017.",
+     "En janvier 2024, OverActive Media a réuni KOI (fondé par Ibai Llanos et Gerard Piqué), Movistar Riders et MAD Lions. Le club a perdu sa place de partenaire en VCT EMEA en 2025."
+    ],
+    "analysis": [
+     "Prolonger pour trois ans est un signal fort : Telefónica considère KOI comme un actif de marque durable en Espagne, appuyé sur la notoriété d’Ibai.",
+     "Sportivement, l’arrivée de BrokenBlade et le retour de Carzzy autour d’un noyau conservé (Elyoya, Jojopyun, Alvaro) placent KOI parmi les candidats au titre LEC. Le retour sur CS2 montre aussi que le sponsor finance une stratégie multi-jeux."
+    ],
+    "watch": [
+     "Les débuts de Movistar KOI en LEC 2027 avec le nouvel effectif.",
+     "Les résultats de la nouvelle équipe CS2 de KOI."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Movistar extends its title sponsorship of KOI by three years, from 2027 to 2029. It was announced during a stream on Tuesday 1 December.",
+     "Movistar KOI’s 2027 LEC roster: BrokenBlade top, Elyoya jungle, Jojopyun mid, Carzzy ADC and Alvaro support, with Tomás “Melzhet” Campelos as head coach.",
+     "On the same day, Movistar KOI unveiled a new Counter-Strike 2 roster, marking its return to the game.",
+     "Other terms of the deal were not disclosed."
+    ],
+    "ctx": [
+     "The partnership is nearing ten years: Movistar has backed the former Movistar Riders, multiple Superliga champions, since 2017 and took a 15% stake in 2022. The Movistar eSports Center in Madrid has been its base since 2017.",
+     "In January 2024, OverActive Media brought together KOI (founded by Ibai Llanos and Gerard Piqué), Movistar Riders and MAD Lions. The club lost its VCT EMEA partnership in 2025."
+    ],
+    "analysis": [
+     "A three-year extension is a strong signal: Telefónica sees KOI as a lasting brand asset in Spain, built on Ibai’s profile.",
+     "On the competitive side, BrokenBlade’s arrival and Carzzy’s return around a retained core (Elyoya, Jojopyun, Alvaro) put KOI among the LEC title contenders. The CS2 comeback also shows the sponsor is funding a multi-game strategy."
+    ],
+    "watch": [
+     "Movistar KOI’s LEC 2027 debut with the new roster.",
+     "Results of KOI’s new CS2 team."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "مدّدت Movistar رعايتها الرئيسية لـKOI ثلاث سنوات، من 2027 إلى 2029، وأُعلن ذلك خلال بث مباشر يوم الثلاثاء 1 ديسمبر.",
+     "تشكيلة Movistar KOI في LEC 2027: BrokenBlade في المسار العلوي، وElyoya في الغابة، وJojopyun في الوسط، وCarzzy في المسار السفلي، وAlvaro في الدعم، مع توماس «Melzhet» كامبيلوس مدربًا رئيسيًا.",
+     "في اليوم نفسه، قدّمت Movistar KOI فريقًا جديدًا في Counter-Strike 2 معلنة عودتها إلى اللعبة.",
+     "لم تُكشف بقية شروط العقد."
+    ],
+    "ctx": [
+     "تقترب الشراكة من عامها العاشر: تدعم Movistar منذ 2017 كيان Movistar Riders السابق، الفائز بالـSuperliga عدة مرات، واستحوذت على 15% من رأسماله في 2022. ويُعد Movistar eSports Center في مدريد مقره منذ 2017.",
+     "في يناير 2024، جمعت OverActive Media بين KOI (الذي أسسه إيباي يانوس وجيرارد بيكيه) وMovistar Riders وMAD Lions. وخسر النادي مقعده كشريك في VCT EMEA عام 2025."
+    ],
+    "analysis": [
+     "التمديد لثلاث سنوات إشارة قوية: ترى Telefónica في KOI أصلًا تسويقيًا دائمًا في إسبانيا، مدعومًا بشهرة إيباي.",
+     "رياضيًا، يضع وصول BrokenBlade وعودة Carzzy حول نواة محافَظ عليها (Elyoya وJojopyun وAlvaro) فريق KOI بين المرشحين للقب LEC. كما تُظهر العودة إلى CS2 أن الراعي يموّل استراتيجية متعددة الألعاب."
+    ],
+    "watch": [
+     "بداية Movistar KOI في LEC 2027 بالتشكيلة الجديدة.",
+     "نتائج فريق KOI الجديد في CS2."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Movistar将与KOI的冠名赞助续约三年（2027至2029年），于12月1日（周二）的直播中宣布。",
+     "Movistar KOI的2027年LEC阵容：上单BrokenBlade、打野Elyoya、中单Jojopyun、ADC Carzzy、辅助Alvaro，主教练为Tomás“Melzhet”Campelos。",
+     "同一天，Movistar KOI公布了新的CS2阵容，宣告回归该项目。",
+     "合同其他条款未公开。"
+    ],
+    "ctx": [
+     "双方合作即将满十年：Movistar自2017年起支持多次夺得Superliga冠军的前身Movistar Riders，并于2022年入股15%。马德里的Movistar eSports Center自2017年起作为基地。",
+     "2024年1月，OverActive Media将KOI（由Ibai Llanos和杰拉德·皮克创立）、Movistar Riders和MAD Lions整合。该俱乐部于2025年失去VCT EMEA合作伙伴席位。"
+    ],
+    "analysis": [
+     "续约三年是一个强烈信号：Telefónica把KOI视为在西班牙的长期品牌资产，背后是Ibai的影响力。",
+     "竞技层面，BrokenBlade加盟、Carzzy回归，加上保留的核心（Elyoya、Jojopyun、Alvaro），让KOI跻身LEC冠军热门。回归CS2也说明赞助商在支持多项目战略。"
+    ],
+    "watch": [
+     "Movistar KOI新阵容在LEC 2027的首秀。",
+     "KOI新CS2阵容的成绩。"
+    ]
+   }
   },
   {
    "date": "2026-11-30",
@@ -1108,7 +1744,87 @@
      "t": "ext",
      "s": "press"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Effectif LFL 2027 de Galions : Carlsen (top), Skeanz (jungle), Serin (mid), Ruep (ADC) et Carry (support). Nikola « xani » Zrinjski devrait rester entraîneur principal.",
+     "Départs : Thayger rejoint GIANTX en LEC, HARPOON devrait suivre le même chemin, Zoelys part chez G2 Nord et le Tchèque OMON, remplacé par Serin, est sans équipe.",
+     "Serin revient après un an chez Team Heretics en LEC ; Skeanz revient en LFL après un passage chez SK Gaming.",
+     "Les Turcs Ruep et Carry débutent en LFL ; ils ont été champions de TCL ensemble avec Misa Esports, puis ont joué chez Bushido Wildcats.",
+     "Selon Sheep Esports, Galions visait aussi Exofeng, finalement parti chez G2 Nord, et G2 Esports a un temps étudié le profil de Carlsen."
+    ],
+    "ctx": [
+     "Galions sort de sa meilleure saison : victoire au Summer Split 2026 de LFL, deux EMEA Masters consécutifs gagnés en finale contre Solary, et la première place du classement des ligues régionales européennes."
+    ],
+    "analysis": [
+     "Le cas Galions illustre le rôle des ligues régionales : plus une équipe gagne, plus ses joueurs sont recrutés par la LEC. Le club conserve son entraîneur et son toplaner, puis mise sur des profils déjà éprouvés (Serin, Skeanz) et sur un duo bas turc qui joue ensemble depuis plusieurs saisons.",
+     "Économiquement, ces départs sont aussi une source de revenus pour les structures ERL, à condition que les contrats prévoient des indemnités de transfert. La capacité à reformer une équipe compétitive chaque hiver devient un savoir-faire en soi."
+    ],
+    "watch": [
+     "Les premiers matchs du Winter Split de LFL 2027.",
+     "La confirmation officielle du transfert d’HARPOON à GIANTX."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Galions’ 2027 LFL roster: Carlsen (top), Skeanz (jungle), Serin (mid), Ruep (ADC) and Carry (support). Nikola “xani” Zrinjski is expected to stay as head coach.",
+     "Departures: Thayger joins GIANTX in the LEC, HARPOON is expected to follow, Zoelys moves to G2 Nord and Czech mid OMON, replaced by Serin, is teamless.",
+     "Serin returns after a year at Team Heretics in the LEC; Skeanz returns to the LFL after a spell at SK Gaming.",
+     "Turkish duo Ruep and Carry make their LFL debut; they won the TCL together with Misa Esports and then played for Bushido Wildcats.",
+     "According to Sheep Esports, Galions also wanted Exofeng, who went to G2 Nord, and G2 Esports at one point looked at Carlsen."
+    ],
+    "ctx": [
+     "Galions is coming off its best season: the 2026 LFL Summer Split title, two consecutive EMEA Masters won in finals against Solary, and first place in the European regional league rankings."
+    ],
+    "analysis": [
+     "Galions shows the role of regional leagues: the more a team wins, the more its players get signed by the LEC. The club keeps its coach and top laner, then relies on proven profiles (Serin, Skeanz) and a Turkish bot lane that has played together for several seasons.",
+     "Financially, these departures can also generate revenue for ERL teams, provided contracts include transfer fees. The ability to rebuild a competitive team every winter is becoming a skill in itself."
+    ],
+    "watch": [
+     "The first matches of the 2027 LFL Winter Split.",
+     "Official confirmation of HARPOON’s move to GIANTX."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تشكيلة Galions في LFL 2027: Carlsen (المسار العلوي) وSkeanz (الغابة) وSerin (الوسط) وRuep (المسار السفلي) وCarry (الدعم). ويُتوقع بقاء نيكولا «xani» زرينيسكي مدربًا رئيسيًا.",
+     "الرحيل: انضم Thayger إلى GIANTX في LEC، ويُتوقع أن يلحق به HARPOON، وانتقل Zoelys إلى G2 Nord، فيما بقي التشيكي OMON، الذي حلّ Serin مكانه، بلا فريق.",
+     "يعود Serin بعد عام مع Team Heretics في LEC، ويعود Skeanz إلى LFL بعد تجربة مع SK Gaming.",
+     "يخوض التركيان Ruep وCarry أول مشاركة لهما في LFL، وقد فازا معًا بدوري TCL مع Misa Esports قبل اللعب لـBushido Wildcats.",
+     "بحسب Sheep Esports، أراد Galions أيضًا التعاقد مع Exofeng الذي ذهب إلى G2 Nord، كما درس G2 Esports في وقت ما ملف Carlsen."
+    ],
+    "ctx": [
+     "يخرج Galions من أفضل مواسمه: لقب Summer Split في LFL 2026، ولقبان متتاليان في EMEA Masters على حساب Solary في النهائي، والمركز الأول في ترتيب الدوريات الإقليمية الأوروبية."
+    ],
+    "analysis": [
+     "تجسّد حالة Galions دور الدوريات الإقليمية: كلما فاز الفريق، استقطبت LEC لاعبيه. ويحتفظ النادي بمدربه ولاعب المسار العلوي، ثم يراهن على أسماء مجرّبة (Serin وSkeanz) وثنائي تركي في المسار السفلي يلعب معًا منذ عدة مواسم.",
+     "اقتصاديًا، قد تشكّل هذه الانتقالات مصدر دخل لفرق ERL، بشرط أن تتضمن العقود تعويضات انتقال. وأصبحت القدرة على إعادة بناء فريق تنافسي كل شتاء مهارة قائمة بذاتها."
+    ],
+    "watch": [
+     "أولى مباريات Winter Split في LFL 2027.",
+     "التأكيد الرسمي لانتقال HARPOON إلى GIANTX."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Galions的2027年LFL阵容：上单Carlsen、打野Skeanz、中单Serin、ADC Ruep、辅助Carry。主教练Nikola“xani”Zrinjski预计留任。",
+     "离队：Thayger加盟LEC的GIANTX，HARPOON预计也将加盟该队；Zoelys转投G2 Nord；被Serin取代的捷克中单OMON目前无队。",
+     "Serin在LEC的Team Heretics效力一年后回归；Skeanz在SK Gaming效力后重返LFL。",
+     "土耳其选手Ruep和Carry首次征战LFL，两人曾随Misa Esports一起夺得TCL冠军，后又效力Bushido Wildcats。",
+     "据Sheep Esports报道，Galions也曾追求Exofeng（最终加盟G2 Nord），而G2 Esports一度考察过Carlsen。"
+    ],
+    "ctx": [
+     "Galions刚度过队史最佳赛季：夺得2026年LFL夏季赛冠军，连续两届EMEA Masters在决赛中击败Solary夺冠，并在欧洲地区联赛排名中位居第一。"
+    ],
+    "analysis": [
+     "Galions的情况体现了地区联赛的角色：一支队伍成绩越好，选手就越容易被LEC挖走。俱乐部保留了主教练和上单，再依靠经验丰富的Serin、Skeanz以及合作多个赛季的土耳其下路组合。",
+     "经济上，只要合同中包含转会费条款，这些转会也能为ERL俱乐部带来收入。每年冬天重组一支有竞争力的队伍，本身已成为一种核心能力。"
+    ],
+    "watch": [
+     "2027年LFL冬季赛首批比赛。",
+     "HARPOON加盟GIANTX的官方确认。"
+    ]
+   }
   },
   {
    "id": 187,
@@ -1130,7 +1846,87 @@
    "take_ar": "يشكل نظام المنتخبات واجهة قبل دورة الألعاب الآسيوية حيث تُعد Honor of Kings مسابقة رسمية.",
    "title_zh": "王者荣耀Nation Clash：中国在槟城夺冠",
    "body_zh": "11月20日至29日在马来西亚，中国KPL选拔队赢得王者荣耀Nation Clash。赛季将以12月26日在雅加达开幕的国际锦标赛（KIC 2026）收官。",
-   "take_zh": "国家队赛事是亚运会前的展示窗口，王者荣耀是亚运会正式比赛项目。"
+   "take_zh": "国家队赛事是亚运会前的展示窗口，王者荣耀是亚运会正式比赛项目。",
+   "deep": {
+    "facts": [
+     "Le Nation Clash 2026 d’Honor of Kings s’est tenu du 20 au 29 novembre dans l’atrium du centre commercial Sunshine Central, à Penang (Malaisie), en accès libre.",
+     "Huit équipes de quatre ligues : la KPL chinoise (NanTong Hero Jiujing, JiNan Rogue Warriors), la MKL malaisienne (Geekay Esports, Aurora Gaming), l’IKL indonésienne (Dominator by Nemesis, Kagendra) et la PKL philippine (BOOM Esports, JGame Esports).",
+     "La Malaisie a fini la phase de groupes invaincue (6-0), mais en playoffs, où chaque ligue jouait en bloc, la KPL a battu l’IKL 4-0, la MKL 4-1, puis à nouveau la MKL 4-0 en finale.",
+     "La KPL n’a perdu qu’une seule partie en playoffs. Les Philippines finissent 4es.",
+     "Pas de dotation classique : des primes par victoire (1 250 $ par partie et 12 500 $ par match en groupes, le double en playoffs), partagées entre les équipes d’une même région."
+    ],
+    "ctx": [
+     "La saison internationale se termine avec le KIC 2026 (Honor of Kings International Championship) à Jakarta, du 26 décembre au 10 janvier au Tennis Indoor Senayan : 16 équipes, 1 million de dollars de dotation et quatre places pour l’Indonésie, pays hôte."
+    ],
+    "analysis": [
+     "La victoire écrasante de la KPL en playoffs rappelle l’écart entre la Chine, où le jeu est né et où la ligue est la plus riche, et le reste de l’Asie. La performance malaisienne en groupes montre toutefois que la scène régionale progresse.",
+     "Le format par nations, avec des primes partagées et une entrée gratuite dans un centre commercial, vise d’abord l’audience et l’implantation locale. C’est la stratégie de Tencent pour installer Honor of Kings hors de Chine, en s’appuyant sur la fierté nationale."
+    ],
+    "watch": [
+     "Le KIC 2026 à Jakarta, du 26 décembre au 10 janvier.",
+     "La place d’Honor of Kings dans le programme des compétitions multisports asiatiques."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The 2026 Honor of Kings Nation Clash ran from 20 to 29 November in the atrium of the Sunshine Central mall in Penang, Malaysia, with free entry.",
+     "Eight teams from four leagues: China’s KPL (NanTong Hero Jiujing, JiNan Rogue Warriors), Malaysia’s MKL (Geekay Esports, Aurora Gaming), Indonesia’s IKL (Dominator by Nemesis, Kagendra) and the Philippines’ PKL (BOOM Esports, JGame Esports).",
+     "Malaysia went unbeaten in groups (6-0), but in the playoffs, where each league played as one side, the KPL beat the IKL 4-0 and the MKL 4-1, then the MKL again 4-0 in the final.",
+     "The KPL dropped only one game in the playoffs. The Philippines finished fourth.",
+     "No standard prize pool: bounties per win ($1,250 per game and $12,500 per match in groups, double in the playoffs), shared among teams from the same region."
+    ],
+    "ctx": [
+     "The international season ends with KIC 2026 (Honor of Kings International Championship) in Jakarta, from 26 December to 10 January at Tennis Indoor Senayan: 16 teams, a $1 million prize pool and four slots for host nation Indonesia."
+    ],
+    "analysis": [
+     "The KPL’s dominant playoff run is a reminder of the gap between China, where the game was born and the league is richest, and the rest of Asia. Malaysia’s group-stage showing does, however, suggest the regional scene is improving.",
+     "The nation-based format, with shared bounties and free entry in a shopping mall, is aimed mainly at audience and local roots. It is Tencent’s strategy for establishing Honor of Kings outside China by leaning on national pride."
+    ],
+    "watch": [
+     "KIC 2026 in Jakarta, 26 December to 10 January.",
+     "Honor of Kings’ place in Asian multi-sport competition programmes."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيمت بطولة Nation Clash 2026 للعبة Honor of Kings من 20 إلى 29 نوفمبر في ردهة مركز Sunshine Central التجاري في بينانغ بماليزيا، والدخول مجاني.",
+     "شاركت ثمانية فرق من أربعة دوريات: KPL الصيني (NanTong Hero Jiujing وJiNan Rogue Warriors)، وMKL الماليزي (Geekay Esports وAurora Gaming)، وIKL الإندونيسي (Dominator by Nemesis وKagendra)، وPKL الفلبيني (BOOM Esports وJGame Esports).",
+     "أنهت ماليزيا دور المجموعات دون هزيمة (6-0)، لكن في الأدوار الإقصائية، حيث لعب كل دوري كفريق واحد، فاز KPL على IKL بنتيجة 4-0 وعلى MKL بنتيجة 4-1، ثم على MKL مجددًا 4-0 في النهائي.",
+     "لم يخسر KPL سوى مباراة واحدة في الأدوار الإقصائية، وحلّت الفلبين رابعة.",
+     "لا توجد جوائز تقليدية، بل مكافآت عن كل فوز (1,250 دولارًا للمباراة الفردية و12,500 للسلسلة في المجموعات، وضعف ذلك في الأدوار الإقصائية) تتقاسمها فرق المنطقة نفسها."
+    ],
+    "ctx": [
+     "يُختتم الموسم الدولي ببطولة KIC 2026 (Honor of Kings International Championship) في جاكرتا من 26 ديسمبر إلى 10 يناير في Tennis Indoor Senayan: 16 فريقًا وجوائز بمليون دولار وأربعة مقاعد لإندونيسيا المستضيفة."
+    ],
+    "analysis": [
+     "يذكّر تفوق KPL الكاسح في الأدوار الإقصائية بالفجوة بين الصين، موطن اللعبة وصاحبة أغنى دوري، وبقية آسيا. ومع ذلك يُظهر أداء ماليزيا في المجموعات أن المشهد الإقليمي يتقدم.",
+     "تستهدف صيغة المنتخبات، مع المكافآت المشتركة والدخول المجاني إلى مركز تجاري، الجمهور والانتشار المحلي أولًا. إنها استراتيجية Tencent لترسيخ Honor of Kings خارج الصين بالاعتماد على الاعتزاز الوطني."
+    ],
+    "watch": [
+     "بطولة KIC 2026 في جاكرتا من 26 ديسمبر إلى 10 يناير.",
+     "مكانة Honor of Kings في برامج المنافسات الآسيوية متعددة الرياضات."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026王者荣耀国家对抗赛（Nation Clash）于11月20日至29日在马来西亚槟城Sunshine Central商场中庭举行，免费入场。",
+     "四个联赛共八支队伍参赛：中国KPL（NanTong Hero Jiujing、JiNan Rogue Warriors）、马来西亚MKL（Geekay Esports、Aurora Gaming）、印尼IKL（Dominator by Nemesis、Kagendra）和菲律宾PKL（BOOM Esports、JGame Esports）。",
+     "马来西亚小组赛6战全胜，但在以联赛为单位的季后赛中，KPL先后以4比0胜IKL、4比1胜MKL，决赛再以4比0击败MKL。",
+     "KPL在季后赛中只丢一局。菲律宾获得第四名。",
+     "本次赛事不设传统奖金池，而是按胜场发放奖励（小组赛每局1,250美元、每场12,500美元，季后赛翻倍），由同一赛区的队伍共享。"
+    ],
+    "ctx": [
+     "国际赛季将以KIC 2026（王者荣耀国际冠军杯）收官：12月26日至1月10日在雅加达Tennis Indoor Senayan举行，16支队伍参赛，奖金100万美元，东道主印尼获得4个名额。"
+    ],
+    "analysis": [
+     "KPL在季后赛的碾压，再次体现了中国（游戏诞生地、联赛最富有）与亚洲其他地区之间的差距。不过马来西亚在小组赛的表现说明区域赛事在进步。",
+     "国家对抗形式、共享奖励和商场免费入场，首要目标是观众和本地化。这是腾讯借助民族荣誉感推动王者荣耀出海的策略。"
+    ],
+    "watch": [
+     "12月26日至1月10日在雅加达举行的KIC 2026。",
+     "王者荣耀在亚洲综合性运动会项目中的地位。"
+    ]
+   }
   },
   {
    "date": "2026-11-29",
@@ -1152,7 +1948,87 @@
    "take_ar": "بطل غير متوقع يختتم الموسم: مشهد Rivals ما زال مفتوحًا أمام فرق من خارج المنظمات الكبرى.",
    "title_zh": "Swamp Gaming在斯德哥尔摩赢得Ignite 2026总决赛",
    "body_zh": "在DreamHack斯德哥尔摩，Swamp Gaming以4-3击败FlyQuest，从100万美元奖金中获得32万美元。Valentina Eve当选MVP。",
-   "take_zh": "一个意外的冠军为赛季收官：漫威争锋赛场依然向大型俱乐部之外的队伍敞开。"
+   "take_zh": "一个意外的冠军为赛季收官：漫威争锋赛场依然向大型俱乐部之外的队伍敞开。",
+   "deep": {
+    "facts": [
+     "La grande finale d’Ignite 2026 s’est jouée à la DreamHack Stockholm, au meilleur des sept cartes : Swamp Gaming bat FlyQuest 4-3.",
+     "Menés 3-2 après Krakoa et Lower Manhattan, les joueurs de Swamp ont gagné Thebes puis Hall of Djalia pour le titre.",
+     "Swamp avait battu 100 Thieves et Liquid Citadel 2-0, puis FlyQuest 3-0 en finale du winner bracket, soit sept cartes gagnées de suite avant la finale. FlyQuest était revenu en balayant NAVI 3-0.",
+     "Gains : 320 000 $ pour Swamp et 160 000 $ pour FlyQuest, sur une dotation d’un million de dollars. NAVI termine 3e.",
+     "Effectif de Swamp : Amadien, Crazmang, Daes, forkydog, Melophobia, Scatter et Valentina Eve, élue MVP de la finale."
+    ],
+    "ctx": [
+     "Swamp Gaming, équipe nord-américaine, s’était qualifié en tant que 3e du classement aux points de la région Amériques, et non comme champion régional. Virtus.pro, tenant du titre, avait été éliminé plus tôt par Liquid Citadel."
+    ],
+    "analysis": [
+     "Une équipe sans grande organisation derrière elle qui bat FlyQuest et NAVI : la scène Marvel Rivals reste ouverte, avec une hiérarchie qui n’est pas encore figée. C’est un argument pour les investisseurs qui veulent entrer à moindre coût sur un jeu récent.",
+     "La contrepartie est l’instabilité : les clubs établis ne sont pas assurés de résultats réguliers. Les équipes indépendantes qui réussissent deviennent des cibles de rachat ou de recrutement pour la saison suivante."
+    ],
+    "watch": [
+     "Une éventuelle signature de l’équipe de Swamp Gaming par une grande organisation.",
+     "Le format du circuit Ignite 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The Ignite 2026 grand final was played at DreamHack Stockholm as a best-of-seven: Swamp Gaming beat FlyQuest 4-3.",
+     "Trailing 3-2 after Krakoa and Lower Manhattan, Swamp won Thebes and then Hall of Djalia for the title.",
+     "Swamp had beaten 100 Thieves and Liquid Citadel 2-0, then FlyQuest 3-0 in the upper-bracket final, seven straight maps before the final. FlyQuest came back by sweeping NAVI 3-0.",
+     "Earnings: $320,000 for Swamp and $160,000 for FlyQuest from a $1 million prize pool. NAVI finished third.",
+     "Swamp’s roster: Amadien, Crazmang, Daes, forkydog, Melophobia, Scatter and Valentina Eve, named Grand Finals MVP."
+    ],
+    "ctx": [
+     "North American side Swamp Gaming qualified third on the Americas points standings, not as a regional champion. Defending champions Virtus.pro were knocked out earlier by Liquid Citadel."
+    ],
+    "analysis": [
+     "A team without a big organisation behind it beating FlyQuest and NAVI: the Marvel Rivals scene remains open, with a pecking order not yet set. That is an argument for investors looking to enter a young game cheaply.",
+     "The flip side is instability: established clubs are not guaranteed consistent results. Successful independent teams become acquisition or recruitment targets for the next season."
+    ],
+    "watch": [
+     "A possible signing of the Swamp Gaming roster by a major organisation.",
+     "The format of the 2027 Ignite circuit."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم النهائي الكبير لـIgnite 2026 في DreamHack Stockholm بنظام الأفضل في سبع خرائط، وفاز فيه Swamp Gaming على FlyQuest بنتيجة 4-3.",
+     "بعد التأخر 3-2 إثر خريطتي Krakoa وLower Manhattan، فاز Swamp بخريطتي Thebes ثم Hall of Djalia ليحسم اللقب.",
+     "كان Swamp قد تغلب على 100 Thieves وLiquid Citadel بنتيجة 2-0، ثم على FlyQuest بنتيجة 3-0 في نهائي الجهة العليا، أي سبع خرائط متتالية قبل النهائي. وعاد FlyQuest باكتساح NAVI بنتيجة 3-0.",
+     "الجوائز: 320,000 دولار لـSwamp و160,000 لـFlyQuest من أصل مليون دولار. وحلّ NAVI ثالثًا.",
+     "تشكيلة Swamp: Amadien وCrazmang وDaes وforkydog وMelophobia وScatter وValentina Eve، التي اختيرت أفضل لاعبة في النهائي."
+    ],
+    "ctx": [
+     "تأهل Swamp Gaming، الفريق الأمريكي الشمالي، بصفته ثالث ترتيب النقاط في منطقة الأمريكتين وليس بطلًا إقليميًا. وكان Virtus.pro، حامل اللقب، قد أُقصي في وقت سابق على يد Liquid Citadel."
+    ],
+    "analysis": [
+     "فريق لا تقف خلفه منظمة كبرى يتغلب على FlyQuest وNAVI: يبقى مشهد Marvel Rivals مفتوحًا بتراتبية لم تستقر بعد. وهذه حجة للمستثمرين الراغبين في دخول لعبة حديثة بتكلفة أقل.",
+     "في المقابل هناك عدم استقرار: فالأندية الراسخة ليست مضمونة النتائج. وتصبح الفرق المستقلة الناجحة هدفًا للاستحواذ أو الاستقطاب في الموسم التالي."
+    ],
+    "watch": [
+     "احتمال تعاقد منظمة كبرى مع تشكيلة Swamp Gaming.",
+     "صيغة دائرة Ignite 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Ignite 2026总决赛在DreamHack Stockholm进行，采用七局四胜制，Swamp Gaming以4比3击败FlyQuest。",
+     "在Krakoa和Lower Manhattan失利后以2比3落后，Swamp随后拿下Thebes和Hall of Djalia夺冠。",
+     "此前Swamp以2比0击败100 Thieves和Liquid Citadel，又在胜者组决赛3比0横扫FlyQuest，决赛前连胜七图。FlyQuest则在败者组决赛3比0横扫NAVI重返决赛。",
+     "奖金：Swamp获得32万美元，FlyQuest获得16万美元，总奖金100万美元。NAVI获得第三名。",
+     "Swamp阵容：Amadien、Crazmang、Daes、forkydog、Melophobia、Scatter和Valentina Eve，后者当选总决赛MVP。"
+    ],
+    "ctx": [
+     "北美队伍Swamp Gaming以美洲赛区积分第三而非地区冠军的身份晋级。卫冕冠军Virtus.pro此前已被Liquid Citadel淘汰。"
+    ],
+    "analysis": [
+     "一支没有大俱乐部背景的队伍击败FlyQuest和NAVI：《漫威争锋》赛事格局仍然开放，强弱尚未固化。这对希望以较低成本进入新游戏的投资者是个利好。",
+     "反面则是不稳定：老牌俱乐部无法保证稳定成绩。成功的独立队伍也会在下赛季成为收购或挖角的目标。"
+    ],
+    "watch": [
+     "是否会有大俱乐部签下Swamp Gaming阵容。",
+     "2027年Ignite赛事的赛制。"
+    ]
+   }
   },
   {
    "date": "2026-11-29",
@@ -1174,7 +2050,91 @@
    "take_ar": "يتصدر Yandex تصنيف Liquipedia لكنه يخسر نهائياته: الترتيب لا يزال مفتوحًا.",
    "title_zh": "Team Liquid 3-2击败Team Yandex，夺得BLAST Slam IX冠军",
    "body_zh": "Liquid五局赢下决赛，从75万美元奖金中带走27万美元。这是Yandex连续第二次输掉决赛，11月初它曾在PARI Universe败给Team Spirit。",
-   "take_zh": "Yandex高居Liquipedia排名第一却屡失决赛：格局依然开放。"
+   "take_zh": "Yandex高居Liquipedia排名第一却屡失决赛：格局依然开放。",
+   "deep": {
+    "facts": [
+     "La finale de la BLAST Slam IX s’est jouée le lundi 30 novembre au meilleur des cinq manches, pour une dotation totale de 750 000 $.",
+     "Liquid a gagné nettement les deux premières manches. Yandex a répondu par une victoire nette puis un quatrième match de 83 minutes, avant que Liquid ne gagne la manche décisive.",
+     "Gains : 270 000 $ pour Liquid et 135 000 $ pour Yandex.",
+     "Liquid est passé par un parcours long : défaite 0-3 contre PARIVISION en groupes, victoire 2-1 contre Xtreme Gaming en Last Chance, puis 1W Team, PARIVISION et Yandex 2-0 en finale du winner bracket.",
+     "Yandex a éliminé 1W Team deux fois (2-1 à chaque fois, en remontant 0-1) et GamerLegion 2-0. C’était le premier tournoi de premier plan après le patch 7.42."
+    ],
+    "ctx": [
+     "Liquid avait fini 9e-12e au 1win Essence III juste avant, et avait déjà gagné la BLAST Slam VI en février. L’équipe a intégré cette saison Malr1ne et Wisper.",
+     "Yandex enchaînait jusque-là quatre top 2 en début de saison, avec des titres à la PGL Wallachia saison 9 et à la BLAST Slam VIII, et une deuxième place au PARI Universe."
+    ],
+    "analysis": [
+     "Le parcours de Liquid, presque éliminé en Last Chance avant de gagner le tournoi, montre une équipe qui monte en puissance pendant l’événement. Ses deux recrues de l’été semblent désormais intégrées.",
+     "Pour Yandex, perdre deux finales de suite malgré une régularité exceptionnelle pose une question de gestion de la pression en série longue. Pour les organisateurs, une rivalité Liquid-Yandex qui se répète est un bon scénario pour fidéliser l’audience."
+    ],
+    "watch": [
+     "La DreamLeague saison 30, prochaine occasion de revanche entre les deux équipes.",
+     "L’effet du patch 7.42 sur la hiérarchie."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The BLAST Slam IX final was played on Monday 30 November as a best-of-five, with a total prize pool of $750,000.",
+     "Liquid won the first two games comfortably. Yandex answered with a dominant win and then an 83-minute fourth game, before Liquid won the decider.",
+     "Earnings: $270,000 for Liquid and $135,000 for Yandex.",
+     "Liquid took the long road: a 0-3 loss to PARIVISION in groups, a 2-1 win over Xtreme Gaming in the Last Chance stage, then 1W Team, PARIVISION and a 2-0 over Yandex in the upper-bracket final.",
+     "Yandex knocked out 1W Team twice (2-1 both times, from 0-1 down) and GamerLegion 2-0. It was the first top-tier event after patch 7.42."
+    ],
+    "ctx": [
+     "Liquid had finished 9th–12th at 1win Essence III just before, and had already won BLAST Slam VI in February. The team added Malr1ne and Wisper this season.",
+     "Yandex had started the season with four straight top-two finishes, including titles at PGL Wallachia Season 9 and BLAST Slam VIII and second place at PARI Universe."
+    ],
+    "analysis": [
+     "Liquid’s path, nearly eliminated in the Last Chance stage before winning the event, shows a team that grew through the tournament. Its two summer signings now seem settled.",
+     "For Yandex, losing two finals in a row despite exceptional consistency raises a question about handling pressure in long series. For organisers, a recurring Liquid–Yandex rivalry is a good storyline to keep audiences coming back."
+    ],
+    "watch": [
+     "DreamLeague Season 30, the next chance for a rematch.",
+     "How patch 7.42 reshapes the pecking order."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم نهائي BLAST Slam IX يوم الاثنين 30 نوفمبر بنظام الأفضل في خمس مباريات، بجوائز إجمالية قدرها 750,000 دولار.",
+     "فاز Liquid بالمباراتين الأوليين بسهولة. ورد Yandex بفوز واضح ثم بمباراة رابعة استمرت 83 دقيقة، قبل أن يحسم Liquid المباراة الفاصلة.",
+     "الجوائز: 270,000 دولار لـLiquid و135,000 لـYandex.",
+     "سلك Liquid طريقًا طويلًا: خسارة 0-3 أمام PARIVISION في المجموعات، وفوز 2-1 على Xtreme Gaming في مرحلة Last Chance، ثم 1W Team وPARIVISION، وفوز 2-0 على Yandex في نهائي الجهة العليا.",
+     "أقصى Yandex فريق 1W Team مرتين (2-1 في كل مرة بعد التأخر 0-1) وGamerLegion بنتيجة 2-0. وكانت هذه أول بطولة من الصف الأول بعد التحديث 7.42."
+    ],
+    "ctx": [
+     "كان Liquid قد أنهى 1win Essence III قبلها مباشرة بين المركزين التاسع والثاني عشر، وسبق أن فاز بـBLAST Slam VI في فبراير. وضمّ الفريق هذا الموسم Malr1ne وWisper.",
+     "وكان Yandex قد بدأ الموسم بأربع نتائج متتالية في المركزين الأولين، منها لقبا PGL Wallachia الموسم 9 وBLAST Slam VIII والمركز الثاني في PARI Universe."
+    ],
+    "analysis": [
+     "مسار Liquid، الذي كاد يُقصى في Last Chance قبل أن يفوز بالبطولة، يُظهر فريقًا يتصاعد أداؤه خلال الحدث. ويبدو أن صفقتيه الصيفيتين اندمجتا الآن.",
+     "أما Yandex، فخسارة نهائيين متتاليين رغم ثبات استثنائي تطرح سؤالًا حول إدارة الضغط في السلاسل الطويلة. وبالنسبة للمنظمين، فإن تكرار المنافسة بين Liquid وYandex قصة جيدة للحفاظ على الجمهور."
+    ],
+    "watch": [
+     "DreamLeague الموسم 30، الفرصة التالية للثأر.",
+     "تأثير التحديث 7.42 على الترتيب."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "BLAST Slam IX决赛于11月30日（周一）进行，采用五局三胜制，总奖金75万美元。",
+     "Liquid轻松拿下前两局。Yandex随后一局大胜，又在长达83分钟的第四局中取胜，但决胜局由Liquid拿下。",
+     "奖金：Liquid获得27万美元，Yandex获得13.5万美元。",
+     "Liquid一路曲折：小组赛0比3负于PARIVISION，Last Chance阶段2比1险胜Xtreme Gaming，之后连胜1W Team、PARIVISION，并在胜者组决赛2比0击败Yandex。",
+     "Yandex两次以2比1（均为先失一局后逆转）淘汰1W Team，并2比0击败GamerLegion。这是7.42版本更新后的首个顶级赛事。"
+    ],
+    "ctx": [
+     "Liquid此前刚在1win Essence III获得第9至12名，并已在2月拿下BLAST Slam VI冠军。本赛季队伍引入了Malr1ne和Wisper。",
+     "Yandex本赛季开局连续四次进入前二，包括PGL Wallachia第9赛季和BLAST Slam VIII冠军，以及PARI Universe亚军。"
+    ],
+    "analysis": [
+     "Liquid险些在Last Chance出局，最终却捧杯，说明这支队伍在赛事中逐渐升温。两位夏季新援看来已经融入。",
+     "对Yandex而言，尽管稳定性出众却连丢两个决赛，暴露出长系列赛中的抗压问题。对主办方来说，反复上演的Liquid与Yandex对决是留住观众的好剧本。"
+    ],
+    "watch": [
+     "DreamLeague第30赛季，两队的下一次交手机会。",
+     "7.42版本对格局的影响。"
+    ]
+   }
   },
   {
    "id": 186,
@@ -1196,7 +2156,91 @@
    "take_ar": "تعادل البرازيل تايلاند في عدد الألقاب، ويبقى Free Fire وسيلة رئيسية للوصول إلى جمهور أمريكا اللاتينية.",
    "title_zh": "Free Fire：Fluxo W7M在曼谷再度加冕世界冠军",
    "body_zh": "这支巴西战队在十局比赛中拿到145分和四次Booyah，赢得FFWS全球总决赛冠军，获得35万美元。这是他们的第二个世界冠军，也是巴西的第四个。",
-   "take_zh": "巴西在冠军数上追平泰国：Free Fire依然是触达拉美观众的重要渠道。"
+   "take_zh": "巴西在冠军数上追平泰国：Free Fire依然是触达拉美观众的重要渠道。",
+   "deep": {
+    "facts": [
+     "La grande finale des FFWS Global Finals 2026 s’est jouée le samedi 28 novembre à Bangkok. Le tournoi avait commencé le 6 novembre avec 24 équipes, dont 12 en finale.",
+     "Format « Champion Rush » sur dix parties : une équipe doit d’abord atteindre 110 points avant de pouvoir gagner en remportant une partie.",
+     "Fluxo W7M s’impose avec 145 points (62 de classement, 83 éliminations) et quatre Booyahs, sur Purgatory, Bermuda, Kalahari et Purgatory. Aucune autre équipe n’en a gagné plus d’un.",
+     "Au total des points, P Esports (160), LOUD (148) et Team Flash (147) devancent Fluxo, mais le format attribue le titre à la première équipe qui gagne une partie après le seuil.",
+     "Le champion touche 350 000 $ sur 1,2 million de dollars. Bops est élu MVP ; l’effectif compte aussi Butzin, Giuh, MT7 et Proxx7, avec LUUUKING comme entraîneur."
+    ],
+    "ctx": [
+     "Fluxo W7M est né de la fusion de Fluxo et W7M en décembre 2025. Fluxo avait gagné le titre mondial en 2024 à Rio, fini deuxième en 2025, puis remporté le Split 2 des FFWS Brazil 2026 en octobre.",
+     "Le Brésil compte quatre titres mondiaux : Corinthians (2019), Magic Squad (2023), Fluxo (2024) et Fluxo W7M (2026)."
+    ],
+    "analysis": [
+     "Le format Champion Rush récompense la capacité à conclure plutôt que le total de points : Fluxo gagne avec le quatrième total, grâce à quatre victoires de partie. Pour les équipes, la stratégie change complètement par rapport à un classement cumulé classique.",
+     "Free Fire reste l’un des jeux mobiles les plus suivis au Brésil et en Asie du Sud-Est. Pour une marque qui cible l’Amérique latine, un champion du monde brésilien est un relais d’audience puissant à moindre coût qu’un sport traditionnel."
+    ],
+    "watch": [
+     "Le calendrier FFWS 2027 et le lieu de la prochaine finale mondiale.",
+     "Les nouveaux partenariats de Fluxo W7M après ce titre."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The FFWS Global Finals 2026 grand final was played on Saturday 28 November in Bangkok. The event began on 6 November with 24 teams, 12 of which reached the final.",
+     "“Champion Rush” format over ten matches: a team must first reach 110 points before it can win by taking a match.",
+     "Fluxo W7M won with 145 points (62 placement, 83 kills) and four Booyahs, on Purgatory, Bermuda, Kalahari and Purgatory. No other team won more than one.",
+     "On total points, P Esports (160), LOUD (148) and Team Flash (147) were ahead of Fluxo, but the format gives the title to the first team to win a match after the threshold.",
+     "The champion earns $350,000 from a $1.2 million pool. Bops was named MVP; the roster also includes Butzin, Giuh, MT7 and Proxx7, with LUUUKING as coach."
+    ],
+    "ctx": [
+     "Fluxo W7M was formed from the merger of Fluxo and W7M in December 2025. Fluxo won the 2024 world title in Rio, finished second in 2025, then won FFWS Brazil 2026 Split 2 in October.",
+     "Brazil now has four world titles: Corinthians (2019), Magic Squad (2023), Fluxo (2024) and Fluxo W7M (2026)."
+    ],
+    "analysis": [
+     "Champion Rush rewards the ability to close rather than total points: Fluxo wins with the fourth-highest total thanks to four match wins. For teams, strategy changes completely compared with a classic cumulative ranking.",
+     "Free Fire remains one of the most-watched mobile games in Brazil and Southeast Asia. For a brand targeting Latin America, a Brazilian world champion is a powerful audience channel at a lower cost than traditional sport."
+    ],
+    "watch": [
+     "The 2027 FFWS calendar and next world final venue.",
+     "New Fluxo W7M partnerships after the title."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيم النهائي الكبير لـFFWS Global Finals 2026 يوم السبت 28 نوفمبر في بانكوك. وكانت البطولة قد انطلقت في 6 نوفمبر بمشاركة 24 فريقًا، بلغ 12 منها النهائي.",
+     "صيغة «Champion Rush» على عشر مباريات: يجب على الفريق أولًا بلوغ 110 نقاط قبل أن يتمكن من الفوز بحسم مباراة.",
+     "فاز Fluxo W7M برصيد 145 نقطة (62 للترتيب و83 للقتلات) وأربعة Booyah على خرائط Purgatory وBermuda وKalahari وPurgatory، ولم يفز أي فريق آخر بأكثر من واحد.",
+     "في مجموع النقاط تقدّم P Esports (160) وLOUD (148) وTeam Flash (147) على Fluxo، لكن الصيغة تمنح اللقب لأول فريق يفوز بمباراة بعد بلوغ العتبة.",
+     "ينال البطل 350,000 دولار من أصل 1.2 مليون. واختير Bops أفضل لاعب، وتضم التشكيلة أيضًا Butzin وGiuh وMT7 وProxx7، والمدرب LUUUKING."
+    ],
+    "ctx": [
+     "تأسس Fluxo W7M من اندماج Fluxo وW7M في ديسمبر 2025. وكان Fluxo قد فاز باللقب العالمي عام 2024 في ريو، وحلّ ثانيًا في 2025، ثم فاز بـSplit 2 في FFWS Brazil 2026 في أكتوبر.",
+     "تملك البرازيل الآن أربعة ألقاب عالمية: Corinthians (2019) وMagic Squad (2023) وFluxo (2024) وFluxo W7M (2026)."
+    ],
+    "analysis": [
+     "تكافئ صيغة Champion Rush القدرة على الحسم لا مجموع النقاط: فاز Fluxo وهو رابع في المجموع بفضل أربعة انتصارات. وتتغير الاستراتيجية كليًا مقارنة بالترتيب التراكمي التقليدي.",
+     "تبقى Free Fire من أكثر ألعاب الهاتف مشاهدة في البرازيل وجنوب شرق آسيا. وبالنسبة لعلامة تستهدف أمريكا اللاتينية، يمثل بطل عالم برازيلي قناة جماهيرية قوية بتكلفة أقل من الرياضة التقليدية."
+    ],
+    "watch": [
+     "روزنامة FFWS 2027 ومكان النهائي العالمي المقبل.",
+     "شراكات Fluxo W7M الجديدة بعد اللقب."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "FFWS Global Finals 2026总决赛于11月28日（周六）在曼谷进行。赛事11月6日开打，共24支队伍，其中12支进入总决赛。",
+     "采用“Champion Rush”赛制，共十场：队伍须先达到110分，之后再赢下一场才能夺冠。",
+     "Fluxo W7M以145分（排名分62、击杀分83）和4次Booyah夺冠，分别在炼狱、百慕大、卡拉哈里和炼狱获胜。其他队伍最多只拿到1次。",
+     "按总分计算，P Esports（160分）、LOUD（148分）和Team Flash（147分）都高于Fluxo，但赛制规定冠军属于跨过门槛后首个赢下一场的队伍。",
+     "冠军奖金35万美元，总奖金120万美元。Bops当选MVP，阵容还包括Butzin、Giuh、MT7和Proxx7，教练为LUUUKING。"
+    ],
+    "ctx": [
+     "Fluxo W7M由Fluxo与W7M于2025年12月合并而成。Fluxo曾于2024年在里约夺得世界冠军，2025年获得亚军，2026年10月又拿下FFWS巴西第二赛段冠军。",
+     "巴西至今共获得四次世界冠军：Corinthians（2019）、Magic Squad（2023）、Fluxo（2024）和Fluxo W7M（2026）。"
+    ],
+    "analysis": [
+     "Champion Rush奖励的是“收官”能力而非总分：Fluxo总分仅排第四，却凭四场胜利夺冠。与传统累计积分相比，队伍的战略完全不同。",
+     "Free Fire仍是巴西和东南亚最受关注的手游之一。对瞄准拉美的品牌来说，巴西世界冠军是比传统体育成本更低的强大流量入口。"
+    ],
+    "watch": [
+     "FFWS 2027赛历及下届全球总决赛举办地。",
+     "夺冠后Fluxo W7M的新合作。"
+    ]
+   }
   },
   {
    "date": "2026-11-27",
@@ -1263,7 +2307,87 @@
      "s": "press",
      "r": "coach"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Les cinq titulaires de Solary changent pour la LFL 2027 : Maynter (top), Boukada (jungle), Toffe (mid), Cypher (ADC) et Thumb (support). Hairost est l’entraîneur principal.",
+     "L’Ukrainien Maynter a joué plusieurs années à la Karmine Corp Blue puis un an en LEC chez Natus Vincere. Boukada, Franco-Algérien, a joué en LEC chez BDS (2025) puis Shifters (2026), où il a été mis sur le banc en cours de saison.",
+     "Le Lituanien Toffe (21 ans) sort d’une saison chez TLN Pirates avec deux tops 4 et une finale du Summer Split perdue contre Galions.",
+     "Le duo coréen arrive des académies coréennes : Cypher (20 ans, né en Italie) a passé plus de trois ans dans celle de T1, Thumb (19 ans) quatre ans dans celle de Dplus KIA. Les deux ont débuté ensemble en 2021.",
+     "Hairost, déjà dans le staff de Solary en 2024, a ensuite entraîné Galions, Geekay Esports et Skillcamp, avec un titre en Arabian League à l’été 2025."
+    ],
+    "ctx": [
+     "Solary sort de la saison la plus réussie de son histoire : deux titres de LFL d’affilée, l’EMEA Masters Winter 2026, deux autres finales d’EMEA Masters et une finale au World Star Challengers Invitational."
+    ],
+    "analysis": [
+     "Repartir de zéro après une saison record est un choix risqué, imposé par le départ des meilleurs joueurs vers des ligues supérieures. Solary mise sur un mélange de vétérans de la LEC en quête de relance et de jeunes Coréens formés dans les meilleures académies.",
+     "Le recrutement coréen est un pari connu en ERL : un fort potentiel individuel, mais une adaptation à la langue et à la vie en Europe. Pour une structure connue pour son contenu en français, l’intégration de l’équipe au projet du club sera aussi un enjeu."
+    ],
+    "watch": [
+     "Les premiers résultats de Solary en LFL 2027.",
+     "Les débuts européens de Cypher et le retour à la compétition de Thumb, absent depuis mai 2025."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "All five Solary starters change for LFL 2027: Maynter (top), Boukada (jungle), Toffe (mid), Cypher (ADC) and Thumb (support). Hairost is head coach.",
+     "Ukrainian Maynter spent several years at Karmine Corp Blue and then a year in the LEC with Natus Vincere. French-Algerian Boukada played in the LEC for BDS (2025) and Shifters (2026), where he was benched mid-season.",
+     "Lithuanian Toffe (21) comes off a season at TLN Pirates with two top-four finishes and a Summer Split final lost to Galions.",
+     "The Korean duo comes from Korean academies: Cypher (20, born in Italy) spent over three years in T1’s, Thumb (19) four years in Dplus KIA’s. They debuted together in 2021.",
+     "Hairost, on Solary’s staff in 2024, has since coached Galions, Geekay Esports and Skillcamp, winning the Arabian League in summer 2025."
+    ],
+    "ctx": [
+     "Solary is coming off the most successful season in its history: back-to-back LFL titles, EMEA Masters Winter 2026, two more EMEA Masters finals and a final at the World Star Challengers Invitational."
+    ],
+    "analysis": [
+     "Starting from scratch after a record season is a risky choice, forced by the best players leaving for higher leagues. Solary is betting on a mix of LEC veterans looking to bounce back and young Koreans trained in the best academies.",
+     "Korean recruitment is a well-known ERL bet: high individual potential, but adaptation to language and life in Europe. For an organisation known for French-language content, integrating the team into the club’s identity will also matter."
+    ],
+    "watch": [
+     "Solary’s first LFL 2027 results.",
+     "Cypher’s European debut and Thumb’s return to competition, absent since May 2025."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تتغير تشكيلة Solary الأساسية بالكامل في LFL 2027: Maynter (المسار العلوي) وBoukada (الغابة) وToffe (الوسط) وCypher (المسار السفلي) وThumb (الدعم)، وHairost مدربًا رئيسيًا.",
+     "لعب الأوكراني Maynter عدة سنوات مع Karmine Corp Blue ثم عامًا في LEC مع Natus Vincere. ولعب الفرنسي الجزائري Boukada في LEC مع BDS (2025) ثم Shifters (2026) حيث أُبعد إلى الدكة منتصف الموسم.",
+     "يأتي الليتواني Toffe (21 عامًا) من موسم مع TLN Pirates حقق فيه مركزين ضمن الأربعة الأوائل وبلغ نهائي Summer Split الذي خسره أمام Galions.",
+     "يأتي الثنائي الكوري من الأكاديميات الكورية: قضى Cypher (20 عامًا، مولود في إيطاليا) أكثر من ثلاث سنوات في أكاديمية T1، وThumb (19 عامًا) أربع سنوات في أكاديمية Dplus KIA. وبدآ مسيرتهما معًا في 2021.",
+     "كان Hairost ضمن طاقم Solary في 2024، ثم درّب Galions وGeekay Esports وSkillcamp، وفاز بالدوري العربي صيف 2025."
+    ],
+    "ctx": [
+     "يخرج Solary من أنجح موسم في تاريخه: لقبان متتاليان في LFL، ولقب EMEA Masters Winter 2026، ونهائيان آخران في EMEA Masters، ونهائي في World Star Challengers Invitational."
+    ],
+    "analysis": [
+     "البدء من الصفر بعد موسم قياسي خيار محفوف بالمخاطر فرضه رحيل أفضل اللاعبين إلى دوريات أعلى. ويراهن Solary على مزيج من قدامى LEC الباحثين عن انطلاقة جديدة وشبان كوريين تكوّنوا في أفضل الأكاديميات.",
+     "استقطاب الكوريين رهان معروف في ERL: إمكانات فردية عالية مقابل تحدي التأقلم مع اللغة والحياة في أوروبا. ولنادٍ معروف بمحتواه بالفرنسية، سيكون دمج الفريق في هوية النادي رهانًا أيضًا."
+    ],
+    "watch": [
+     "أولى نتائج Solary في LFL 2027.",
+     "الظهور الأوروبي الأول لـCypher وعودة Thumb الغائب منذ مايو 2025."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Solary 2027年LFL首发五人全部更换：上单Maynter、打野Boukada、中单Toffe、ADC Cypher、辅助Thumb，主教练为Hairost。",
+     "乌克兰选手Maynter曾在Karmine Corp Blue效力多年，后在LEC的Natus Vincere打了一年。法籍阿尔及利亚裔选手Boukada曾在LEC效力BDS（2025）和Shifters（2026），在后者赛季中途被下放替补。",
+     "21岁的立陶宛中单Toffe上赛季效力TLN Pirates，两次进入前四，并在夏季赛决赛中负于Galions。",
+     "韩国组合来自韩国青训：Cypher（20岁，生于意大利）在T1青训待了三年多，Thumb（19岁）在Dplus KIA青训待了四年。两人2021年一同出道。",
+     "Hairost曾于2024年在Solary教练组任职，之后执教Galions、Geekay Esports和Skillcamp，并于2025年夏季夺得阿拉伯联赛冠军。"
+    ],
+    "ctx": [
+     "Solary刚经历队史最成功的赛季：LFL两连冠、2026年EMEA Masters冬季赛冠军、另外两次EMEA Masters决赛，以及World Star Challengers Invitational决赛。"
+    ],
+    "analysis": [
+     "在创纪录的赛季后推倒重来是有风险的选择，原因是最好的选手纷纷升入更高级别联赛。Solary押注于寻求重振的LEC老将，加上在顶级青训成长起来的年轻韩援。",
+     "引进韩援是ERL的常见赌注：个人潜力高，但需要适应语言和欧洲生活。对于以法语内容著称的俱乐部而言，让新阵容融入俱乐部定位同样重要。"
+    ],
+    "watch": [
+     "Solary在LFL 2027的首批战绩。",
+     "Cypher的欧洲首秀，以及自2025年5月后未参赛的Thumb的复出。"
+    ]
+   }
   },
   {
    "date": "2026-11-27",
@@ -1285,7 +2409,87 @@
    "take_ar": "تنبيه لرعاة المراهنات: قانون البلد المضيف قد يمحو اسمًا تجاريًا مدفوع الثمن، تحديدًا خلال الحدث الأكثر مشاهدة في العام.",
    "title_zh": "新加坡Major：两支队伍为遵守当地博彩法更改队名",
    "body_zh": "PARIVISION以PVISION名义参赛，BC.Game改名GOSH。Stage 1结束：FlyQuest、NIP、Eternal Fire、Liquid、PVISION、100 Thieves、Imperial和Lynn Vision晋级Stage 2。",
-   "take_zh": "博彩赞助商需要注意：东道国法律可能让一笔昂贵的冠名合同在年度最受关注的赛事期间失效。"
+   "take_zh": "博彩赞助商需要注意：东道国法律可能让一笔昂贵的冠名合同在年度最受关注的赛事期间失效。",
+   "deep": {
+    "facts": [
+     "Le PGL Major Singapore est le premier Major Valve organisé en Asie du Sud-Est, avec 1,25 million de dollars de dotation, du 24 novembre au 13 décembre.",
+     "Pour respecter les règles de Singapour sur les jeux d’argent, PARIVISION joue sous le nom PVISION et BC.Game sous le nom GOSH. 1win joue aussi sous un autre nom, THE ONE.",
+     "Stage 1 (24 au 27 novembre, 16 équipes) : FlyQuest et NIP passent 3-0 sans perdre une carte ; Eternal Fire, Liquid et PVISION à 3-1 ; 100 Thieves, Imperial et Lynn Vision à 3-2.",
+     "Éliminés : HEROIC, M80, Wildcard (2-3), 9z, Chinggis Warriors, FaZe Clan (1-3), GOSH, l’équipe de s1mple, et DENDELE (0-3).",
+     "En Stage 2, ces huit équipes rejoignent huit invités du classement Valve : NAVI, G2, Astralis, FUT, Nemiga, THE ONE, MIBR et The MongolZ. Les playoffs ont lieu au Singapore Indoor Stadium du 10 au 13 décembre."
+    ],
+    "ctx": [
+     "Les sites de paris et de casino en ligne figurent parmi les plus gros sponsors de l’esport, notamment sur Counter-Strike, où plusieurs équipes portent directement le nom d’un opérateur."
+    ],
+    "analysis": [
+     "Le changement de nom forcé prive les sponsors de paris de leur exposition au moment où l’audience est la plus forte. Pour une marque qui paie pour le naming d’une équipe, c’est une perte de valeur directe sur l’événement le plus regardé de l’année.",
+     "Avec la multiplication des Majors en Asie et au Moyen-Orient, où les règles sur les jeux d’argent sont souvent strictes, les contrats de sponsoring devront prévoir ces cas : marque de remplacement, compensation ou clause par pays."
+    ],
+    "watch": [
+     "Le pays hôte des prochains Majors et ses règles sur la publicité pour les jeux d’argent.",
+     "D’éventuelles évolutions des contrats de naming des équipes concernées."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "PGL Major Singapore is the first Valve Major held in Southeast Asia, with a $1.25 million prize pool, from 24 November to 13 December.",
+     "To comply with Singapore’s gambling rules, PARIVISION competes as PVISION and BC.Game as GOSH. 1win also plays under another name, THE ONE.",
+     "Stage 1 (24–27 November, 16 teams): FlyQuest and NIP went 3-0 without dropping a map; Eternal Fire, Liquid and PVISION 3-1; 100 Thieves, Imperial and Lynn Vision 3-2.",
+     "Eliminated: HEROIC, M80, Wildcard (2-3), 9z, Chinggis Warriors, FaZe Clan (1-3), GOSH, s1mple’s team, and DENDELE (0-3).",
+     "In Stage 2, these eight join eight Valve-ranking invitees: NAVI, G2, Astralis, FUT, Nemiga, THE ONE, MIBR and The MongolZ. Playoffs take place at the Singapore Indoor Stadium from 10 to 13 December."
+    ],
+    "ctx": [
+     "Online betting and casino sites are among esports’ biggest sponsors, especially in Counter-Strike, where several teams carry an operator’s name directly."
+    ],
+    "analysis": [
+     "The forced name change strips betting sponsors of exposure just when audiences peak. For a brand paying for a team’s naming rights, it is a direct loss of value at the year’s most-watched event.",
+     "As more Majors go to Asia and the Middle East, where gambling rules are often strict, sponsorship contracts will need to cover such cases: a substitute brand, compensation or country-specific clauses."
+    ],
+    "watch": [
+     "The host countries of upcoming Majors and their gambling advertising rules.",
+     "Any changes to the naming deals of the teams concerned."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "PGL Major Singapore هو أول ماجور من Valve يُقام في جنوب شرق آسيا، بجوائز قيمتها 1.25 مليون دولار، من 24 نوفمبر إلى 13 ديسمبر.",
+     "التزامًا بقواعد سنغافورة الخاصة بالمقامرة، يلعب PARIVISION باسم PVISION وBC.Game باسم GOSH. كما يلعب 1win باسم آخر هو THE ONE.",
+     "المرحلة الأولى (24-27 نوفمبر، 16 فريقًا): تأهل FlyQuest وNIP بسجل 3-0 دون خسارة أي خريطة، وEternal Fire وLiquid وPVISION بسجل 3-1، و100 Thieves وImperial وLynn Vision بسجل 3-2.",
+     "الخارجون: HEROIC وM80 وWildcard (2-3)، و9z وChinggis Warriors وFaZe Clan (1-3)، وGOSH، فريق s1mple، وDENDELE (0-3).",
+     "في المرحلة الثانية تنضم هذه الفرق الثمانية إلى ثمانية مدعوين وفق تصنيف Valve: NAVI وG2 وAstralis وFUT وNemiga وTHE ONE وMIBR وThe MongolZ. وتُقام الأدوار الإقصائية في Singapore Indoor Stadium من 10 إلى 13 ديسمبر."
+    ],
+    "ctx": [
+     "تُعد مواقع المراهنات والكازينوهات الإلكترونية من أكبر رعاة الرياضات الإلكترونية، خصوصًا في Counter-Strike حيث تحمل عدة فرق اسم مشغّل مباشرة."
+    ],
+    "analysis": [
+     "يحرم تغيير الاسم الإجباري رعاة المراهنات من الظهور في ذروة المشاهدة. وبالنسبة لعلامة تدفع مقابل تسمية فريق، فهي خسارة مباشرة للقيمة في الحدث الأكثر مشاهدة خلال العام.",
+     "مع تزايد الماجورات في آسيا والشرق الأوسط حيث قواعد المقامرة صارمة غالبًا، ستحتاج عقود الرعاية إلى تغطية هذه الحالات: علامة بديلة أو تعويض أو بنود حسب الدولة."
+    ],
+    "watch": [
+     "الدول المستضيفة للماجورات المقبلة وقواعدها في إعلانات المراهنات.",
+     "أي تغييرات في عقود تسمية الفرق المعنية."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "PGL Major Singapore是首个在东南亚举办的Valve Major，奖金125万美元，赛期为11月24日至12月13日。",
+     "为遵守新加坡的博彩相关规定，PARIVISION以PVISION之名参赛，BC.Game以GOSH之名参赛。1win也改用THE ONE的名称。",
+     "第一阶段（11月24日至27日，16支队伍）：FlyQuest和NIP以3比0且一图未失晋级；Eternal Fire、Liquid和PVISION以3比1晋级；100 Thieves、Imperial和Lynn Vision以3比2晋级。",
+     "出局：HEROIC、M80、Wildcard（2比3），9z、Chinggis Warriors、FaZe Clan（1比3），以及s1mple所在的GOSH和DENDELE（0比3）。",
+     "第二阶段，这八支队伍与按Valve排名受邀的八支队伍会合：NAVI、G2、Astralis、FUT、Nemiga、THE ONE、MIBR和The MongolZ。淘汰赛于12月10日至13日在新加坡室内体育馆举行。"
+    ],
+    "ctx": [
+     "在线博彩和赌场网站是电竞最大的赞助商群体之一，在CS项目上尤为明显，多支战队直接以运营商名称冠名。"
+    ],
+    "analysis": [
+     "被迫更名让博彩赞助商在关注度最高的时刻失去曝光。对于花钱冠名战队的品牌来说，这是在年度最受瞩目赛事上的直接价值损失。",
+     "随着越来越多的Major落户博彩法规往往较严的亚洲和中东，赞助合同需要预先考虑此类情况：替代品牌、补偿或按国家设定的条款。"
+    ],
+    "watch": [
+     "后续Major的举办国及其博彩广告法规。",
+     "相关战队冠名合同是否会调整。"
+    ]
+   }
   },
   {
    "date": "2026-11-25",
@@ -1352,7 +2556,87 @@
      "s": "off",
      "r": "coach"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Gentle Mates a présenté ses projets 2027 lors de sa keynote du 25 novembre 2026.",
+     "Effectif Valorant pour le VCT EMEA 2027 : Boaster (capitaine) et Alfajer, qui quittent Fnatic après près de six ans, Ruxic (ex-NAVI), le Roumain kozzy (16 ans) et MAGNUM. Adam « kaplan » Kaplan, ancien entraîneur de Sentinels, est head coach.",
+     "Gentle Mates détient une place de partenaire VCT pour 2027 et 2028, sa première saison dans le programme, avec une place directe au Kickoff EMEA.",
+     "Le club avait libéré un mois plus tôt son effectif 2026 (marteen, starxo, Minny, Proxh, H1ber) et ses entraîneurs KUNDIKUNDI et Mavera.",
+     "Gentle Mates devient partenaire R6 Share d’Ubisoft sur Rainbow Six Siege à partir de 2027, le premier nouveau partenaire depuis 100 Thieves. Le club organisera aussi le CDL Major 1 à l’Arena Plenitude de Paris du 12 au 14 février."
+    ],
+    "ctx": [
+     "Dans le même temps, d’autres équipes du VCT ont bougé : TenZ a signé chez T1 pour le VCT Pacific 2027, Vitality a promu Scutt entraîneur principal, et Fnatic doit remplacer son capitaine et Alfajer."
+    ],
+    "analysis": [
+     "Recruter Boaster et Alfajer, le cœur historique de Fnatic, donne immédiatement à Gentle Mates une crédibilité sportive et un capital de fans internationaux. Le pari est clair : viser les Masters dès la première saison de partenariat.",
+     "Avec Valorant, Rocket League, Call of Duty et maintenant Rainbow Six, le club de Gotaga se positionne comme la structure française la plus diversifiée. Organiser un Major CDL à Paris ajoute une activité d’organisateur d’événements, source de revenus en billetterie et en partenariats."
+    ],
+    "watch": [
+     "La région et l’effectif de la future équipe Rainbow Six.",
+     "Le CDL Major 1 à Paris du 12 au 14 février et les débuts en VCT EMEA."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Gentle Mates presented its 2027 plans at its keynote on 25 November 2026.",
+     "Valorant roster for VCT EMEA 2027: Boaster (captain) and Alfajer, leaving Fnatic after nearly six years, Ruxic (ex-NAVI), 16-year-old Romanian kozzy and MAGNUM. Former Sentinels coach Adam “kaplan” Kaplan is head coach.",
+     "Gentle Mates holds a VCT partner slot for 2027 and 2028, its first season in the programme, with a direct place at the EMEA Kickoff.",
+     "A month earlier the club had released its 2026 roster (marteen, starxo, Minny, Proxh, H1ber) and coaches KUNDIKUNDI and Mavera.",
+     "Gentle Mates becomes a Ubisoft R6 Share partner in Rainbow Six Siege from 2027, the first new partner since 100 Thieves. The club will also host CDL Major 1 at Paris’ Arena Plenitude from 12 to 14 February."
+    ],
+    "ctx": [
+     "Elsewhere in the VCT, TenZ signed with T1 for VCT Pacific 2027, Vitality promoted Scutt to head coach, and Fnatic must replace its captain and Alfajer."
+    ],
+    "analysis": [
+     "Signing Boaster and Alfajer, Fnatic’s long-time core, gives Gentle Mates instant competitive credibility and an international fanbase. The bet is clear: aim for Masters in the very first partnership season.",
+     "With Valorant, Rocket League, Call of Duty and now Rainbow Six, Gotaga’s club positions itself as the most diversified French organisation. Hosting a CDL Major in Paris adds an event-organiser business, bringing ticketing and partnership revenue."
+    ],
+    "watch": [
+     "The region and roster of the future Rainbow Six team.",
+     "CDL Major 1 in Paris on 12–14 February and the VCT EMEA debut."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "قدّم Gentle Mates خططه لعام 2027 في عرضه الرئيسي يوم 25 نوفمبر 2026.",
+     "تشكيلة Valorant في VCT EMEA 2027: Boaster (القائد) وAlfajer اللذان يغادران Fnatic بعد قرابة ست سنوات، وRuxic (القادم من NAVI)، والروماني kozzy (16 عامًا)، وMAGNUM. ويتولى آدم «kaplan» كابلان، المدرب السابق لـSentinels، منصب المدرب الرئيسي.",
+     "يملك Gentle Mates مقعد شريك في VCT لعامي 2027 و2028، وهو موسمه الأول في البرنامج، مع مقعد مباشر في Kickoff EMEA.",
+     "قبل شهر كان النادي قد أنهى عقود تشكيلة 2026 (marteen وstarxo وMinny وProxh وH1ber) والمدربين KUNDIKUNDI وMavera.",
+     "يصبح Gentle Mates شريكًا في برنامج R6 Share من Ubisoft في Rainbow Six Siege ابتداءً من 2027، وهو أول شريك جديد منذ 100 Thieves. كما سينظم النادي CDL Major 1 في Arena Plenitude بباريس من 12 إلى 14 فبراير."
+    ],
+    "ctx": [
+     "في الوقت نفسه شهد VCT تحركات أخرى: وقّع TenZ مع T1 في VCT Pacific 2027، ورقّى Vitality المدرب Scutt إلى منصب المدرب الرئيسي، وعلى Fnatic تعويض قائده وAlfajer."
+    ],
+    "analysis": [
+     "التعاقد مع Boaster وAlfajer، النواة التاريخية لـFnatic، يمنح Gentle Mates مصداقية تنافسية فورية وقاعدة جماهيرية دولية. والرهان واضح: استهداف Masters منذ الموسم الأول للشراكة.",
+     "مع Valorant وRocket League وCall of Duty والآن Rainbow Six، يتموضع نادي Gotaga كأكثر المنظمات الفرنسية تنوعًا. ويضيف تنظيم ماجور CDL في باريس نشاطًا كمنظم فعاليات يدر عائدات من التذاكر والشراكات."
+    ],
+    "watch": [
+     "منطقة فريق Rainbow Six المقبل وتشكيلته.",
+     "CDL Major 1 في باريس من 12 إلى 14 فبراير، والظهور الأول في VCT EMEA."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Gentle Mates在2026年11月25日的发布会上公布了2027年计划。",
+     "VCT EMEA 2027无畏契约阵容：效力Fnatic近六年的Boaster（队长）和Alfajer、前NAVI选手Ruxic、16岁的罗马尼亚选手kozzy以及MAGNUM。前Sentinels主教练Adam“kaplan”Kaplan出任主教练。",
+     "Gentle Mates获得2027和2028年的VCT合作伙伴席位，这是其首个合作伙伴赛季，可直接参加EMEA Kickoff。",
+     "一个月前，俱乐部已解约2026年阵容（marteen、starxo、Minny、Proxh、H1ber）以及教练KUNDIKUNDI和Mavera。",
+     "Gentle Mates将从2027年起成为育碧彩虹六号R6 Share合作伙伴，是继100 Thieves之后的首个新合作伙伴。俱乐部还将于2月12日至14日在巴黎Arena Plenitude举办CDL Major 1。"
+    ],
+    "ctx": [
+     "与此同时，VCT其他队伍也有动作：TenZ加盟T1征战VCT Pacific 2027，Vitality将Scutt提拔为主教练，Fnatic则需要补上队长和Alfajer的空缺。"
+    ],
+    "analysis": [
+     "签下Fnatic的老核心Boaster和Alfajer，让Gentle Mates立即获得竞技公信力和国际粉丝基础。目标很明确：合作伙伴首个赛季就冲击大师赛。",
+     "涵盖无畏契约、火箭联盟、使命召唤，如今又加入彩虹六号，Gotaga的俱乐部成为法国项目最多元的电竞组织。在巴黎举办CDL Major，又增加了赛事运营业务，可带来票务和合作收入。"
+    ],
+    "watch": [
+     "未来彩虹六号战队所在赛区及阵容。",
+     "2月12日至14日的巴黎CDL Major 1，以及VCT EMEA首秀。"
+    ]
+   }
   },
   {
    "date": "2026-11-24",
@@ -1374,7 +2658,87 @@
    "take_ar": "إنه آخر ميجور في 2026، ويدافع Team Falcons، بطل كولونيا في يونيو، عن لقبه.",
    "title_zh": "PGL新加坡Major开赛：32支队伍，总奖金125万美元",
    "body_zh": "这是首个在东南亚举办的Major。经过三个瑞士轮阶段后，季后赛将于12月10日至13日在新加坡室内体育馆进行，冠军将获得50万美元。",
-   "take_zh": "这是2026年最后一个Major。6月科隆冠军Team Falcons将卫冕。"
+   "take_zh": "这是2026年最后一个Major。6月科隆冠军Team Falcons将卫冕。",
+   "deep": {
+    "facts": [
+     "Calendrier : Stage 1 du 24 au 27 novembre, Stage 2 du 28 novembre au 1er décembre, Stage 3 du 2 au 6 décembre, puis trois jours de pause et les playoffs du 10 au 13 décembre au Singapore Indoor Stadium.",
+     "Format : Stages 1 et 2 en système suisse avec des matchs en BO1, sauf ceux de qualification ou d’élimination en BO3 ; Stage 3 entièrement en BO3 ; playoffs à élimination directe, finale en BO5.",
+     "Les invitations suivent le classement régional de Valve (VRS). Vitality, MOUZ, Aurora, Spirit, BetBoom, Falcons, FURIA et Legacy entrent directement en Stage 3 ; NAVI, G2, FUT, Nemiga, Astralis, The MongolZ, MIBR et 1win en Stage 2.",
+     "Répartition des 1,25 M$ : 500 000 $ au vainqueur, 170 000 $ au finaliste, 100 000 $ au 3e, 60 000 $ au 4e, 45 000 $ pour les places 5 à 8, 20 000 $ pour les places 9 à 16 et 10 000 $ pour les places 17 à 24.",
+     "Un match pour la troisième place, en BO3, est prévu entre les deux demi-finalistes battus."
+    ],
+    "ctx": [
+     "C’est le deuxième Major de 2026 après celui de Cologne en juin, remporté par Team Falcons. C’est aussi le premier Major Valve organisé en Asie du Sud-Est."
+    ],
+    "analysis": [
+     "Le format en trois phases avec entrées échelonnées protège les meilleures équipes du classement, qui jouent moins de matchs à élimination. Cela renforce la valeur du classement VRS, devenu un enjeu sportif tout au long de l’année.",
+     "Organiser le Major à Singapour ouvre le Counter-Strike à un marché asiatique en croissance et à de nouveaux partenaires locaux. En contrepartie, les horaires sont moins favorables à l’audience européenne, cœur historique du jeu."
+    ],
+    "watch": [
+     "L’audience européenne malgré le décalage horaire.",
+     "Le lieu des Majors de 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Schedule: Stage 1 from 24 to 27 November, Stage 2 from 28 November to 1 December, Stage 3 from 2 to 6 December, then a three-day break and playoffs from 10 to 13 December at the Singapore Indoor Stadium.",
+     "Format: Stages 1 and 2 are Swiss with Bo1 matches, except Bo3 for advancement and elimination; Stage 3 is all Bo3; playoffs are single elimination with a Bo5 final.",
+     "Invitations follow Valve’s regional standings (VRS). Vitality, MOUZ, Aurora, Spirit, BetBoom, Falcons, FURIA and Legacy enter straight into Stage 3; NAVI, G2, FUT, Nemiga, Astralis, The MongolZ, MIBR and 1win into Stage 2.",
+     "Split of the $1.25M: $500,000 for the winner, $170,000 for the runner-up, $100,000 for third, $60,000 for fourth, $45,000 for 5th–8th, $20,000 for 9th–16th and $10,000 for 17th–24th.",
+     "A Bo3 third-place match is scheduled between the two losing semi-finalists."
+    ],
+    "ctx": [
+     "It is the second Major of 2026 after Cologne in June, won by Team Falcons, and the first Valve Major held in Southeast Asia."
+    ],
+    "analysis": [
+     "The three-stage format with staggered entry protects the top-ranked teams, who play fewer elimination matches. That boosts the value of the VRS ranking, now a year-round competitive stake.",
+     "Holding the Major in Singapore opens Counter-Strike to a growing Asian market and new local partners. The trade-off is less favourable times for European viewers, the game’s historic core."
+    ],
+    "watch": [
+     "European viewership despite the time difference.",
+     "The venues of the 2027 Majors."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "الجدول: المرحلة الأولى من 24 إلى 27 نوفمبر، والثانية من 28 نوفمبر إلى 1 ديسمبر، والثالثة من 2 إلى 6 ديسمبر، ثم استراحة ثلاثة أيام والأدوار الإقصائية من 10 إلى 13 ديسمبر في Singapore Indoor Stadium.",
+     "الصيغة: المرحلتان الأولى والثانية بالنظام السويسري بمباريات من خريطة واحدة، باستثناء مباريات التأهل والإقصاء من ثلاث خرائط؛ والمرحلة الثالثة كلها من ثلاث خرائط؛ والأدوار الإقصائية بخروج المغلوب مع نهائي من خمس خرائط.",
+     "تتبع الدعوات التصنيف الإقليمي لـValve (VRS): يدخل Vitality وMOUZ وAurora وSpirit وBetBoom وFalcons وFURIA وLegacy مباشرة إلى المرحلة الثالثة، ويدخل NAVI وG2 وFUT وNemiga وAstralis وThe MongolZ وMIBR و1win إلى المرحلة الثانية.",
+     "توزيع 1.25 مليون دولار: 500,000 للفائز، و170,000 للوصيف، و100,000 للثالث، و60,000 للرابع، و45,000 للمراكز 5-8، و20,000 للمراكز 9-16، و10,000 للمراكز 17-24.",
+     "تُقام مباراة على المركز الثالث من ثلاث خرائط بين الخاسرَين في نصف النهائي."
+    ],
+    "ctx": [
+     "هذا ثاني ماجور في 2026 بعد ماجور كولونيا في يونيو الذي فاز به Team Falcons، وأول ماجور من Valve في جنوب شرق آسيا."
+    ],
+    "analysis": [
+     "تحمي الصيغة ذات المراحل الثلاث والدخول المتدرج الفرق الأعلى تصنيفًا، إذ تخوض مباريات إقصائية أقل. وهذا يرفع قيمة تصنيف VRS الذي أصبح رهانًا رياضيًا طوال العام.",
+     "يفتح تنظيم الماجور في سنغافورة Counter-Strike على سوق آسيوية متنامية وشركاء محليين جدد. في المقابل، تصبح المواعيد أقل ملاءمة للجمهور الأوروبي، القاعدة التاريخية للعبة."
+    ],
+    "watch": [
+     "حجم المشاهدة الأوروبية رغم فارق التوقيت.",
+     "أماكن ماجورات 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "赛程：第一阶段11月24日至27日，第二阶段11月28日至12月1日，第三阶段12月2日至6日，休赛三天后，淘汰赛于12月10日至13日在新加坡室内体育馆举行。",
+     "赛制：第一、二阶段为瑞士轮，晋级和淘汰赛为BO3，其余为BO1；第三阶段全部BO3；淘汰赛为单败制，决赛BO5。",
+     "邀请依据Valve地区排名（VRS）：Vitality、MOUZ、Aurora、Spirit、BetBoom、Falcons、FURIA和Legacy直通第三阶段；NAVI、G2、FUT、Nemiga、Astralis、The MongolZ、MIBR和1win直通第二阶段。",
+     "125万美元奖金分配：冠军50万美元，亚军17万美元，季军10万美元，殿军6万美元，第5至8名各4.5万美元，第9至16名各2万美元，第17至24名各1万美元。",
+     "两支半决赛失利的队伍将进行BO3季军赛。"
+    ],
+    "ctx": [
+     "这是2026年继6月科隆Major（Team Falcons夺冠）之后的第二个Major，也是首个在东南亚举办的Valve Major。"
+    ],
+    "analysis": [
+     "三阶段分批入场的赛制保护了排名靠前的队伍，让他们少打淘汰战。这提升了全年都具有竞技意义的VRS排名的价值。",
+     "在新加坡举办Major，让CS打开不断增长的亚洲市场和新的本地合作伙伴。代价是比赛时间对欧洲观众——该游戏的传统核心受众——不太友好。"
+    ],
+    "watch": [
+     "时差影响下的欧洲收视情况。",
+     "2027年Major的举办地。"
+    ]
+   }
   },
   {
    "id": 197,
@@ -1396,7 +2760,87 @@
    "take_ar": "مع إعادة طرح كل المقاعد، على الأندية إثبات قيمتها الرياضية والتجارية سنويًا، وهو نموذج أكثر صرامة من الدوريات المغلقة.",
    "title_zh": "漫威争锋重新开放Ignite 2027全部12个合作伙伴席位",
    "body_zh": "网易开放2027年合作伙伴计划申请，共12个席位，截止日期为12月4日。入选战队将获得顶级赛事的保证席位、带收入分成的游戏内战队皮肤以及营销支持。",
-   "take_zh": "所有席位重新竞争，俱乐部每年都必须证明自己的竞技和商业价值，这比封闭联赛更为严苛。"
+   "take_zh": "所有席位重新竞争，俱乐部每年都必须证明自己的竞技和商业价值，这比封闭联赛更为严苛。",
+   "deep": {
+    "facts": [
+     "Les candidatures au programme de partenaires 2027 ont ouvert le 23 novembre 2026, avec une date limite au 4 décembre. NetEase et Marvel étudient les dossiers jusqu’au 31 décembre et annonceront les 12 clubs retenus vers janvier 2027.",
+     "Avantages : place garantie au plus haut niveau d’Ignite toute l’année 2027, soutien marketing (en jeu, diffusions officielles, réseaux), part des revenus des tournois et des projets commerciaux, priorité sur des lots d’équipe en jeu avec partage des ventes.",
+     "Les partenaires ont aussi accès en avance aux nouvelles versions du jeu, à des échanges réguliers avec les développeurs et au droit d’organiser des watch parties financées.",
+     "Après une première sélection, les candidats doivent fournir un dossier en quatre parties : présentation et solidité financière, équipe de direction et staff, identité de marque de la section Marvel Rivals, et feuille de route 2027.",
+     "Les partenaires fondateurs de 2026 (dont Sentinels, 100 Thieves, FlyQuest, NAVI, Virtus.pro, Team Heretics, Gen.G et REJECT) doivent repostuler et défendre leur place."
+    ],
+    "ctx": [
+     "Le circuit Ignite a démarré en 2025, un an avant la création du programme de partenaires. NetEase présente 2027 comme une « nouvelle vague », avec un mélange recherché de grands clubs et de structures en progression."
+    ],
+    "analysis": [
+     "Remettre toutes les places en jeu chaque année évite l’immobilisme des ligues fermées, mais réduit la visibilité des clubs : difficile d’investir lourdement sans garantie au-delà d’un an. Le partage de revenus sur les lots d’équipe en jeu est l’argument principal pour compenser ce risque.",
+     "Pour NetEase, le dossier exigé (finances, contenu, communauté) montre que l’éditeur cherche autant des partenaires médias que des équipes compétitives. La valeur commerciale d’un club compte autant que ses résultats."
+    ],
+    "watch": [
+     "L’annonce des 12 partenaires en janvier 2027.",
+     "Le maintien ou non des fondateurs de 2026, et l’arrivée éventuelle de clubs européens ou asiatiques."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Applications for the 2027 partner programme opened on 23 November 2026, with a 4 December deadline. NetEase and Marvel review submissions until 31 December and will announce the 12 selected clubs around January 2027.",
+     "Benefits: a guaranteed place in Ignite’s top tier for all of 2027, marketing support (in-game, official broadcasts, social), a share of tournament and commercial project revenue, and priority on in-game team bundles with a cut of sales.",
+     "Partners also get early access to new game versions, regular talks with the developers and the right to host funded watch parties.",
+     "After a first review, applicants must submit a four-part proposal: organisation and financial backing, leadership and staff, a brand identity for the Marvel Rivals division, and a 2027 roadmap.",
+     "The 2026 founding partners (including Sentinels, 100 Thieves, FlyQuest, NAVI, Virtus.pro, Team Heretics, Gen.G and REJECT) must reapply and defend their spots."
+    ],
+    "ctx": [
+     "The Ignite circuit started in 2025, a year before the partner programme existed. NetEase describes 2027 as a “New Wave”, seeking a mix of big clubs and rising organisations."
+    ],
+    "analysis": [
+     "Re-opening every slot each year avoids the stagnation of closed leagues, but limits clubs’ visibility: it is hard to invest heavily with no guarantee beyond a year. Revenue sharing on in-game team bundles is the main argument to offset that risk.",
+     "For NetEase, the required dossier (finances, content, community) shows the publisher wants media partners as much as competitive teams. A club’s commercial value counts as much as its results."
+    ],
+    "watch": [
+     "The announcement of the 12 partners in January 2027.",
+     "Whether the 2026 founders keep their spots, and whether European or Asian clubs join."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "فُتح باب الترشح لبرنامج الشركاء لعام 2027 في 23 نوفمبر 2026 حتى 4 ديسمبر. وتدرس NetEase وMarvel الملفات حتى 31 ديسمبر، وتعلنان الأندية الـ12 المختارة نحو يناير 2027.",
+     "المزايا: مقعد مضمون في أعلى مستويات Ignite طوال 2027، ودعم تسويقي (داخل اللعبة وفي البث الرسمي والشبكات)، وحصة من عائدات البطولات والمشاريع التجارية، وأولوية في حزم الفرق داخل اللعبة مع نسبة من المبيعات.",
+     "يحصل الشركاء أيضًا على وصول مبكر إلى إصدارات اللعبة الجديدة، ولقاءات منتظمة مع المطورين، وحق تنظيم حفلات مشاهدة ممولة.",
+     "بعد فرز أولي، يقدّم المرشحون ملفًا من أربعة أجزاء: التعريف بالمنظمة وقوتها المالية، وفريق الإدارة والطاقم، والهوية التجارية لقسم Marvel Rivals، وخارطة طريق 2027.",
+     "على الشركاء المؤسسين لعام 2026 (ومنهم Sentinels و100 Thieves وFlyQuest وNAVI وVirtus.pro وTeam Heretics وGen.G وREJECT) إعادة الترشح والدفاع عن مقاعدهم."
+    ],
+    "ctx": [
+     "انطلقت دائرة Ignite في 2025، أي قبل عام من إنشاء برنامج الشركاء. وتصف NetEase عام 2027 بأنه «الموجة الجديدة»، وتبحث عن مزيج من الأندية الكبرى والمنظمات الصاعدة."
+    ],
+    "analysis": [
+     "إعادة طرح كل المقاعد سنويًا تتجنب جمود الدوريات المغلقة، لكنها تقلّص رؤية الأندية للمستقبل: يصعب الاستثمار بكثافة دون ضمان يتجاوز عامًا. ويبقى تقاسم عائدات حزم الفرق داخل اللعبة الحجة الأساسية لتعويض هذا الخطر.",
+     "بالنسبة لـNetEase، يُظهر الملف المطلوب (المالية والمحتوى والمجتمع) أن الناشر يبحث عن شركاء إعلاميين بقدر ما يبحث عن فرق تنافسية. فالقيمة التجارية للنادي تعادل نتائجه."
+    ],
+    "watch": [
+     "الإعلان عن الشركاء الـ12 في يناير 2027.",
+     "بقاء مؤسسي 2026 من عدمه، واحتمال انضمام أندية أوروبية أو آسيوية."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2027年合作伙伴计划于2026年11月23日开放申请，截止日期为12月4日。网易与漫威将审核至12月31日，并于2027年1月前后公布入选的12家俱乐部。",
+     "权益：2027全年保证位于Ignite最高级别赛事；营销支持（游戏内、官方直播和社交平台）；赛事及商业合作收入分成；优先推出游戏内战队礼包并获得销售分成。",
+     "合作伙伴还可提前体验新版本、定期与开发团队沟通，并获得官方资助的观赛派对举办权。",
+     "通过初审后，申请者需提交四部分方案：组织架构与资金实力、管理及教练和内容团队、《漫威争锋》分部的品牌形象，以及2027年发展规划。",
+     "2026年创始合作伙伴（包括Sentinels、100 Thieves、FlyQuest、NAVI、Virtus.pro、Team Heretics、Gen.G和REJECT）需重新申请，捍卫席位。"
+    ],
+    "ctx": [
+     "Ignite赛事始于2025年，比合作伙伴计划早一年。网易将2027年称为“新浪潮”，希望兼顾老牌豪门和上升中的俱乐部。"
+    ],
+    "analysis": [
+     "每年重新开放全部席位，避免了封闭联赛的僵化，但也降低了俱乐部的可预期性：没有一年以上的保障，很难大举投入。游戏内战队礼包分成是弥补这一风险的主要筹码。",
+     "从网易要求的材料（财务、内容、社区）来看，厂商寻找的既是竞技队伍，也是媒体伙伴。俱乐部的商业价值与成绩同样重要。"
+    ],
+    "watch": [
+     "2027年1月公布的12家合作伙伴。",
+     "2026年创始成员能否保住席位，以及是否有欧洲或亚洲俱乐部加入。"
+    ]
+   }
   },
   {
    "date": "2026-11-23",
@@ -1435,7 +2879,87 @@
      "t": "ext",
      "s": "press"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Effectif Valorant 2027 de la Karmine Corp : SUYGETSU, N4RRATE, dos9, LêwN et avez, sans aucun changement.",
+     "Quatre des cinq joueurs étaient déjà sous contrat jusqu’en 2027 ; SUYGETSU a prolongé d’un an et entamera sa troisième saison au club. Tout l’effectif est ainsi engagé jusqu’à fin 2027.",
+     "Ahmed « ZE1SH » Sheikh reste entraîneur principal. Assistant depuis l’arrivée de la KC sur Valorant, il avait pris la tête de l’équipe au début du Stage 2, après avoir surtout travaillé avec Engh.",
+     "La KC conserve sa place de partenaire en VCT pour les deux prochaines saisons.",
+     "À partir de 2028, le règlement régional de Riot imposera au moins trois joueurs de la région ; l’effectif actuel compte trois joueurs non européens."
+    ],
+    "ctx": [
+     "Après un début d’année difficile, la KC a gagné le Stage 2 du VCT EMEA 2026 et disputé le premier Champions de son histoire."
+    ],
+    "analysis": [
+     "Garder un effectif qui a trouvé sa formule en cours de saison est un choix de continuité rare dans un mercato où la plupart des équipes changent beaucoup. La KC parie sur la progression collective plutôt que sur des recrues prestigieuses.",
+     "La règle de 2028 change toutefois l’horizon : avec trois joueurs extra-européens, le club devra modifier sa composition d’ici un an. Cette stabilité est donc probablement limitée à la seule saison 2027."
+    ],
+    "watch": [
+     "Les résultats de la KC au Kickoff EMEA en janvier.",
+     "Les choix du club pour respecter la règle des joueurs régionaux en 2028."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Karmine Corp’s 2027 Valorant roster: SUYGETSU, N4RRATE, dos9, LêwN and avez, with no changes.",
+     "Four of the five players were already signed through 2027; SUYGETSU extended by a year and will start his third season at the club. The whole roster is thus committed until the end of 2027.",
+     "Ahmed “ZE1SH” Sheikh stays as head coach. An assistant since KC entered Valorant, he took charge at the start of Stage 2 after working mainly with Engh.",
+     "KC keeps its VCT partner slot for the next two seasons.",
+     "From 2028, Riot’s regional rules will require at least three players from the region; the current roster has three non-European players."
+    ],
+    "ctx": [
+     "After a difficult start to the year, KC won VCT EMEA Stage 2 in 2026 and played the first Champions in its history."
+    ],
+    "analysis": [
+     "Keeping a roster that found its formula mid-season is a rare choice of continuity in an off-season where most teams change a lot. KC is betting on collective progress rather than big-name signings.",
+     "The 2028 rule changes the horizon, though: with three non-European players, the club will need to adjust its line-up within a year. This stability is therefore likely limited to the 2027 season."
+    ],
+    "watch": [
+     "KC’s results at the EMEA Kickoff in January.",
+     "How the club meets the regional-player rule in 2028."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تشكيلة Karmine Corp في Valorant لعام 2027: SUYGETSU وN4RRATE وdos9 وLêwN وavez، دون أي تغيير.",
+     "كان أربعة من الخمسة مرتبطين بعقود حتى 2027، ومدّد SUYGETSU عقده عامًا ليبدأ موسمه الثالث مع النادي. وبذلك تبقى التشكيلة كاملة حتى نهاية 2027.",
+     "يبقى أحمد «ZE1SH» شيخ مدربًا رئيسيًا. كان مساعدًا منذ دخول KC إلى Valorant، وتولّى القيادة مع بداية المرحلة الثانية بعد أن عمل أساسًا مع Engh.",
+     "تحتفظ KC بمقعدها كشريك في VCT للموسمين المقبلين.",
+     "ابتداءً من 2028 ستفرض قواعد Riot الإقليمية ثلاثة لاعبين على الأقل من المنطقة، بينما تضم التشكيلة الحالية ثلاثة لاعبين من خارج أوروبا."
+    ],
+    "ctx": [
+     "بعد بداية عام صعبة، فازت KC بالمرحلة الثانية من VCT EMEA 2026 وشاركت في أول بطولة Champions في تاريخها."
+    ],
+    "analysis": [
+     "الإبقاء على تشكيلة وجدت توازنها خلال الموسم خيار استمرارية نادر في ميركاتو تغيّر فيه معظم الفرق الكثير. وتراهن KC على التطور الجماعي بدل الصفقات اللامعة.",
+     "لكن قاعدة 2028 تغيّر الأفق: مع ثلاثة لاعبين من خارج أوروبا، سيتعين على النادي تعديل تشكيلته خلال عام. لذلك يُرجّح أن يقتصر هذا الاستقرار على موسم 2027."
+    ],
+    "watch": [
+     "نتائج KC في Kickoff EMEA في يناير.",
+     "خيارات النادي للالتزام بقاعدة اللاعبين الإقليميين في 2028."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Karmine Corp 2027年无畏契约阵容：SUYGETSU、N4RRATE、dos9、LêwN和avez，无任何变动。",
+     "五人中有四人合同本就到2027年，SUYGETSU续约一年，将迎来在队的第三个赛季。全队合同均至2027年底。",
+     "Ahmed“ZE1SH”Sheikh留任主教练。他自KC进军无畏契约起担任助教，主要与Engh合作，并在第二阶段开始时接手球队。",
+     "KC在未来两个赛季保留VCT合作伙伴席位。",
+     "自2028年起，Riot地区规则将要求至少三名本赛区选手，而现阵容中有三名非欧洲选手。"
+    ],
+    "ctx": [
+     "经历了开年的低迷后，KC拿下2026年VCT EMEA第二阶段冠军，并首次参加全球冠军赛。"
+    ],
+    "analysis": [
+     "在大多数队伍大幅调整的转会期，保留赛季中找到状态的阵容是少见的延续性选择。KC押注的是整体成长，而非大牌引援。",
+     "不过2028年新规改变了视野：阵中有三名非欧洲选手，俱乐部一年内必须调整。因此这种稳定很可能只限于2027赛季。"
+    ],
+    "watch": [
+     "KC在1月EMEA Kickoff的表现。",
+     "俱乐部如何满足2028年本赛区选手规定。"
+    ]
+   }
   },
   {
    "id": 190,
@@ -1457,7 +2981,87 @@
    "take_ar": "ستستضيف باريس النهائي العالمي لإحدى أكثر ألعاب الجوال انتشارًا، وهي فرصة للعلامات الفرنسية للوصول إلى جمهور شاب.",
    "title_zh": "荒野乱斗：NAVI在东京加冕世界冠军，2027年总决赛移师巴黎",
    "body_zh": "从最后机会预选赛杀出的NAVI在东京都体育馆的世界总决赛中4-3击败FUT Esports，从100万美元奖金中获得45万美元。Supercell和BLAST随后宣布，2027年世界总决赛将在巴黎举行。",
-   "take_zh": "巴黎将承办最受欢迎的手游之一的世界总决赛，这是法国品牌触达年轻受众的好机会。"
+   "take_zh": "巴黎将承办最受欢迎的手游之一的世界总决赛，这是法国品牌触达年轻受众的好机会。",
+   "deep": {
+    "facts": [
+     "Les World Finals de Brawl Stars se sont tenues du 20 au 22 novembre au Tokyo Metropolitan Gymnasium, avec 12 équipes qualifiées via le circuit 2026 et le Last Chance Qualifier.",
+     "NAVI, qualifié via le Last Chance Qualifier disputé en Chine en octobre, a fini 2e de sa poule, puis battu FUT 3-2, HMBLE 3-1 et Team Elektros 3-1.",
+     "En grande finale, NAVI menait 2-0, FUT a enchaîné trois victoires pour mener 3-2, puis NAVI a gagné les deux dernières manches (4-3). FUT était revenu par le loser bracket, en éliminant notamment ZETA DIVISION.",
+     "Gains : 450 000 $ pour NAVI, 200 000 $ pour FUT et 100 000 $ pour Team Elektros, sur un million de dollars.",
+     "L’effectif de NAVI : GeRo, Nowy297 (deuxième titre mondial pour les deux) et Enraged (premier titre, élu MVP). Crazy Raccoon, tenant du titre, finit 11e ex aequo."
+    ],
+    "ctx": [
+     "Le dernier jour, BLAST et Supercell ont annoncé que la Brawl Cup 2027 se tiendra en Corée du Sud et les World Finals 2027 à Paris."
+    ],
+    "analysis": [
+     "Gagner le titre mondial après être passé par la dernière chance de qualification montre l’écart réduit entre les meilleures équipes : sur un format court, le niveau de jeu le jour J compte plus que la saison régulière.",
+     "Une finale mondiale de Brawl Stars à Paris en 2027 est une opportunité pour les marques françaises de toucher un public jeune et mobile, difficile à atteindre par les médias traditionnels. C’est aussi un signal de l’attrait de Paris comme ville hôte d’événements esport."
+    ],
+    "watch": [
+     "Les dates et la salle des World Finals 2027 à Paris.",
+     "La défense du titre de NAVI sur le circuit 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The Brawl Stars World Finals took place from 20 to 22 November at the Tokyo Metropolitan Gymnasium, with 12 teams qualified via the 2026 circuit and the Last Chance Qualifier.",
+     "NAVI, who qualified through the Last Chance Qualifier held in China in October, finished second in their group, then beat FUT 3-2, HMBLE 3-1 and Team Elektros 3-1.",
+     "In the grand final NAVI led 2-0, FUT won three straight to lead 3-2, then NAVI took the last two (4-3). FUT came back through the lower bracket, knocking out ZETA DIVISION among others.",
+     "Earnings: $450,000 for NAVI, $200,000 for FUT and $100,000 for Team Elektros, from a $1 million pool.",
+     "NAVI’s roster: GeRo, Nowy297 (second world title for both) and Enraged (first title, named MVP). Defending champions Crazy Raccoon finished joint 11th."
+    ],
+    "ctx": [
+     "On the final day, BLAST and Supercell announced that the 2027 Brawl Cup will be held in South Korea and the 2027 World Finals in Paris."
+    ],
+    "analysis": [
+     "Winning the world title after going through the last-chance qualifier shows how narrow the gap is among the best teams: in a short format, form on the day matters more than the regular season.",
+     "A Brawl Stars world final in Paris in 2027 is an opportunity for French brands to reach a young, mobile audience that traditional media struggle to reach. It also shows Paris’ appeal as a host city for esports events."
+    ],
+    "watch": [
+     "Dates and venue of the 2027 World Finals in Paris.",
+     "NAVI’s title defence on the 2027 circuit."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أُقيمت النهائيات العالمية لـBrawl Stars من 20 إلى 22 نوفمبر في Tokyo Metropolitan Gymnasium بمشاركة 12 فريقًا تأهلت عبر دائرة 2026 وتصفيات الفرصة الأخيرة.",
+     "تأهل NAVI عبر تصفيات الفرصة الأخيرة التي أُقيمت في الصين في أكتوبر، وحلّ ثانيًا في مجموعته، ثم فاز على FUT بنتيجة 3-2 وعلى HMBLE بنتيجة 3-1 وعلى Team Elektros بنتيجة 3-1.",
+     "في النهائي الكبير تقدّم NAVI بنتيجة 2-0، ثم فاز FUT بثلاث جولات متتالية ليتقدم 3-2، قبل أن يحسم NAVI الجولتين الأخيرتين (4-3). وكان FUT قد عاد عبر الجهة السفلى وأقصى في طريقه ZETA DIVISION.",
+     "الجوائز: 450,000 دولار لـNAVI، و200,000 لـFUT، و100,000 لـTeam Elektros من أصل مليون دولار.",
+     "تشكيلة NAVI: GeRo وNowy297 (اللقب العالمي الثاني لكليهما) وEnraged (لقبه الأول واختير أفضل لاعب). وحلّ Crazy Raccoon، حامل اللقب، في المركز الحادي عشر مكررًا."
+    ],
+    "ctx": [
+     "في اليوم الأخير أعلنت BLAST وSupercell أن Brawl Cup 2027 ستُقام في كوريا الجنوبية، وأن النهائيات العالمية 2027 ستُقام في باريس."
+    ],
+    "analysis": [
+     "الفوز باللقب العالمي بعد المرور بتصفيات الفرصة الأخيرة يُظهر ضيق الفارق بين أفضل الفرق: في صيغة قصيرة، يهم مستوى يوم المباراة أكثر من الموسم المنتظم.",
+     "نهائي عالمي لـBrawl Stars في باريس عام 2027 فرصة للعلامات الفرنسية للوصول إلى جمهور شاب يستخدم الهاتف، يصعب بلوغه عبر الإعلام التقليدي. كما يؤكد جاذبية باريس كمدينة مستضيفة لفعاليات الرياضات الإلكترونية."
+    ],
+    "watch": [
+     "مواعيد النهائيات العالمية 2027 في باريس ومكانها.",
+     "دفاع NAVI عن لقبه في دائرة 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "荒野乱斗世界总决赛于11月20日至22日在东京都体育馆举行，12支队伍通过2026年赛事体系和最后机会预选赛晋级。",
+     "NAVI经10月在中国举行的最后机会预选赛晋级，小组第二出线，随后以3比2胜FUT、3比1胜HMBLE、3比1胜Team Elektros。",
+     "总决赛中NAVI先以2比0领先，FUT连扳三局以3比2反超，NAVI再连胜两局以4比3夺冠。FUT此前从败者组杀回，途中淘汰了ZETA DIVISION。",
+     "奖金：NAVI获得45万美元，FUT获得20万美元，Team Elektros获得10万美元，总奖金100万美元。",
+     "NAVI阵容：GeRo、Nowy297（两人均为第二次夺得世界冠军）和Enraged（首冠，当选MVP）。卫冕冠军Crazy Raccoon并列第11名。"
+    ],
+    "ctx": [
+     "决赛日，BLAST与Supercell宣布2027年Brawl Cup将在韩国举行，2027年世界总决赛将落户巴黎。"
+    ],
+    "analysis": [
+     "经最后机会预选赛晋级却拿下世界冠军，说明顶尖队伍之间差距很小：在短赛制下，比赛当天的状态比常规赛更重要。",
+     "2027年荒野乱斗世界总决赛落户巴黎，是法国品牌触达传统媒体难以覆盖的年轻移动端人群的机会，也说明巴黎作为电竞赛事举办城市的吸引力。"
+    ],
+    "watch": [
+     "2027年巴黎世界总决赛的日期与场馆。",
+     "NAVI在2027年赛事中的卫冕之路。"
+    ]
+   }
   },
   {
    "date": "2026-11-22",
@@ -1532,7 +3136,87 @@
      "s": "press",
      "r": "coach"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Effectif LEC 2027 de Vitality selon Sheep Esports : Gakgos (top), Sheo (jungle), Guti (mid), Jopa (ADC) et Targamas (support).",
+     "Gakgos revient en Europe après un an et demi chez FlyQuest en Amérique du Nord. Guti arrive de l’académie de T1 après un titre au World Star Challengers Invitational ; il n’a jamais joué en LCK. Jopa, ancien de Vitality.Bee, sort d’une saison chez SK Gaming.",
+     "Wadi Benarbia sera entraîneur principal et Rehareha « Reha » Ramanana entraîneur stratégique ; les deux viennent de la Karmine Corp.",
+     "Aucun joueur ni membre du staff de 2026 ne reste. Mac et Pad, entraîneurs pendant trois ans, s’en vont ; Naak Nako part chez LYON en LCS.",
+     "Plusieurs pistes n’ont pas abouti : SkewMond a choisi la KC, Yukino FlyQuest, et Haetae a refusé l’offre pour rejoindre Kiwoom DRX."
+    ],
+    "ctx": [
+     "Wadi et Reha avaient gagné le Winter 2025 de LEC avec la Karmine Corp. Vitality a par ailleurs fermé en octobre 2026 son académie Vitality.Bee après neuf ans en ligue régionale."
+    ],
+    "analysis": [
+     "Une reconstruction totale, staff compris, montre que Vitality considère son cycle précédent terminé. Le club mise sur un mélange de vétérans français (Sheo, Targamas) et de paris (Guti, sans expérience de haut niveau).",
+     "Recruter le duo d’entraîneurs titré avec la KC est aussi un message à son principal rival français. Pour les partenaires de Vitality, le risque est une première saison de rodage, après une année 2026 sans succès en playoffs."
+    ],
+    "watch": [
+     "La reprise du LEC Winter le 15 janvier 2027.",
+     "L’adaptation de Guti, première expérience en ligue majeure."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Vitality’s 2027 LEC roster according to Sheep Esports: Gakgos (top), Sheo (jungle), Guti (mid), Jopa (ADC) and Targamas (support).",
+     "Gakgos returns to Europe after a year and a half at FlyQuest in North America. Guti comes from T1’s academy after a World Star Challengers Invitational title; he has never played in the LCK. Jopa, a former Vitality.Bee player, spent last season at SK Gaming.",
+     "Wadi Benarbia will be head coach and Rehareha “Reha” Ramanana strategic coach; both come from Karmine Corp.",
+     "No 2026 player or staff member stays. Mac and Pad, coaches for three years, are leaving; Naak Nako moves to LYON in the LCS.",
+     "Several targets fell through: SkewMond chose KC, Yukino FlyQuest, and Haetae turned down the offer to join Kiwoom DRX."
+    ],
+    "ctx": [
+     "Wadi and Reha won LEC Winter 2025 with Karmine Corp. Vitality also shut down its Vitality.Bee academy in October 2026 after nine years in regional leagues."
+    ],
+    "analysis": [
+     "A complete rebuild, staff included, shows Vitality considers its previous cycle over. The club is betting on a mix of French veterans (Sheo, Targamas) and gambles (Guti, with no top-level experience).",
+     "Hiring the coaching duo that won with KC also sends a message to its main French rival. For Vitality’s partners, the risk is a bedding-in first season after a 2026 with no playoff success."
+    ],
+    "watch": [
+     "The LEC Winter start on 15 January 2027.",
+     "How Guti adapts in his first major-league season."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تشكيلة Vitality في LEC 2027 وفق Sheep Esports: Gakgos (المسار العلوي) وSheo (الغابة) وGuti (الوسط) وJopa (المسار السفلي) وTargamas (الدعم).",
+     "يعود Gakgos إلى أوروبا بعد عام ونصف مع FlyQuest في أمريكا الشمالية. ويأتي Guti من أكاديمية T1 بعد لقب World Star Challengers Invitational دون أن يلعب في LCK. أما Jopa، اللاعب السابق في Vitality.Bee، فقضى الموسم الماضي مع SK Gaming.",
+     "سيكون وادي بن عربية مدربًا رئيسيًا، وريهاريها «Reha» رامانانا مدربًا استراتيجيًا، وكلاهما قادم من Karmine Corp.",
+     "لا يبقى أي لاعب أو عضو في طاقم 2026. ويرحل Mac وPad بعد ثلاث سنوات، وينتقل Naak Nako إلى LYON في LCS.",
+     "تعثرت عدة صفقات: اختار SkewMond فريق KC، وYukino فريق FlyQuest، فيما رفض Haetae العرض لينضم إلى Kiwoom DRX."
+    ],
+    "ctx": [
+     "فاز وادي وReha بلقب LEC Winter 2025 مع Karmine Corp. كما أغلقت Vitality في أكتوبر 2026 أكاديميتها Vitality.Bee بعد تسع سنوات في الدوريات الإقليمية."
+    ],
+    "analysis": [
+     "إعادة البناء الكاملة، بما فيها الطاقم، تُظهر أن Vitality يعتبر دورته السابقة منتهية. ويراهن النادي على مزيج من المخضرمين الفرنسيين (Sheo وTargamas) ورهانات جديدة (Guti بلا خبرة على أعلى مستوى).",
+     "التعاقد مع ثنائي التدريب المتوّج مع KC رسالة أيضًا إلى المنافس الفرنسي الأول. وبالنسبة لشركاء Vitality، يكمن الخطر في موسم أول للتأقلم بعد عام 2026 بلا نجاح في الأدوار الإقصائية."
+    ],
+    "watch": [
+     "انطلاق LEC Winter في 15 يناير 2027.",
+     "تأقلم Guti في أول موسم له في دوري كبير."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "据Sheep Esports报道，Vitality的2027年LEC阵容为：上单Gakgos、打野Sheo、中单Guti、ADC Jopa、辅助Targamas。",
+     "Gakgos在北美FlyQuest效力一年半后重返欧洲。Guti来自T1青训，刚获得World Star Challengers Invitational冠军，从未在LCK出场。前Vitality.Bee选手Jopa上赛季效力SK Gaming。",
+     "Wadi Benarbia出任主教练，Rehareha“Reha”Ramanana出任战术教练，两人均来自Karmine Corp。",
+     "2026年的选手和教练组无一留任。执教三年的Mac和Pad离开，Naak Nako加盟LCS的LYON。",
+     "多个目标未能签下：SkewMond选择了KC，Yukino去了FlyQuest，Haetae拒绝报价加盟Kiwoom DRX。"
+    ],
+    "ctx": [
+     "Wadi和Reha曾随Karmine Corp夺得2025年LEC冬季赛冠军。此外，Vitality已于2026年10月关闭在地区联赛征战九年的青训队Vitality.Bee。"
+    ],
+    "analysis": [
+     "连同教练组在内的全面重建，说明Vitality认为上一个周期已经结束。俱乐部押注于法国老将（Sheo、Targamas）与新人（无顶级联赛经验的Guti）的组合。",
+     "签下曾在KC夺冠的教练组合，也是对法国头号对手的一种表态。对Vitality的赞助商来说，风险在于2026年季后赛无功而返后，新赛季仍需磨合。"
+    ],
+    "watch": [
+     "2027年1月15日开赛的LEC冬季赛。",
+     "Guti在首个顶级联赛赛季的适应情况。"
+    ]
+   }
   },
   {
    "date": "2026-11-20",
@@ -1592,7 +3276,87 @@
      "t": "out",
      "s": "press"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Le 30 novembre, G2 a officialisé son effectif 2027 dans une vidéo où Caps « choisit » ses coéquipiers : Rooster (top), Lyncas (jungle), Caps (mid), Hans Sama (ADC) et Mikyx (support), avec Mithy comme entraîneur principal et Pad comme entraîneur stratégique.",
+     "Seuls Caps et Hans Sama restent de l’équipe des Worlds 2026, où G2 a été éliminé en phase suisse (1-3) après une défaite 2-0 contre Hanwha Life Esports.",
+     "Le Coréen Rooster arrive libre de Shifters (ex-BDS), où il jouait depuis 2025 ; il est le premier joueur coréen de G2 depuis Wadid en 2018. G2 avait d’abord tenté de recruter Naak Nako.",
+     "Mikyx entame son troisième passage au club (2018 à janvier 2022, puis décembre 2022 à 2024). Mithy, support de G2 en 2016-2017, revient dix ans plus tard comme entraîneur.",
+     "Départs : BrokenBlade chez Movistar KOI, Labrov chez Fnatic et SkewMond, mis sur le banc au profit de Lyncas, à la Karmine Corp."
+    ],
+    "ctx": [
+     "G2 est le club le plus titré d’Europe. En 2026, il a battu la Karmine Corp en finale du LEC Versus et du Spring, à chaque fois 3-2."
+    ],
+    "analysis": [
+     "Le champion d’Europe change presque tout après un échec aux Worlds : le message est que les titres européens ne suffisent plus, l’objectif est l’international. Le retour de figures historiques (Mikyx, Mithy) apporte de l’expérience et de la culture club autour de Caps.",
+     "Le risque est réel : un effectif renouvelé à 60 % face à une KC et un KOI renforcés. Pour la LEC, une hiérarchie moins prévisible est une bonne nouvelle commerciale, avec plusieurs prétendants crédibles au titre."
+    ],
+    "watch": [
+     "Les premiers matchs du LEC Winter à partir du 15 janvier 2027.",
+     "La complémentarité entre Rooster et Lyncas, nouveaux dans l’équipe."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 30 November, G2 announced its 2027 roster in a video where Caps “picks” his teammates: Rooster (top), Lyncas (jungle), Caps (mid), Hans Sama (ADC) and Mikyx (support), with Mithy as head coach and Pad as strategic coach.",
+     "Only Caps and Hans Sama remain from the Worlds 2026 team, where G2 went out in the Swiss stage (1-3) after a 2-0 loss to Hanwha Life Esports.",
+     "Korean top laner Rooster arrives as a free agent from Shifters (formerly BDS), where he had played since 2025; he is G2’s first Korean player since Wadid in 2018. G2 had first tried to sign Naak Nako.",
+     "Mikyx begins his third spell at the club (2018 to January 2022, then December 2022 to 2024). Mithy, G2’s support in 2016–17, returns ten years later as coach.",
+     "Departures: BrokenBlade to Movistar KOI, Labrov to Fnatic, and SkewMond, benched in favour of Lyncas, to Karmine Corp."
+    ],
+    "ctx": [
+     "G2 is Europe’s most successful club. In 2026 it beat Karmine Corp in the LEC Versus and Spring finals, 3-2 both times."
+    ],
+    "analysis": [
+     "The European champion changes almost everything after a Worlds failure: the message is that European titles are no longer enough and the goal is international. The return of historic figures (Mikyx, Mithy) brings experience and club culture around Caps.",
+     "The risk is real: a 60% new roster facing a strengthened KC and KOI. For the LEC, a less predictable pecking order is good commercial news, with several credible title contenders."
+    ],
+    "watch": [
+     "The first LEC Winter matches from 15 January 2027.",
+     "How newcomers Rooster and Lyncas gel."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 30 نوفمبر أعلن G2 تشكيلته لعام 2027 في مقطع «يختار» فيه Caps زملاءه: Rooster (المسار العلوي) وLyncas (الغابة) وCaps (الوسط) وHans Sama (المسار السفلي) وMikyx (الدعم)، مع Mithy مدربًا رئيسيًا وPad مدربًا استراتيجيًا.",
+     "لا يبقى من فريق Worlds 2026 سوى Caps وHans Sama، وكان G2 قد خرج من المرحلة السويسرية (1-3) بعد خسارة 2-0 أمام Hanwha Life Esports.",
+     "يصل الكوري Rooster لاعبًا حرًا من Shifters (BDS سابقًا) حيث لعب منذ 2025، وهو أول لاعب كوري في G2 منذ Wadid عام 2018. وكان G2 قد حاول أولًا التعاقد مع Naak Nako.",
+     "يبدأ Mikyx فترته الثالثة مع النادي (من 2018 إلى يناير 2022، ثم من ديسمبر 2022 إلى 2024). ويعود Mithy، لاعب الدعم في G2 موسم 2016-2017، بعد عشر سنوات مدربًا.",
+     "الرحيل: BrokenBlade إلى Movistar KOI، وLabrov إلى Fnatic، وSkewMond، الذي أُبعد إلى الدكة لصالح Lyncas، إلى Karmine Corp."
+    ],
+    "ctx": [
+     "G2 هو النادي الأكثر تتويجًا في أوروبا. وفي 2026 تغلّب على Karmine Corp في نهائي LEC Versus ونهائي Spring، بنتيجة 3-2 في المرتين."
+    ],
+    "analysis": [
+     "يغيّر بطل أوروبا كل شيء تقريبًا بعد إخفاق في Worlds: الرسالة أن الألقاب الأوروبية لم تعد كافية والهدف دولي. وتمنح عودة وجوه تاريخية (Mikyx وMithy) خبرة وثقافة نادٍ حول Caps.",
+     "الخطر حقيقي: تشكيلة متجددة بنسبة 60% أمام KC وKOI المعززين. وبالنسبة لـLEC، فإن تراتبية أقل قابلية للتوقع خبر تجاري جيد مع وجود عدة مرشحين جديين للقب."
+    ],
+    "watch": [
+     "أولى مباريات LEC Winter ابتداءً من 15 يناير 2027.",
+     "مدى الانسجام بين الوافدين الجديدين Rooster وLyncas."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "11月30日，G2以一段由Caps“挑选”队友的视频公布2027年阵容：上单Rooster、打野Lyncas、中单Caps、ADC Hans Sama、辅助Mikyx，Mithy任主教练，Pad任战术教练。",
+     "2026全球总决赛阵容中仅保留Caps和Hans Sama。G2在那届总决赛瑞士轮以1胜3负出局，最后一场0比2负于韩华生命电竞。",
+     "韩国上单Rooster以自由身从Shifters（前BDS）加盟，他自2025年起在该队效力，是继2018年Wadid之后G2的首位韩援。G2此前曾尝试签下Naak Nako。",
+     "Mikyx第三次加盟（2018年至2022年1月、2022年12月至2024年）。2016-2017年担任G2辅助的Mithy，十年后以主教练身份回归。",
+     "离队：BrokenBlade加盟Movistar KOI，Labrov加盟Fnatic，被Lyncas取代首发的SkewMond加盟Karmine Corp。"
+    ],
+    "ctx": [
+     "G2是欧洲最成功的俱乐部。2026年，G2在LEC Versus和春季赛决赛中两次以3比2击败Karmine Corp。"
+    ],
+    "analysis": [
+     "欧洲冠军在全球总决赛失利后几乎全面换血：传递的信息是欧洲冠军已不够，目标是国际赛。Mikyx和Mithy等元老回归，围绕Caps带来经验与俱乐部文化。",
+     "风险确实存在：阵容六成更新，而KC和KOI都在加强。对LEC来说，格局更难预测是商业上的好消息，冠军竞争者更多。"
+    ],
+    "watch": [
+     "2027年1月15日起的LEC冬季赛首批比赛。",
+     "新援Rooster与Lyncas的配合。"
+    ]
+   }
   },
   {
    "date": "2026-11-19",
@@ -1614,7 +3378,83 @@
    "take_ar": "الأندية الفرنسية تخفض تكاليفها في CS2، وكانت Gentle Mates قد غادرت اللعبة في أغسطس.",
    "title_zh": "Vitality将于2026年底关闭反恐精英青训队",
    "body_zh": "这家法国俱乐部将在年底结束其CS2青训队。",
-   "take_zh": "法国俱乐部正在削减CS2开支：Gentle Mates已于8月退出该项目。"
+   "take_zh": "法国俱乐部正在削减CS2开支：Gentle Mates已于8月退出该项目。",
+   "deep": {
+    "facts": [
+     "Le jeudi 19 novembre, Vitality a annoncé sur X qu’il mettrait fin à son académie Counter-Strike à la fin de l’année 2026, en évoquant une période difficile pour l’écosystème.",
+     "L’académie avait été lancée le 22 avril 2026, juste après la victoire de l’équipe principale à l’IEM Rio. Effectif de départ : Katkame, Lucaz, Dafra1D, patrenzo et Reqqen, avec VdaK1NG comme entraîneur.",
+     "Selon Pley, l’équipe n’a disputé aucun match couvert par HLTV en sept mois d’existence.",
+     "Plusieurs médias font le lien avec la chute des revenus des stickers de Major : d’après un rapport d’HLTV relayé par Strafe, les gains de certaines équipes sont passés d’environ 600 000 $ à environ 60 000 $ après le Major de Cologne."
+    ],
+    "ctx": [
+     "Vitality avait déjà fermé en octobre son académie League of Legends, Vitality.Bee, après neuf ans en ligue régionale. Gentle Mates avait quitté Counter-Strike en août."
+    ],
+    "analysis": [
+     "Même le club qui domine Counter-Strike coupe dans le développement : c’est le signe que le nouveau système de stickers a fragilisé l’économie du jeu. Les revenus de Major servaient souvent à financer ces équipes secondaires, sans retour immédiat.",
+     "À moyen terme, moins d’académies signifie moins de passerelles pour les jeunes joueurs français. Le recrutement passera davantage par des achats de joueurs déjà formés ailleurs, plus coûteux."
+    ],
+    "watch": [
+     "Le devenir des joueurs de l’académie.",
+     "D’éventuelles nouvelles évolutions du système de stickers par Valve."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On Thursday 19 November, Vitality announced on X that it would end its Counter-Strike academy at the end of 2026, citing a difficult time for the ecosystem.",
+     "The academy launched on 22 April 2026, right after the main team won IEM Rio. Starting roster: Katkame, Lucaz, Dafra1D, patrenzo and Reqqen, with VdaK1NG as coach.",
+     "According to Pley, the team played no HLTV-covered match in its seven months.",
+     "Several outlets link the decision to the drop in Major sticker revenue: an HLTV report cited by Strafe says some teams’ earnings fell from around $600,000 to around $60,000 after the Cologne Major."
+    ],
+    "ctx": [
+     "Vitality had already closed its League of Legends academy, Vitality.Bee, in October after nine years in regional leagues. Gentle Mates left Counter-Strike in August."
+    ],
+    "analysis": [
+     "Even the club that dominates Counter-Strike is cutting development: a sign that the new sticker system has weakened the game’s economy. Major revenue often funded these secondary teams with no immediate return.",
+     "In the medium term, fewer academies mean fewer pathways for young French players. Recruitment will rely more on buying players developed elsewhere, at a higher cost."
+    ],
+    "watch": [
+     "What happens to the academy players.",
+     "Any further changes to the sticker system by Valve."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أعلن Vitality يوم الخميس 19 نوفمبر عبر X أنه سينهي أكاديمية Counter-Strike في نهاية 2026، مشيرًا إلى مرحلة صعبة تمر بها المنظومة.",
+     "أُطلقت الأكاديمية في 22 أبريل 2026، بعد فوز الفريق الأول بـIEM Rio مباشرة. التشكيلة الأولى: Katkame وLucaz وDafra1D وpatrenzo وReqqen، وVdaK1NG مدربًا.",
+     "بحسب Pley، لم يخض الفريق أي مباراة غطّاها HLTV خلال سبعة أشهر.",
+     "تربط عدة وسائل إعلام القرار بتراجع عائدات ملصقات الماجور: يفيد تقرير لـHLTV نقله Strafe بأن أرباح بعض الفرق تراجعت من نحو 600,000 دولار إلى نحو 60,000 بعد ماجور كولونيا."
+    ],
+    "ctx": [
+     "كان Vitality قد أغلق في أكتوبر أكاديمية League of Legends، Vitality.Bee، بعد تسع سنوات في الدوريات الإقليمية. وكان Gentle Mates قد غادر Counter-Strike في أغسطس."
+    ],
+    "analysis": [
+     "حتى النادي المهيمن على Counter-Strike يقلّص التطوير: إشارة إلى أن نظام الملصقات الجديد أضعف اقتصاد اللعبة. فقد كانت عائدات الماجور تموّل غالبًا هذه الفرق الرديفة دون مردود فوري.",
+     "على المدى المتوسط، يعني تراجع الأكاديميات ممرات أقل للاعبين الفرنسيين الشباب، وسيعتمد الاستقطاب أكثر على شراء لاعبين تكوّنوا في أماكن أخرى بتكلفة أعلى."
+    ],
+    "watch": [
+     "مصير لاعبي الأكاديمية.",
+     "أي تعديلات جديدة على نظام الملصقات من Valve."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "11月19日（周四），Vitality在X上宣布将于2026年底结束其CS青训项目，并提到电竞生态正处于困难时期。",
+     "该青训队于2026年4月22日成立，正值一队夺得IEM Rio冠军之后。初始阵容：Katkame、Lucaz、Dafra1D、patrenzo和Reqqen，教练为VdaK1NG。",
+     "据Pley报道，这支队伍成立七个月以来没有打过一场被HLTV收录的比赛。",
+     "多家媒体将此与Major贴纸收入下滑联系起来：Strafe援引HLTV报告称，科隆Major后部分战队的贴纸收入从约60万美元降至约6万美元。"
+    ],
+    "ctx": [
+     "Vitality已于10月关闭在地区联赛征战九年的英雄联盟青训队Vitality.Bee。Gentle Mates则在8月退出了CS项目。"
+    ],
+    "analysis": [
+     "连统治CS的俱乐部都在削减青训投入，说明新的贴纸系统削弱了该项目的经济基础。过去Major收入常被用来供养这类短期无回报的二队。",
+     "中期来看，青训减少意味着法国年轻选手的上升通道变窄，俱乐部将更多依赖成本更高的外部成熟选手。"
+    ],
+    "watch": [
+     "青训队选手的去向。",
+     "Valve是否会进一步调整贴纸系统。"
+    ]
+   }
   },
   {
    "date": "2026-11-18",
@@ -1673,7 +3513,87 @@
      "t": "ext",
      "s": "press"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Effectif LEC 2027 de Fnatic selon Sheep Esports : Soboro (top), Yike (jungle), Vladi (mid), Doggo (ADC) et Labrov (support). L’entraîneur principal n’est pas encore connu.",
+     "Soboro est conservé après que Fnatic a étudié BrokenBlade et Naak Nako ; Vladi est prolongé d’un an ; Yike arrive de la Karmine Corp.",
+     "Labrov, MVP des finales du Summer de LEC, quitte G2 ; il avait des offres de G2, NAVI et Fnatic, et a été le premier à s’engager.",
+     "Le Taïwanais Doggo arrive de CTBC Flying Oyster, avec qui il a gagné les trois splits de LCP en 2025 et atteint les quarts de finale des Worlds 2025.",
+     "Fnatic a aussi visé Zicssi (parti chez SK), Carzzy (Movistar KOI), Jopa (Vitality) et Supa (NAVI). L’entraîneur GrabbZ arrive en fin de contrat."
+    ],
+    "ctx": [
+     "Yike et Vladi avaient gagné le LEC Winter 2025 ensemble à Fnatic et atteint la finale du premier First Stand. La saison 2026 de Fnatic a été décevante, sans playoffs."
+    ],
+    "analysis": [
+     "Fnatic reforme le duo mid-jungle qui avait gagné en 2025 et ajoute deux joueurs de niveau international : c’est une reconstruction ciblée plutôt qu’une table rase. Le recrutement d’un ADC venu de la LCP est un pari sur un profil que l’Europe connaît peu.",
+     "Avoir obtenu Labrov face à G2 et NAVI montre que Fnatic reste attractif malgré une mauvaise saison, grâce à sa marque et à son offre financière. Le choix de l’entraîneur sera déterminant pour un effectif aussi hétérogène."
+    ],
+    "watch": [
+     "La nomination de l’entraîneur principal.",
+     "L’adaptation de Doggo à la LEC."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Fnatic’s 2027 LEC roster according to Sheep Esports: Soboro (top), Yike (jungle), Vladi (mid), Doggo (ADC) and Labrov (support). The head coach is still to be named.",
+     "Soboro stays after Fnatic looked at BrokenBlade and Naak Nako; Vladi extends by a year; Yike arrives from Karmine Corp.",
+     "Labrov, LEC Summer Finals MVP, leaves G2; he had offers from G2, NAVI and Fnatic, and was the first to commit.",
+     "Taiwanese ADC Doggo joins from CTBC Flying Oyster, with whom he won all three LCP splits in 2025 and reached the Worlds 2025 quarter-finals.",
+     "Fnatic also targeted Zicssi (who joined SK), Carzzy (Movistar KOI), Jopa (Vitality) and Supa (NAVI). Coach GrabbZ is out of contract."
+    ],
+    "ctx": [
+     "Yike and Vladi won LEC Winter 2025 together at Fnatic and reached the final of the first First Stand. Fnatic’s 2026 season was disappointing, with no playoffs."
+    ],
+    "analysis": [
+     "Fnatic reunites the mid-jungle duo that won in 2025 and adds two international-level players: a targeted rebuild rather than a clean slate. Signing an ADC from the LCP is a bet on a profile Europe knows little about.",
+     "Landing Labrov ahead of G2 and NAVI shows Fnatic remains attractive despite a poor season, thanks to its brand and financial offer. The coaching choice will be crucial for such a mixed roster."
+    ],
+    "watch": [
+     "The appointment of a head coach.",
+     "How Doggo adapts to the LEC."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تشكيلة Fnatic في LEC 2027 وفق Sheep Esports: Soboro (المسار العلوي) وYike (الغابة) وVladi (الوسط) وDoggo (المسار السفلي) وLabrov (الدعم). ولم يُعرف المدرب الرئيسي بعد.",
+     "بقي Soboro بعد أن درست Fnatic خيارَي BrokenBlade وNaak Nako، ومُدّد عقد Vladi عامًا، ووصل Yike من Karmine Corp.",
+     "يغادر Labrov، أفضل لاعب في نهائيات Summer في LEC، فريق G2؛ وكانت لديه عروض من G2 وNAVI وFnatic، وكان أول من التزم.",
+     "يصل التايواني Doggo من CTBC Flying Oyster، الذي فاز معه بالمراحل الثلاث في LCP عام 2025 وبلغ ربع نهائي Worlds 2025.",
+     "استهدفت Fnatic أيضًا Zicssi (الذي ذهب إلى SK) وCarzzy (Movistar KOI) وJopa (Vitality) وSupa (NAVI). وانتهى عقد المدرب GrabbZ."
+    ],
+    "ctx": [
+     "فاز Yike وVladi معًا بـLEC Winter 2025 مع Fnatic وبلغا نهائي النسخة الأولى من First Stand. وكان موسم Fnatic في 2026 مخيبًا ودون أدوار إقصائية."
+    ],
+    "analysis": [
+     "تعيد Fnatic جمع ثنائي الوسط والغابة الذي فاز في 2025 وتضيف لاعبَين بمستوى دولي: إعادة بناء موجهة لا صفحة بيضاء. والتعاقد مع لاعب مسار سفلي من LCP رهان على ملف لا تعرفه أوروبا جيدًا.",
+     "الفوز بخدمات Labrov أمام G2 وNAVI يُظهر أن Fnatic ما زالت جذابة رغم موسم سيئ، بفضل علامتها وعرضها المالي. وسيكون اختيار المدرب حاسمًا لتشكيلة بهذا التنوع."
+    ],
+    "watch": [
+     "تعيين المدرب الرئيسي.",
+     "تأقلم Doggo مع LEC."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "据Sheep Esports报道，Fnatic的2027年LEC阵容为：上单Soboro、打野Yike、中单Vladi、ADC Doggo、辅助Labrov。主教练尚未确定。",
+     "Fnatic考察过BrokenBlade和Naak Nako后决定留下Soboro；Vladi续约一年；Yike从Karmine Corp加盟。",
+     "LEC夏季赛总决赛MVP Labrov离开G2，他曾收到G2、NAVI和Fnatic的报价，是首位确定加盟的选手。",
+     "台湾ADC Doggo来自CTBC Flying Oyster，曾随队包揽2025年LCP三个赛段冠军，并打进2025全球总决赛八强。",
+     "Fnatic还曾追求Zicssi（加盟SK）、Carzzy（Movistar KOI）、Jopa（Vitality）和Supa（NAVI）。教练GrabbZ合同到期。"
+    ],
+    "ctx": [
+     "Yike和Vladi曾在Fnatic一起夺得2025年LEC冬季赛冠军，并打进首届First Stand决赛。Fnatic的2026赛季令人失望，未进季后赛。"
+    ],
+    "analysis": [
+     "Fnatic重组了2025年夺冠的中野组合，并加入两名国际级选手：这是有针对性的重建，而非推倒重来。引进LCP的ADC，是押注一个欧洲观众不太熟悉的选手类型。",
+     "在G2和NAVI的竞争中抢下Labrov，说明Fnatic虽经历糟糕赛季，凭借品牌和薪资仍有吸引力。面对如此多元的阵容，主教练人选将至关重要。"
+    ],
+    "watch": [
+     "主教练的任命。",
+     "Doggo对LEC的适应。"
+    ]
+   }
   },
   {
    "date": "2026-11-18",
@@ -1711,7 +3631,83 @@
      "t": "ext",
      "s": "press"
     }
-   ]
+   ],
+   "deep": {
+    "facts": [
+     "Effectif LEC 2027 de la Karmine Corp : Canna (top), SkewMond (jungle), Kyeahoo (mid), Caliste (ADC) et Busio (support).",
+     "SkewMond, 22 ans, quitte G2, qui l’avait mis sur le banc au profit de Lyncas. Il remplace Yike, parti chez Fnatic. G2 et Vitality avaient évoqué un échange impliquant SkewMond et Naak Nako.",
+     "Kyeahoo a prolongé, pour plus de 200 000 € par an selon Sheep Esports, alors que NAVI s’intéressait à lui.",
+     "Canna et Busio sont sous contrat jusqu’à fin 2027, Caliste jusqu’à fin 2028. L’entraîneur Reapered et son adjoint Zeph sont sous contrat jusqu’à fin 2027, mais leur maintien n’est pas confirmé."
+    ],
+    "ctx": [
+     "La KC n’a gagné aucun trophée en 2026 malgré une saison record : deux finales de LEC perdues contre G2 (Versus et Spring), une finale de l’Esports World Cup perdue contre Dplus KIA, et une première qualification aux Worlds, avec un quart de finale perdu contre T1."
+    ],
+    "analysis": [
+     "Recruter le jungler de G2 affaiblit directement le principal rival tout en renforçant la KC : un coup double rare sur le marché européen. Avec la prolongation de Kyeahoo, le club garde son meilleur joueur et ajoute un champion confirmé.",
+     "Le salaire de Kyeahoo illustre l’inflation des rémunérations en LEC pour les meilleurs profils. Pour la KC, l’investissement se justifie par sa base de fans et ses revenus, mais il augmente la pression du résultat."
+    ],
+    "watch": [
+     "La confirmation de l’encadrement technique pour 2027.",
+     "Le premier face-à-face entre la KC et G2 en LEC Winter."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Karmine Corp’s 2027 LEC roster: Canna (top), SkewMond (jungle), Kyeahoo (mid), Caliste (ADC) and Busio (support).",
+     "SkewMond, 22, leaves G2, which had benched him in favour of Lyncas. He replaces Yike, who moved to Fnatic. G2 and Vitality had discussed a trade involving SkewMond and Naak Nako.",
+     "Kyeahoo extended, reportedly for more than €200,000 a year according to Sheep Esports, while NAVI was interested in him.",
+     "Canna and Busio are under contract until the end of 2027, Caliste until the end of 2028. Coach Reapered and assistant Zeph are under contract until the end of 2027, but their future is not confirmed."
+    ],
+    "ctx": [
+     "KC won no trophy in 2026 despite a record season: two LEC finals lost to G2 (Versus and Spring), an Esports World Cup final lost to Dplus KIA, and a first Worlds qualification with a quarter-final loss to T1."
+    ],
+    "analysis": [
+     "Signing G2’s jungler directly weakens the main rival while strengthening KC: a rare double win in the European market. With Kyeahoo extended, the club keeps its best player and adds a proven champion.",
+     "Kyeahoo’s salary shows wage inflation in the LEC for top profiles. For KC, the outlay is justified by its fanbase and revenue, but it raises the pressure for results."
+    ],
+    "watch": [
+     "Confirmation of the 2027 coaching staff.",
+     "The first KC vs G2 meeting in LEC Winter."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تشكيلة Karmine Corp في LEC 2027: Canna (المسار العلوي) وSkewMond (الغابة) وKyeahoo (الوسط) وCaliste (المسار السفلي) وBusio (الدعم).",
+     "يغادر SkewMond (22 عامًا) فريق G2 الذي أبعده إلى الدكة لصالح Lyncas، ويحل محل Yike المنتقل إلى Fnatic. وكان G2 وVitality قد ناقشا تبادلًا يشمل SkewMond وNaak Nako.",
+     "مدّد Kyeahoo عقده براتب يتجاوز 200,000 يورو سنويًا وفق Sheep Esports، في حين أبدى NAVI اهتمامه به.",
+     "يرتبط Canna وBusio بعقدين حتى نهاية 2027، وCaliste حتى نهاية 2028. ويرتبط المدرب Reapered ومساعده Zeph بعقدين حتى نهاية 2027، لكن بقاءهما غير مؤكد."
+    ],
+    "ctx": [
+     "لم تحرز KC أي لقب في 2026 رغم موسم قياسي: خسارة نهائيين في LEC أمام G2 (Versus وSpring)، وخسارة نهائي كأس العالم للرياضات الإلكترونية أمام Dplus KIA، وأول تأهل إلى Worlds مع خسارة في ربع النهائي أمام T1."
+    ],
+    "analysis": [
+     "التعاقد مع لاعب غابة G2 يُضعف المنافس الأول مباشرة ويقوّي KC: ضربة مزدوجة نادرة في السوق الأوروبية. ومع تمديد عقد Kyeahoo، يحتفظ النادي بأفضل لاعبيه ويضيف بطلًا مجرّبًا.",
+     "يعكس راتب Kyeahoo تضخم الأجور في LEC لأفضل اللاعبين. وبالنسبة لـKC، يبرّر جمهورها وعائداتها هذا الاستثمار، لكنه يرفع ضغط النتائج."
+    ],
+    "watch": [
+     "تأكيد الطاقم الفني لعام 2027.",
+     "أول مواجهة بين KC وG2 في LEC Winter."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Karmine Corp的2027年LEC阵容：上单Canna、打野SkewMond、中单Kyeahoo、ADC Caliste、辅助Busio。",
+     "22岁的SkewMond离开G2，此前G2让Lyncas取代他首发。他接替转投Fnatic的Yike。G2与Vitality曾商讨涉及SkewMond和Naak Nako的交易。",
+     "据Sheep Esports报道，Kyeahoo续约，年薪超过20万欧元，NAVI此前也有意于他。",
+     "Canna和Busio合同至2027年底，Caliste至2028年底。主教练Reapered和助教Zeph合同至2027年底，但是否留任尚未确定。"
+    ],
+    "ctx": [
+     "KC在2026年创下队史最佳战绩却颗粒无收：两次LEC决赛（Versus和春季赛）负于G2，电竞世界杯决赛负于Dplus KIA，首次进军全球总决赛并在八强负于T1。"
+    ],
+    "analysis": [
+     "签下G2的打野，既直接削弱头号对手又增强自身，在欧洲转会市场上实属少见。加上Kyeahoo续约，俱乐部留住了核心，又补充了一位成名冠军。",
+     "Kyeahoo的薪资体现了LEC顶级选手薪酬的上涨。对KC而言，庞大的粉丝群和收入让这笔投入合理，但也加大了成绩压力。"
+    ],
+    "watch": [
+     "2027年教练组的确认。",
+     "LEC冬季赛中KC与G2的首次交锋。"
+    ]
+   }
   },
   {
    "date": "2026-11-17",
@@ -1733,7 +3729,87 @@
    "take_ar": "عودة إلى نظام واضح بعد فشل التسعير الديناميكي في كولونيا.",
    "title_zh": "新加坡Major：贴纸改为固定价格",
    "body_zh": "Valve回应批评：战队贴纸和签名贴纸按材质定价，与选手无关。观赛通行证售价9.99美元。",
-   "take_zh": "在科隆动态定价失败后，回归一个清晰易懂的体系。"
+   "take_zh": "在科隆动态定价失败后，回归一个清晰易懂的体系。",
+   "deep": {
+    "facts": [
+     "Les stickers du Major de Singapour sont arrivés avec la mise à jour du 17 novembre, à prix fixe selon la finition : 25 jetons en papier, 150 en foil, 800 en holo et 3 000 en or (30 $).",
+     "Le Viewer Pass coûte 9,99 $. Il donne une pièce Singapore 2026 en bronze qui évolue (argent, or, diamant) avec le Pick’Em, et 300 jetons par palier, jusqu’à 900.",
+     "Le pass permet aussi de choisir l’un des 32 graffitis d’équipe et le graffiti de l’événement.",
+     "La moitié des revenus des stickers va aux joueurs, aux équipes et à l’organisateur, selon le classement initial et le résultat final des équipes.",
+     "Les joueurs peuvent transformer des skins de leur inventaire en « Souvenirs » en sélectionnant un match terminé dans le hub du Major ; le prix dépend de la rareté de l’arme."
+    ],
+    "ctx": [
+     "Au Major de Cologne, Valve avait remplacé les capsules par un achat direct à prix dynamique, selon la demande. Les hausses de prix brutales avaient provoqué des critiques et des revenus en forte baisse pour certaines équipes."
+    ],
+    "analysis": [
+     "Le prix fixe rend l’achat lisible pour les fans et supprime l’effet de spéculation qui avait fait fuir les acheteurs à Cologne. Pour les équipes, la question est de savoir si les volumes de vente reviendront au niveau d’avant 2026.",
+     "Les stickers restent une source de revenus clé pour les clubs Counter-Strike, d’autant plus importante que la répartition dépend des résultats. Plusieurs organisations ont réduit leurs coûts en attendant de voir l’effet de ce nouveau système."
+    ],
+    "watch": [
+     "Les montants reversés aux équipes après le Major.",
+     "Le système retenu par Valve pour les Majors de 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Singapore Major stickers arrived in the 17 November update at fixed prices by finish: 25 tokens for paper, 150 for foil, 800 for holo and 3,000 for gold ($30).",
+     "The Viewer Pass costs $9.99. It grants a Bronze Singapore 2026 coin that upgrades (Silver, Gold, Diamond) through Pick’Em, and 300 tokens per tier, up to 900.",
+     "The pass also unlocks a choice of one of 32 team graffiti plus the event graffiti.",
+     "Half of sticker revenue goes to players, teams and the organiser, depending on teams’ initial seeding and final placement.",
+     "Players can turn inventory skins into “Souvenirs” by selecting a completed match in the Major hub; the price depends on weapon rarity."
+    ],
+    "ctx": [
+     "At the Cologne Major, Valve had replaced capsules with direct purchase at dynamic, demand-based prices. Sharp price spikes drew criticism and sharply lower revenue for some teams."
+    ],
+    "analysis": [
+     "Fixed pricing makes buying easy to understand and removes the speculation that drove buyers away in Cologne. For teams, the question is whether sales volumes will return to pre-2026 levels.",
+     "Stickers remain a key revenue source for Counter-Strike clubs, all the more since the split depends on results. Several organisations have cut costs while waiting to see the new system’s effect."
+    ],
+    "watch": [
+     "The amounts paid to teams after the Major.",
+     "The system Valve chooses for the 2027 Majors."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "وصلت ملصقات ماجور سنغافورة مع تحديث 17 نوفمبر بأسعار ثابتة حسب نوع التشطيب: 25 رمزًا للورقي، و150 للفويل، و800 للهولو، و3,000 للذهبي (30 دولارًا).",
+     "يكلّف Viewer Pass مبلغ 9.99 دولار، ويمنح عملة Singapore 2026 برونزية تتطور (فضية ثم ذهبية ثم ماسية) عبر Pick’Em، و300 رمز لكل مستوى حتى 900.",
+     "يتيح الاشتراك أيضًا اختيار أحد 32 رسمًا جداريًا للفرق إضافة إلى رسم الحدث.",
+     "يذهب نصف عائدات الملصقات إلى اللاعبين والفرق والمنظم، بحسب تصنيف الفرق الأولي ونتائجها النهائية.",
+     "يمكن للاعبين تحويل أزياء من مخزونهم إلى «Souvenir» باختيار مباراة منتهية في مركز الماجور، ويتوقف السعر على ندرة السلاح."
+    ],
+    "ctx": [
+     "في ماجور كولونيا، استبدلت Valve الكبسولات بالشراء المباشر بأسعار متغيرة حسب الطلب. وأثارت القفزات الحادة في الأسعار انتقادات وتراجعًا كبيرًا في عائدات بعض الفرق."
+    ],
+    "analysis": [
+     "يجعل السعر الثابت الشراء واضحًا للجماهير ويلغي أثر المضاربة الذي أبعد المشترين في كولونيا. والسؤال بالنسبة للفرق هو ما إذا كانت أحجام المبيعات ستعود إلى مستواها قبل 2026.",
+     "تبقى الملصقات مصدر دخل أساسيًا لأندية Counter-Strike، خاصة أن التوزيع يتوقف على النتائج. وقد خفّضت عدة منظمات تكاليفها في انتظار أثر النظام الجديد."
+    ],
+    "watch": [
+     "المبالغ المدفوعة للفرق بعد الماجور.",
+     "النظام الذي ستعتمده Valve لماجورات 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "新加坡Major贴纸随11月17日更新上线，按材质固定定价：纸质25代币、闪亮150代币、全息800代币、金色3,000代币（30美元）。",
+     "观赛通行证售价9.99美元，赠送一枚铜质Singapore 2026硬币，可随竞猜进度升级为银、金、钻石，每升一级获得300代币，最多900。",
+     "通行证还可在32款战队涂鸦中任选一款，另赠赛事涂鸦。",
+     "贴纸收入的一半分给选手、战队和主办方，具体比例取决于战队的初始种子排位和最终成绩。",
+     "玩家可在Major中心选择已结束的比赛，将库存皮肤制作成纪念品，价格取决于武器稀有度。"
+    ],
+    "ctx": [
+     "在科隆Major上，Valve以按需求浮动定价的直接购买取代了胶囊。价格暴涨招致批评，部分战队收入大幅下滑。"
+    ],
+    "analysis": [
+     "固定价格让粉丝购买更直观，也消除了在科隆吓跑买家的投机效应。对战队而言，关键在于销量能否回到2026年之前的水平。",
+     "贴纸仍是CS俱乐部的重要收入来源，而且分成与成绩挂钩。多家俱乐部已在观望新系统效果的同时削减开支。"
+    ],
+    "watch": [
+     "Major结束后战队实际获得的分成。",
+     "Valve为2027年Major选择的方案。"
+    ]
+   }
   },
   {
    "date": "2026-11-17",
