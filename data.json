@@ -10053,7 +10053,87 @@
    "take_ar": "ثاني حدث سعودي كبير يتأثر في 2026 بعد نقل كأس العالم للرياضات الإلكترونية إلى باريس. وتحتفظ الاتحادات الوطنية بتمويلها لكنها تخسر عامًا.",
    "title_zh": "电竞国家杯推迟至2027年11月",
    "body_zh": "原定于2026年11月在利雅得举行的首届国家队世界杯推迟一年。电竞基金会以中东地缘局势为由。",
-   "take_zh": "继EWC移师巴黎后，这是2026年第二项受影响的沙特重大赛事。各国协会保留资金，但失去了一年时间。"
+   "take_zh": "继EWC移师巴黎后，这是2026年第二项受影响的沙特重大赛事。各国协会保留资金，但失去了一年时间。",
+   "deep": {
+    "facts": [
+     "Le 18 août 2026, l’Esports Foundation a annoncé le report de la première Esports Nations Cup, prévue du 2 au 29 novembre 2026 à Riyad, à novembre 2027. Le tournoi reste à Riyad.",
+     "La fondation invoque l’incertitude de la situation régionale et des consultations avec les principaux partenaires.",
+     "Son directeur général, Ralf Reichert, a assuré que la décision n’avait pas été prise à la légère et que l’organisation restait engagée à tenir l’événement à Riyad.",
+     "Les engagements du fonds de développement envers les partenaires nationaux (plus de 100 pays et territoires) sont maintenus.",
+     "Le report intervient environ trois mois avant le début prévu, alors que la plupart des qualifications étaient terminées ; rien n’a été dit sur le maintien des qualifiés."
+    ],
+    "ctx": [
+     "La Nations Cup oppose des sélections nationales, à l’inverse de l’Esports World Cup qui oppose des clubs. Plus tôt dans l’année, l’EWC 2026 avait déjà été déplacée de Riyad à Paris pour les mêmes raisons régionales."
+    ],
+    "analysis": [
+     "Un tournoi entre nations est plus difficile à déplacer qu’un tournoi de clubs : les équipes prêtent leurs meilleurs joueurs aux sélections et la préparation demande des mois de négociations. Le report était donc plus réaliste qu’un déménagement.",
+     "Le maintien du fonds de développement limite la casse pour les fédérations. Mais une année de plus remet en cause les qualifications déjà jouées : effectifs, niveau et jeux auront changé d’ici 2027."
+    ],
+    "watch": [
+     "La décision sur les qualifiés déjà connus.",
+     "Le calendrier détaillé de l’édition 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 18 August 2026, the Esports Foundation announced that the first Esports Nations Cup, planned for 2–29 November 2026 in Riyadh, is postponed to November 2027. The event stays in Riyadh.",
+     "The foundation cited uncertainty over the regional situation and consultations with key stakeholders.",
+     "CEO Ralf Reichert said the decision was not taken lightly and that the organisation remains committed to hosting the event in Riyadh.",
+     "Development Fund commitments to National Team Partners (more than 100 countries and territories) remain in place.",
+     "The postponement comes about three months before the planned start, with most qualifiers completed; nothing has been said about whether qualified teams keep their places."
+    ],
+    "ctx": [
+     "The Nations Cup pits national teams against each other, unlike the club-based Esports World Cup. Earlier in the year, EWC 2026 had already been moved from Riyadh to Paris for the same regional reasons."
+    ],
+    "analysis": [
+     "A nations event is harder to relocate than a club event: teams loan their best players to national squads and preparation takes months of negotiation. Postponement was therefore more realistic than a move.",
+     "Keeping the Development Fund limits the damage for federations. But another year calls the completed qualifiers into question: rosters, form and games will have changed by 2027."
+    ],
+    "watch": [
+     "The decision on already-qualified teams.",
+     "The detailed calendar for the 2027 edition."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 18 أغسطس 2026 أعلنت مؤسسة الرياضات الإلكترونية تأجيل أول كأس أمم للرياضات الإلكترونية، المقررة من 2 إلى 29 نوفمبر 2026 في الرياض، إلى نوفمبر 2027. وتبقى البطولة في الرياض.",
+     "عزت المؤسسة القرار إلى عدم اليقين بشأن الوضع الإقليمي وإلى مشاورات مع الشركاء الرئيسيين.",
+     "أكد رئيسها التنفيذي رالف رايشرت أن القرار لم يُتخذ باستخفاف، وأن المؤسسة ما زالت ملتزمة بإقامة الحدث في الرياض.",
+     "تبقى التزامات صندوق التطوير تجاه شركاء المنتخبات الوطنية (أكثر من 100 دولة وإقليم) قائمة.",
+     "جاء التأجيل قبل نحو ثلاثة أشهر من الموعد المقرر، بعد انتهاء معظم التصفيات، ولم يُعلن بعد ما إذا كان المتأهلون سيحتفظون بمقاعدهم."
+    ],
+    "ctx": [
+     "تجمع كأس الأمم منتخبات وطنية، بخلاف كأس العالم للرياضات الإلكترونية القائمة على الأندية. وفي وقت سابق من العام نُقلت نسخة 2026 من كأس العالم من الرياض إلى باريس للأسباب الإقليمية نفسها."
+    ],
+    "analysis": [
+     "نقل بطولة منتخبات أصعب من نقل بطولة أندية: فالفرق تعير أفضل لاعبيها للمنتخبات والتحضير يتطلب أشهرًا من التفاوض. لذا كان التأجيل أكثر واقعية من النقل.",
+     "يحدّ الإبقاء على صندوق التطوير من الأضرار على الاتحادات، لكن عامًا إضافيًا يضع التصفيات المنجزة موضع تساؤل، إذ ستتغير التشكيلات والمستويات والألعاب بحلول 2027."
+    ],
+    "watch": [
+     "القرار بشأن المتأهلين المعروفين.",
+     "الجدول التفصيلي لنسخة 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年8月18日，电竞基金会宣布，原定于2026年11月2日至29日在利雅得举行的首届电竞国家杯推迟至2027年11月，举办地仍为利雅得。",
+     "基金会表示，原因是地区局势的不确定性，并已与主要合作方进行磋商。",
+     "首席执行官Ralf Reichert表示，这一决定并非轻易做出，基金会仍致力于在利雅得举办该赛事。",
+     "对国家队合作伙伴（100多个国家和地区）的发展基金承诺继续有效。",
+     "推迟决定距原定开幕仅约三个月，大部分资格赛已经结束；已晋级队伍能否保留资格尚无说法。"
+    ],
+    "ctx": [
+     "国家杯是国家队之间的比赛，不同于以俱乐部为单位的电竞世界杯。今年早些时候，2026年电竞世界杯已因同样的地区原因从利雅得移至巴黎。"
+    ],
+    "analysis": [
+     "国家队赛事比俱乐部赛事更难搬迁：俱乐部要把最好的选手借给国家队，筹备需要数月谈判。因此推迟比迁址更现实。",
+     "保留发展基金减少了对各国协会的冲击。但多出一年会让已完成的资格赛受到质疑：到2027年，阵容、状态和游戏版本都会发生变化。"
+    ],
+    "watch": [
+     "已晋级队伍资格的处理决定。",
+     "2027年赛事的详细赛程。"
+    ]
+   }
   },
   {
    "date": "2026-08-16",
@@ -10062,20 +10142,100 @@
    "signal": false,
    "une": false,
    "title": "PUBG Mobile World Cup : S2G Esports tiennent bon jusqu’au bout",
-   "body": "Après 18 matchs de finale à Paris, l’équipe turque S2G termine en tête avec 154 points et remporte 555 000 $. HamsiG décroche un deuxième titre mondial après le PMGC 2022.",
+   "body": "Après 17 parties de finale à Paris, l’équipe turque S2G termine en tête avec 154 points et remporte 555 000 $. HamsiG décroche un deuxième titre mondial après le PMGC 2022.",
    "take": "La Turquie revient au sommet de PUBG Mobile, à quelques mois d’un PMGC qu’elle accueille.",
    "source": "Esports World Cup",
    "url": "https://esportsworldcup.com/en/news/pmwc-at-ewc26-champions-s2g",
    "id": 167,
    "title_en": "PUBG Mobile World Cup: S2G Esports hold on to the end",
-   "body_en": "After 18 final matches in Paris, Turkish side S2G finish top on 154 points and take $555,000. HamsiG claims a second world title after PMGC 2022.",
+   "body_en": "After 17 final games in Paris, Turkish side S2G finish top on 154 points and take $555,000. HamsiG claims a second world title after PMGC 2022.",
    "take_en": "Türkiye returns to the top of PUBG Mobile, months before hosting the PMGC.",
    "title_ar": "كأس العالم لـ PUBG Mobile: S2G Esports يصمد حتى النهاية",
-   "body_ar": "بعد 18 مباراة في النهائيات بباريس، يتصدر الفريق التركي S2G برصيد 154 نقطة ويحصد 555 ألف دولار، ويحرز HamsiG لقبه العالمي الثاني بعد PMGC 2022.",
+   "body_ar": "بعد 17 مباراة في النهائيات بباريس، يتصدر الفريق التركي S2G برصيد 154 نقطة ويحصد 555 ألف دولار، ويحرز HamsiG لقبه العالمي الثاني بعد PMGC 2022.",
    "take_ar": "تعود تركيا إلى قمة PUBG Mobile قبل أشهر من استضافتها بطولة PMGC.",
    "title_zh": "PUBG Mobile世界杯：S2G Esports坚持到最后",
-   "body_zh": "在巴黎进行18场决赛后，土耳其战队S2G以154分排名第一，获得55.5万美元。HamsiG继2022年PMGC之后再夺世界冠军。",
-   "take_zh": "在承办PMGC前几个月，土耳其重回PUBG Mobile之巅。"
+   "body_zh": "在巴黎进行17局决赛后，土耳其战队S2G以154分排名第一，获得55.5万美元。HamsiG继2022年PMGC之后再夺世界冠军。",
+   "take_zh": "在承办PMGC前几个月，土耳其重回PUBG Mobile之巅。",
+   "deep": {
+    "facts": [
+     "S2G Esports (Turquie) remporte la PUBG Mobile World Cup de l’Esports World Cup 2026 avec 154 points, au terme d’une finale de 17 parties.",
+     "Le titre se jouait avec la règle « Smash » : une équipe en balle de match doit gagner une partie. S2G l’a atteinte dès la 15e partie grâce à 13 éliminations, sans parvenir à conclure ensuite.",
+     "Dans la dernière partie, S2G n’a marqué aucun point ; le titre lui revient quand les Népalais de Horaa Esports éliminent le dernier joueur d’eArena, ultime prétendant.",
+     "S2G touche 555 000 $ et 130 points pour le PMGC. Faruk « HamsiG » Hamsici devient double champion du monde après le PMGC 2022 avec S2G.",
+     "Qzz (Tianba), cinquième, reçoit les titres de MVP et MVP de la finale (25 000 $). Vitality termine 12e."
+    ],
+    "ctx": [
+     "S2G s’était qualifié directement par la phase de groupes. eArena et Nongshim RedForce avaient aussi atteint la balle de match tôt dans la finale."
+    ],
+    "analysis": [
+     "Le format « Smash » crée un suspense rare mais peut couronner une équipe qui ne gagne pas la dernière partie : S2G a été sacré grâce au résultat d’un adversaire. C’est spectaculaire, mais discutable sur le plan sportif.",
+     "La victoire confirme la place de la Turquie parmi les meilleures nations de PUBG Mobile, aux côtés des scènes d’Asie. La 12e place de Vitality rappelle la difficulté pour les clubs européens sur ce jeu."
+    ],
+    "watch": [
+     "Le PMGC de fin d’année, où S2G arrive avec 130 points d’avance au classement.",
+     "La suite pour Tianba et Qzz."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "S2G Esports (Türkiye) wins the PUBG Mobile World Cup at Esports World Cup 2026 with 154 points after a 17-game final.",
+     "The title used the Smash Rule: a team on match point must win a game. S2G reached it in game 15 with 13 eliminations but could not close it out afterwards.",
+     "S2G scored no points in the final game; the title came when Nepal’s Horaa Esports eliminated eArena’s last player, the final challenger.",
+     "S2G earns $555,000 and 130 PMGC points. Faruk “HamsiG” Hamsici becomes a two-time world champion after PMGC 2022 with S2G.",
+     "Qzz (Tianba), fifth, took both MVP and Finals MVP ($25,000). Vitality finished 12th."
+    ],
+    "ctx": [
+     "S2G had qualified directly through the group stage. eArena and Nongshim RedForce also reached match point early in the final."
+    ],
+    "analysis": [
+     "The Smash format creates rare suspense but can crown a team that does not win the last game: S2G was crowned through an opponent’s result. Spectacular, but debatable in sporting terms.",
+     "The win confirms Türkiye among PUBG Mobile’s top nations alongside the Asian scenes. Vitality’s 12th place shows how hard this game is for European clubs."
+    ],
+    "watch": [
+     "The year-end PMGC, where S2G starts with a 130-point head start.",
+     "What comes next for Tianba and Qzz."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز S2G Esports (تركيا) بكأس العالم PUBG Mobile ضمن كأس العالم للرياضات الإلكترونية 2026 برصيد 154 نقطة بعد نهائي من 17 مباراة.",
+     "اعتمد اللقب قاعدة Smash: على الفريق الذي بلغ نقطة الحسم أن يفوز بمباراة. وبلغها S2G في المباراة الـ15 بـ13 إقصاءً لكنه لم يحسم بعدها.",
+     "لم يسجل S2G أي نقطة في المباراة الأخيرة، وجاء اللقب حين أقصى فريق Horaa Esports النيبالي آخر لاعب في eArena، آخر المنافسين.",
+     "يحصل S2G على 555,000 دولار و130 نقطة في PMGC، ويصبح فاروق «HamsiG» حمسيجي بطلًا للعالم مرتين بعد PMGC 2022 مع S2G.",
+     "نال Qzz (Tianba)، صاحب المركز الخامس، جائزتي أفضل لاعب وأفضل لاعب في النهائي (25,000 دولار). وحلّ Vitality في المركز 12."
+    ],
+    "ctx": [
+     "تأهل S2G مباشرة عبر دور المجموعات. كما بلغ eArena وNongshim RedForce نقطة الحسم مبكرًا في النهائي."
+    ],
+    "analysis": [
+     "تخلق صيغة Smash تشويقًا نادرًا لكنها قد تتوّج فريقًا لم يفز بالمباراة الأخيرة، فقد توّج S2G بفضل نتيجة منافس. مثير، لكنه قابل للنقاش رياضيًا.",
+     "يؤكد الفوز مكانة تركيا بين أفضل دول PUBG Mobile إلى جانب الساحات الآسيوية، ويذكّر المركز 12 لـVitality بصعوبة هذه اللعبة على الأندية الأوروبية."
+    ],
+    "watch": [
+     "PMGC في نهاية العام حيث يبدأ S2G بأفضلية 130 نقطة.",
+     "مستقبل Tianba وQzz."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "土耳其战队S2G Esports在17局决赛后以154分夺得2026年电竞世界杯PUBG Mobile世界杯冠军。",
+     "冠军采用“Smash”规则：达到赛点的队伍必须再吃一次鸡才能夺冠。S2G在第15局凭借13次淘汰进入赛点，但之后迟迟未能锁定。",
+     "最后一局S2G未得分；尼泊尔战队Horaa Esports淘汰了最后的竞争者eArena的最后一名选手，冠军因此归属S2G。",
+     "S2G获得55.5万美元和130点PMGC积分。Faruk “HamsiG” Hamsici继2022年随S2G夺得PMGC后，第二次成为世界冠军。",
+     "排名第五的Tianba选手Qzz同时获得MVP和决赛MVP（2.5万美元）。Vitality排名第12。"
+    ],
+    "ctx": [
+     "S2G通过小组赛直接晋级。eArena和Nongshim RedForce也在决赛早段进入赛点。"
+    ],
+    "analysis": [
+     "“Smash”赛制带来罕见的悬念，但也可能让未赢下最后一局的队伍夺冠：S2G是靠对手的结果登顶的。很精彩，但在竞技层面有争议。",
+     "这一冠军巩固了土耳其与亚洲赛区并列PUBG Mobile强国的地位。Vitality第12名也说明欧洲俱乐部在该项目上仍有困难。"
+    ],
+    "watch": [
+     "年底的PMGC，S2G带着130分优势出战。",
+     "Tianba和Qzz接下来的表现。"
+    ]
+   }
   },
   {
    "date": "2026-08-16",
@@ -10097,7 +10257,87 @@
    "take_ar": "بعد لقب ميجور باريس في مايو، ينتهي صيف KC في Rocket League بنتيجة متباينة، قبيل رحيل ثلاثيّها.",
    "title_zh": "EWC火箭联盟：Team Falcons夺冠，Karmine Corp获得第四",
    "body_zh": "Falcons在半决赛4-0击败KC，决赛又以4-0击败Spacestation Gaming，赢得40万美元。卫冕冠军KC在主场获得第四。",
-   "take_zh": "继5月巴黎Major夺冠后，KC的火箭联盟夏天以喜忧参半收场，随后这套三人阵容便将离队。"
+   "take_zh": "继5月巴黎Major夺冠后，KC的火箭联盟夏天以喜忧参半收场，随后这套三人阵容便将离队。",
+   "deep": {
+    "facts": [
+     "Team Falcons (Kiileerrz, Rw9 et dralii) remporte le tournoi Rocket League de l’Esports World Cup 2026 à Paris, en balayant Spacestation Gaming 4-0 en finale.",
+     "En demi-finale, Falcons a battu la Karmine Corp, tenante du titre, 4-0 devant le public français. La KC a ensuite perdu 3-0 contre NIP dans le match pour la troisième place.",
+     "Falcons, invaincu en phase de groupes, a aussi éliminé Twisted Minds. Plus tôt, Spacestation avait battu la KC 3-0 dans le tableau.",
+     "Gains : 400 000 $ et 1 000 points pour Falcons, 180 000 $ pour Spacestation, 100 000 $ pour NIP, 60 000 $ et 300 points pour la KC. Vitality et Gentle Mates finissent 5e-8e.",
+     "dralii devient le premier joueur à gagner trois tournois de l’EWC, avec trois équipes différentes (BDS en 2024, KC en 2025, Falcons en 2026)."
+    ],
+    "ctx": [
+     "Falcons n’avait pas participé au Major de Paris trois mois plus tôt, remporté par la KC. Avec ce titre, Falcons repassait en tête du classement des clubs de l’EWC (4 400 points, 300 de plus qu’AG.AL), avant d’être dépassé à la fin."
+    ],
+    "analysis": [
+     "Le 4-0 contre la KC à Paris montre qu’au plus haut niveau, la forme du moment compte plus que l’avantage du public. Les jumeaux Bakhashwin, premiers joueurs saoudiens titrés à l’EWC, donnent aussi un symbole fort à leur club.",
+     "Pour la KC, l’été se termine sans trophée malgré le Major de Paris. Falcons confirmera sa forme un mois plus tard en gagnant les Mondiaux RLCS à Fort Worth, encore 4-0 contre Spacestation."
+    ],
+    "watch": [
+     "Les mouvements d’effectif de la KC après la saison.",
+     "Le niveau de Falcons en 2027 après son titre mondial."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Team Falcons (Kiileerrz, Rw9 and dralii) win the Esports World Cup 2026 Rocket League event in Paris, sweeping Spacestation Gaming 4-0 in the final.",
+     "In the semi-final, Falcons beat defending champions Karmine Corp 4-0 in front of the French crowd. KC then lost 3-0 to NIP in the third-place match.",
+     "Falcons, unbeaten in the group stage, also eliminated Twisted Minds. Earlier, Spacestation had beaten KC 3-0 in the bracket.",
+     "Earnings: $400,000 and 1,000 points for Falcons, $180,000 for Spacestation, $100,000 for NIP, $60,000 and 300 points for KC. Vitality and Gentle Mates finished 5th–8th.",
+     "dralii becomes the first player to win three EWC tournaments, with three different teams (BDS in 2024, KC in 2025, Falcons in 2026)."
+    ],
+    "ctx": [
+     "Falcons had missed the Paris Major, won by KC, three months earlier. With this title Falcons returned to the top of the EWC club standings (4,400 points, 300 ahead of AG.AL) before being overtaken at the end."
+    ],
+    "analysis": [
+     "The 4-0 against KC in Paris shows that at the top level, current form matters more than home support. The Bakhashwin twins, the first Saudi players to win an EWC title, also give their club a strong symbol.",
+     "For KC, the summer ends without a trophy despite the Paris Major. Falcons confirmed its form a month later by winning RLCS Worlds in Fort Worth, again 4-0 against Spacestation."
+    ],
+    "watch": [
+     "KC’s roster moves after the season.",
+     "Falcons’ level in 2027 after its world title."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز Team Falcons (‏Kiileerrz وRw9 وdralii) ببطولة Rocket League في كأس العالم للرياضات الإلكترونية 2026 في باريس، بعد اكتساح Spacestation Gaming بنتيجة 4-0 في النهائي.",
+     "في نصف النهائي تغلّب Falcons على Karmine Corp حاملة اللقب بنتيجة 4-0 أمام الجمهور الفرنسي، ثم خسرت KC أمام NIP بنتيجة 3-0 في مباراة المركز الثالث.",
+     "أقصى Falcons، الذي لم يُهزم في دور المجموعات، فريق Twisted Minds أيضًا. وكان Spacestation قد تغلّب على KC بنتيجة 3-0 في وقت سابق.",
+     "الجوائز: 400,000 دولار و1,000 نقطة لـFalcons، و180,000 لـSpacestation، و100,000 لـNIP، و60,000 دولار و300 نقطة لـKC. وحلّ Vitality وGentle Mates بين الخامس والثامن.",
+     "أصبح dralii أول لاعب يفوز بثلاث بطولات في كأس العالم للرياضات الإلكترونية مع ثلاثة فرق مختلفة (BDS في 2024 وKC في 2025 وFalcons في 2026)."
+    ],
+    "ctx": [
+     "كان Falcons قد غاب عن ماجور باريس الذي فازت به KC قبل ثلاثة أشهر. وبهذا اللقب عاد Falcons إلى صدارة ترتيب الأندية (4,400 نقطة بفارق 300 عن AG.AL) قبل أن يُتجاوز في النهاية."
+    ],
+    "analysis": [
+     "يُظهر الفوز 4-0 على KC في باريس أن الحالة الفنية الآنية أهم من دعم الجمهور على أعلى مستوى. كما يمنح التوأمان بخاشوين، أول لاعبين سعوديين يتوجان في البطولة، ناديهما رمزًا قويًا.",
+     "بالنسبة لـKC ينتهي الصيف دون لقب رغم ماجور باريس. وأكد Falcons مستواه بعد شهر بالفوز ببطولة العالم RLCS في فورت وورث، مجددًا 4-0 على Spacestation."
+    ],
+    "watch": [
+     "تحركات KC في التشكيلة بعد الموسم.",
+     "مستوى Falcons في 2027 بعد لقبه العالمي."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Team Falcons（Kiileerrz、Rw9和dralii）在巴黎夺得2026年电竞世界杯火箭联盟冠军，决赛4比0横扫Spacestation Gaming。",
+     "半决赛中Falcons在法国观众面前4比0击败卫冕冠军Karmine Corp，KC随后在季军赛0比3负于NIP。",
+     "小组赛不败的Falcons还淘汰了Twisted Minds。此前Spacestation曾在淘汰赛中3比0击败KC。",
+     "奖金：Falcons获得40万美元和1000分，Spacestation 18万美元，NIP 10万美元，KC 6万美元和300分。Vitality和Gentle Mates排名第5至8。",
+     "dralii成为首位三夺电竞世界杯冠军的选手，且分别效力三支不同队伍（2024年BDS、2025年KC、2026年Falcons）。"
+    ],
+    "ctx": [
+     "三个月前，Falcons未能参加KC夺冠的巴黎Major。凭借这一冠军，Falcons重回电竞世界杯俱乐部积分榜榜首（4400分，领先AG.AL 300分），但最终被反超。"
+    ],
+    "analysis": [
+     "在巴黎4比0击败KC说明，在最高水平上，即时状态比主场优势更重要。Bakhashwin双胞胎成为首批夺得电竞世界杯冠军的沙特选手，也为俱乐部带来强烈的象征意义。",
+     "对KC来说，尽管拿下巴黎Major，这个夏天仍以无冠收尾。一个月后Falcons在沃斯堡赢得RLCS世界锦标赛，决赛再次4比0击败Spacestation。"
+    ],
+    "watch": [
+     "赛季结束后KC的阵容变动。",
+     "夺得世界冠军后Falcons在2027年的表现。"
+    ]
+   }
   },
   {
    "date": "2026-08-15",
@@ -10119,7 +10359,87 @@
    "take_ar": "FaZe يهيمن على موسم R6: Six Invitational في فبراير، والبطولة في أغسطس، ثم ميجور أوساكا في نوفمبر.",
    "title_zh": "EWC彩虹六号：FaZe 3-1击败FURIA，创造历史",
    "body_zh": "全程不败的FaZe在巴黎赢得巴西内战决赛和75万美元，成为首个包揽Six Invitational、Major和EWC冠军的俱乐部。",
-   "take_zh": "FaZe统治了彩虹六号赛季：2月Six Invitational，8月EWC，11月大阪Major。"
+   "take_zh": "FaZe统治了彩虹六号赛季：2月Six Invitational，8月EWC，11月大阪Major。",
+   "deep": {
+    "facts": [
+     "FaZe Clan bat FURIA 3-1 en finale 100 % brésilienne du tournoi Rainbow Six Siege de l’Esports World Cup 2026, au Paris Expo Porte de Versailles.",
+     "Cartes : Bank 7-3, Border 7-5, Fortress perdue 6-8 en prolongation, puis Lair 7-5 ; Clubhouse n’a pas été jouée.",
+     "FaZe touche 750 000 $ et une place directe au Six Invitational 2027, où il défendra son titre de double champion.",
+     "FaZe devient la première organisation de R6 à avoir gagné un Major, un Six Invitational et l’EWC. Cyber, soulz1 et KDS sont les trois seuls joueurs à avoir réussi ce triplé.",
+     "Jaime « Cyber » Ramos est MVP de la finale avec 53 éliminations (1,10 par manche) ; selon Strafe, il était en passe de battre le record d’éliminations en BO5 si une cinquième carte avait été jouée."
+    ],
+    "ctx": [
+     "KDS avait gagné son Major avec Team oNe au Mexique en 2021 ; Cyber et soulz1 ont gagné le leur avec FaZe. Après l’EWC, les équipes repartaient dans leurs ligues pour le Stage 2, avant le Major d’Osaka."
+    ],
+    "analysis": [
+     "Cette victoire installe FaZe comme l’organisation dominante de l’ère actuelle de Rainbow Six. Le noyau brésilien a désormais tout gagné, ce qui en fait une référence historique.",
+     "La finale entre deux équipes brésiliennes confirme aussi le poids du Brésil sur R6 : la scène européenne, pourtant forte en ligue, peine à suivre dans les grands rendez-vous."
+    ],
+    "watch": [
+     "Le Major d’Osaka, prochaine grande échéance.",
+     "La défense du titre au Six Invitational 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "FaZe Clan beat FURIA 3-1 in the all-Brazilian Rainbow Six Siege final at Esports World Cup 2026, at Paris Expo Porte de Versailles.",
+     "Maps: Bank 7-3, Border 7-5, Fortress lost 6-8 in overtime, then Lair 7-5; Clubhouse was not played.",
+     "FaZe earns $750,000 and a direct slot at Six Invitational 2027, where it will defend its back-to-back title.",
+     "FaZe becomes the first R6 organisation to have won a Major, a Six Invitational and the EWC. Cyber, soulz1 and KDS are the only three players with that treble.",
+     "Jaime “Cyber” Ramos is Grand Final MVP with 53 kills (1.10 per round); according to Strafe, he was on pace to break the Bo5 kill record had a fifth map been played."
+    ],
+    "ctx": [
+     "KDS won his Major with Team oNe in Mexico in 2021; Cyber and soulz1 won theirs with FaZe. After the EWC, teams returned to their leagues for Stage 2 before the Osaka Major."
+    ],
+    "analysis": [
+     "This win sets FaZe as the dominant organisation of Rainbow Six’s current era. The Brazilian core has now won everything, making it a historic benchmark.",
+     "An all-Brazilian final also confirms Brazil’s weight in R6: the European scene, strong in league play, struggles to keep up at the biggest events."
+    ],
+    "watch": [
+     "The Osaka Major, the next big event.",
+     "The title defence at Six Invitational 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب FaZe Clan على FURIA بنتيجة 3-1 في النهائي البرازيلي الخالص لبطولة Rainbow Six Siege في كأس العالم للرياضات الإلكترونية 2026، في Paris Expo Porte de Versailles.",
+     "الخرائط: Bank ‏7-3، وBorder ‏7-5، وخسارة Fortress ‏6-8 بعد الوقت الإضافي، ثم Lair ‏7-5، ولم تُلعب Clubhouse.",
+     "يحصل FaZe على 750,000 دولار ومقعد مباشر في Six Invitational 2027 حيث سيدافع عن لقبه المزدوج.",
+     "أصبح FaZe أول منظمة في R6 تفوز بماجور وSix Invitational وكأس العالم للرياضات الإلكترونية. وCyber وsoulz1 وKDS هم اللاعبون الثلاثة الوحيدون الذين حققوا هذا الثلاثي.",
+     "اختير خايمي «Cyber» راموس أفضل لاعب في النهائي بـ53 إقصاءً (1.10 في الجولة)، وبحسب Strafe كان في طريقه لتحطيم رقم الإقصاءات في سلسلة من خمس خرائط لو لُعبت خريطة خامسة."
+    ],
+    "ctx": [
+     "فاز KDS بالماجور مع Team oNe في المكسيك عام 2021، بينما فاز به Cyber وsoulz1 مع FaZe. وبعد البطولة عادت الفرق إلى دورياتها في المرحلة الثانية قبل ماجور أوساكا."
+    ],
+    "analysis": [
+     "يكرّس هذا الفوز FaZe المنظمة المهيمنة في الحقبة الحالية لـRainbow Six، فقد فازت النواة البرازيلية بكل شيء وأصبحت مرجعًا تاريخيًا.",
+     "يؤكد النهائي البرازيلي الخالص ثقل البرازيل في R6، بينما تجد الساحة الأوروبية القوية في الدوريات صعوبة في المواكبة في الأحداث الكبرى."
+    ],
+    "watch": [
+     "ماجور أوساكا، الاستحقاق الكبير التالي.",
+     "الدفاع عن اللقب في Six Invitational 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "FaZe Clan在巴黎凡尔赛门展览中心举行的2026年电竞世界杯彩虹六号决赛中，以3比1击败FURIA，上演巴西内战。",
+     "地图比分：Bank 7比3，Border 7比5，Fortress加时6比8失利，Lair 7比5；Clubhouse未进行。",
+     "FaZe获得75万美元，并直接晋级2027年Six Invitational，将在那里卫冕两连冠。",
+     "FaZe成为首个包揽Major、Six Invitational和电竞世界杯冠军的R6组织。Cyber、soulz1和KDS是仅有的三位完成这一三冠的选手。",
+     "Jaime “Cyber” Ramos以53次击杀（每回合1.10）当选决赛MVP；据Strafe报道，若比赛打满五图，他有望打破BO5击杀纪录。"
+    ],
+    "ctx": [
+     "KDS于2021年在墨西哥随Team oNe赢得Major，Cyber和soulz1则随FaZe夺得Major。电竞世界杯后，各队回到联赛进行第二阶段比赛，随后迎来大阪Major。"
+    ],
+    "analysis": [
+     "这一冠军确立了FaZe在当前彩虹六号时代的统治地位。这套巴西核心阵容已拿遍所有冠军，成为历史标杆。",
+     "巴西内战决赛也再次证明巴西在R6中的分量：联赛实力强劲的欧洲赛区，在大赛中仍难以跟上。"
+    ],
+    "watch": [
+     "下一项大赛大阪Major。",
+     "2027年Six Invitational的卫冕之战。"
+    ]
+   }
   },
   {
    "date": "2026-08-12",
@@ -10141,7 +10461,87 @@
    "take_ar": "هذه هي اللعبة التي سيعتمدها دوري CDL في 2027، وخيارات تصميمها ستحدد شكل المنافسة القادمة.",
    "title_zh": "Activision向EWC观众首次展示《现代战争4》",
    "body_zh": "在巴黎电竞世界杯第五周，Activision接管发行商展馆，首次公开展示《使命召唤：现代战争4》。",
-   "take_zh": "这是CDL在2027年将使用的游戏：它的设计取向将决定未来的竞技观赏性。"
+   "take_zh": "这是CDL在2027年将使用的游戏：它的设计取向将决定未来的竞技观赏性。",
+   "deep": {
+    "facts": [
+     "Pendant la cinquième semaine du Fan Fest de l’Esports World Cup 2026 à Paris, Activision a tenu la Publisher House avec une première présentation publique de Call of Duty: Modern Warfare 4.",
+     "Les visiteurs ont pu jouer pour la première fois en Europe, sur une nouvelle carte multijoueur appelée Kill Block.",
+     "Les participants recevaient des codes d’accès à la bêta ; un classement public permettait de gagner des produits dérivés en édition limitée.",
+     "La quête EWC de la semaine demandait de jouer sur Kill Block, de répondre à une question sur le jeu et de se prendre en photo sur le stand.",
+     "Les joueurs ZooMaa et Aroma étaient présents pour commenter le tournoi Call of Duty en direct. La date de sortie, le prix et les plateformes n’ont pas été communiqués à cette occasion."
+    ],
+    "ctx": [
+     "Chaque nouveau Call of Duty devient le jeu officiel de la Call of Duty League la saison suivante. La saison 2026 se jouait sur Black Ops 7."
+    ],
+    "analysis": [
+     "Choisir l’EWC pour une première prise en main publique montre que les éditeurs voient l’événement comme une vitrine grand public, pas seulement comme une compétition.",
+     "Pour la scène compétitive, la qualité des cartes et du rythme de Modern Warfare 4 décidera du spectacle de la CDL 2027. Les retours des pros pendant la bêta seront donc suivis de près."
+    ],
+    "watch": [
+     "Les dates de la bêta et de la sortie.",
+     "Les premiers avis des joueurs pros sur le jeu."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "During week five of the Esports World Cup 2026 Fan Fest in Paris, Activision ran the Publisher House with a first public look at Call of Duty: Modern Warfare 4.",
+     "Visitors got the first European hands-on, on a new multiplayer map called Kill Block.",
+     "Participants received beta access codes; a public leaderboard offered limited-edition merchandise.",
+     "The week’s EWC Quest asked fans to play Kill Block, answer a trivia question about the game and take a photo at the booth.",
+     "Players ZooMaa and Aroma were on site for live Call of Duty analysis. Release date, price and platforms were not given on this occasion."
+    ],
+    "ctx": [
+     "Each new Call of Duty becomes the official Call of Duty League game the following season. The 2026 season was played on Black Ops 7."
+    ],
+    "analysis": [
+     "Choosing the EWC for a first public hands-on shows publishers see the event as a mainstream showcase, not just a competition.",
+     "For the competitive scene, Modern Warfare 4’s maps and pace will shape the spectacle of CDL 2027, so pro feedback during the beta will be closely watched."
+    ],
+    "watch": [
+     "Beta and release dates.",
+     "Pro players’ first impressions of the game."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "خلال الأسبوع الخامس من مهرجان المشجعين في كأس العالم للرياضات الإلكترونية 2026 بباريس، تولت Activision جناح الناشرين بأول عرض عام للعبة Call of Duty: Modern Warfare 4.",
+     "جرّب الزوار اللعبة لأول مرة في أوروبا على خريطة جماعية جديدة باسم Kill Block.",
+     "حصل المشاركون على رموز للنسخة التجريبية، وأتاحت لوحة نتائج عامة الفوز بمنتجات بإصدار محدود.",
+     "طلبت مهمة الأسبوع اللعب على Kill Block والإجابة عن سؤال حول اللعبة والتقاط صورة في الجناح.",
+     "حضر اللاعبان ZooMaa وAroma لتقديم تحليل مباشر لبطولة Call of Duty. ولم يُعلن عن موعد الإصدار أو السعر أو المنصات في هذه المناسبة."
+    ],
+    "ctx": [
+     "يصبح كل إصدار جديد من Call of Duty اللعبة الرسمية لدوري Call of Duty League في الموسم التالي. وقد أُقيم موسم 2026 على Black Ops 7."
+    ],
+    "analysis": [
+     "يُظهر اختيار البطولة لأول تجربة عامة أن الناشرين يرونها واجهة جماهيرية وليست مجرد منافسة.",
+     "بالنسبة للمشهد التنافسي، ستحدد خرائط Modern Warfare 4 وإيقاعها جاذبية موسم CDL 2027، لذا ستُتابع آراء المحترفين خلال النسخة التجريبية عن كثب."
+    ],
+    "watch": [
+     "موعدا النسخة التجريبية والإصدار.",
+     "الانطباعات الأولى للاعبين المحترفين."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "在巴黎2026年电竞世界杯粉丝节第五周，动视入驻发行商展馆，首次公开展示《使命召唤：现代战争4》。",
+     "观众在欧洲首次上手试玩，体验新多人地图Kill Block。",
+     "参与者可获得测试资格码；公开排行榜可赢取限量周边。",
+     "本周电竞世界杯任务要求玩家试玩Kill Block、回答一道游戏问答并在展台拍照。",
+     "选手ZooMaa和Aroma到场进行使命召唤赛事直播解说。此次未公布发售日期、价格和平台。"
+    ],
+    "ctx": [
+     "每部新的使命召唤都会成为下一季使命召唤联赛的官方比赛用游戏。2026赛季使用的是《黑色行动7》。"
+    ],
+    "analysis": [
+     "选择电竞世界杯进行首次公开试玩，说明发行商将这一赛事视为面向大众的展示窗口，而不仅是比赛。",
+     "对竞技圈而言，《现代战争4》的地图和节奏将决定2027年CDL的观赏性，职业选手在测试期间的反馈值得关注。"
+    ],
+    "watch": [
+     "测试和发售日期。",
+     "职业选手对游戏的第一印象。"
+    ]
+   }
   },
   {
    "id": 189,
@@ -10163,7 +10563,87 @@
    "take_ar": "من دون دعم Valve، يتشكل مشهد Deadlock عبر الفعاليات المحلية، وهي بداية متواضعة لكنها منبع التشكيلات الاحترافية المقبلة.",
    "title_zh": "Deadlock：Poppers Pupils赢得美国首个线下赛",
    "body_zh": "在圣何塞，Guildhouse举办的Guildlock Invitational是美国首个Deadlock线下赛。Poppers Pupils带着替补出战并夺冠，分得部分由社区众筹的奖金。",
-   "take_zh": "在没有Valve支持的情况下，Deadlock赛场正通过本地赛事逐步成形：规模不大，但未来的职业阵容正从这里诞生。"
+   "take_zh": "在没有Valve支持的情况下，Deadlock赛场正通过本地赛事逐步成形：规模不大，但未来的职业阵容正从这里诞生。",
+   "deep": {
+    "facts": [
+     "La Guildlock Invitational 2026, organisée au Guildhouse de San Jose (Californie), est la première LAN Deadlock aux États-Unis.",
+     "Les équipes passaient d’abord par des qualifications pour obtenir une place sur place, puis par des playoffs avec winner et loser bracket.",
+     "Poppers Pupils, qui jouait avec des remplaçants, bat Eido Academy en grande finale en deux parties : 38-15 en éliminations (31 min 51), puis 49-30 (36 min 07).",
+     "Eido Academy, déjà battu par Poppers Pupils en winner bracket, était revenu par le loser bracket. L’Université de Toronto faisait aussi partie des participants.",
+     "La dotation était financée par la communauté ; son montant n’a pas été publié. L’événement proposait aussi cosplay, espace d’artistes et cocktails sur le thème du jeu."
+    ],
+    "ctx": [
+     "Deadlock est le jeu de tir et de stratégie de Valve. Valve n’organise pas de circuit officiel : les tournois sont montés par la communauté."
+    ],
+    "analysis": [
+     "Une première LAN, même modeste, est une étape clé pour un jeu sans circuit officiel : elle prouve qu’un public est prêt à se déplacer et donne de la visibilité aux joueurs.",
+     "La présence d’une équipe universitaire et le financement participatif montrent une scène encore amateur. Sa croissance dépendra surtout des choix de Valve sur la sortie du jeu et un éventuel soutien compétitif."
+    ],
+    "watch": [
+     "D’autres LAN Deadlock en Amérique du Nord et en Europe.",
+     "Les annonces de Valve sur la sortie complète du jeu."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The Guildlock Invitational 2026, held at Guildhouse in San Jose, California, is the first Deadlock LAN in the United States.",
+     "Teams first went through qualifiers for in-person spots, then playoffs with upper and lower brackets.",
+     "Poppers Pupils, playing with substitutes, beat Eido Academy in a two-game grand final: 38-15 in kills (31:51), then 49-30 (36:07).",
+     "Eido Academy, already beaten by Poppers Pupils in the upper bracket, came back through the lower bracket. The University of Toronto also took part.",
+     "The prize pool was crowdfunded; its amount was not published. The event also featured cosplay, an artist alley and themed cocktails."
+    ],
+    "ctx": [
+     "Deadlock is Valve’s shooter-strategy game. Valve runs no official circuit: tournaments are organised by the community."
+    ],
+    "analysis": [
+     "A first LAN, even a modest one, is a key step for a game without an official circuit: it proves fans will travel and gives players visibility.",
+     "A university team and crowdfunding show a scene that is still amateur. Its growth will depend mostly on Valve’s choices about the game’s release and any competitive support."
+    ],
+    "watch": [
+     "More Deadlock LANs in North America and Europe.",
+     "Valve announcements on the game’s full release."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تُعد Guildlock Invitational 2026، التي أقيمت في Guildhouse بسان خوسيه في كاليفورنيا، أول بطولة حضورية للعبة Deadlock في الولايات المتحدة.",
+     "خاضت الفرق أولًا تصفيات للحصول على مقاعد حضورية، ثم أدوارًا إقصائية بجهتين عليا وسفلى.",
+     "تغلّب Poppers Pupils، الذي لعب ببدلاء، على Eido Academy في نهائي من مباراتين: 38-15 في الإقصاءات (31:51)، ثم 49-30 (36:07).",
+     "عاد Eido Academy، الذي خسر أمام Poppers Pupils في الجهة العليا، عبر الجهة السفلى. وشاركت أيضًا جامعة تورونتو.",
+     "مُوّلت الجوائز جماعيًا ولم يُنشر مبلغها. وتضمن الحدث أيضًا تنكرًا وركنًا للفنانين ومشروبات مستوحاة من اللعبة."
+    ],
+    "ctx": [
+     "Deadlock هي لعبة التصويب والاستراتيجية من Valve. ولا تنظم Valve دائرة رسمية، إذ تقام البطولات بمبادرة من المجتمع."
+    ],
+    "analysis": [
+     "أول بطولة حضورية، ولو متواضعة، خطوة أساسية للعبة بلا دائرة رسمية، فهي تثبت استعداد الجمهور للحضور وتمنح اللاعبين ظهورًا.",
+     "يُظهر وجود فريق جامعي والتمويل الجماعي أن المشهد ما زال هاويًا، وسيعتمد نموه أساسًا على قرارات Valve بشأن إصدار اللعبة وأي دعم تنافسي."
+    ],
+    "watch": [
+     "بطولات حضورية أخرى لـDeadlock في أمريكا الشمالية وأوروبا.",
+     "إعلانات Valve حول الإصدار الكامل للعبة."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "在加州圣何塞Guildhouse举行的Guildlock Invitational 2026，是美国首个Deadlock线下赛。",
+     "各队先通过资格赛争夺线下名额，随后进入设有胜者组和败者组的季后赛。",
+     "使用替补出战的Poppers Pupils在两局总决赛中击败Eido Academy：第一局击杀38比15（31分51秒），第二局49比30（36分07秒）。",
+     "曾在胜者组输给Poppers Pupils的Eido Academy从败者组杀回决赛。多伦多大学战队也参加了比赛。",
+     "奖金由社区众筹，金额未公布。活动还设有Cosplay、艺术家集市和游戏主题鸡尾酒。"
+    ],
+    "ctx": [
+     "Deadlock是Valve的射击策略游戏。Valve没有举办官方赛事，比赛均由社区组织。"
+    ],
+    "analysis": [
+     "对没有官方赛事体系的游戏来说，首个线下赛哪怕规模不大也是关键一步：它证明观众愿意到场，也给选手带来曝光。",
+     "高校战队参赛和众筹奖金说明这一赛事圈仍处于业余阶段，其发展主要取决于Valve在游戏正式发售和竞技支持方面的决定。"
+    ],
+    "watch": [
+     "北美和欧洲更多的Deadlock线下赛。",
+     "Valve关于游戏正式发售的公告。"
+    ]
+   }
   },
   {
    "date": "2026-08-09",
@@ -10172,20 +10652,100 @@
    "signal": false,
    "une": false,
    "title": "OpTic Gaming conservent leur titre Call of Duty à l’EWC de Paris",
-   "body": "Trois semaines après la défaite aux Champs, OpTic battent Team Heretics 5-3 en finale de Black Ops 7 à l’Esports World Cup et repartent avec 600 000 $. Shotzzy est MVP pour la deuxième année de suite.",
+   "body": "Trois semaines après la défaite aux Champs, OpTic battent Team Heretics 5-3 en finale de Black Ops 7 à l’Esports World Cup et repartent avec 400 000 $. Shotzzy est MVP pour la deuxième année de suite.",
    "take": "OpTic sauve sa saison sur la scène la plus médiatisée, preuve que l’EWC peut redistribuer la hiérarchie d’un circuit fermé.",
    "source": "Esports World Cup",
    "url": "https://esportsworldcup.com/fr/news/cod-bo7-at-ewc26-champions-optic-gaming",
    "id": 142,
    "title_en": "OpTic Gaming retain their Call of Duty title at EWC Paris",
-   "body_en": "Three weeks after losing at Champs, OpTic beat Team Heretics 5-3 in the Black Ops 7 final at the Esports World Cup and take $600,000. Shotzzy is MVP for the second year running.",
+   "body_en": "Three weeks after losing at Champs, OpTic beat Team Heretics 5-3 in the Black Ops 7 final at the Esports World Cup and take $400,000. Shotzzy is MVP for the second year running.",
    "take_en": "OpTic rescue their season on the most visible stage, showing the EWC can reshuffle a closed league’s hierarchy.",
    "title_ar": "OpTic Gaming يحتفظ بلقب Call of Duty في كأس العالم للرياضات الإلكترونية بباريس",
-   "body_ar": "بعد ثلاثة أسابيع من خسارة نهائي Champs، يهزم OpTic فريق Team Heretics بنتيجة 5-3 في نهائي Black Ops 7 ويحصد 600 ألف دولار. ويُتوج Shotzzy أفضل لاعب للعام الثاني على التوالي.",
+   "body_ar": "بعد ثلاثة أسابيع من خسارة نهائي Champs، يهزم OpTic فريق Team Heretics بنتيجة 5-3 في نهائي Black Ops 7 ويحصد 400 ألف دولار. ويُتوج Shotzzy أفضل لاعب للعام الثاني على التوالي.",
    "take_ar": "ينقذ OpTic موسمه على أكثر المسارح متابعة، ما يثبت أن كأس العالم قادرة على قلب ترتيب دوري مغلق.",
    "title_zh": "OpTic Gaming在巴黎EWC卫冕使命召唤冠军",
-   "body_zh": "在冠军赛失利三周后，OpTic在电竞世界杯黑色行动7决赛中5-3击败Team Heretics，获得60万美元。Shotzzy连续第二年当选MVP。",
-   "take_zh": "OpTic在最受瞩目的舞台挽救了赛季，说明EWC能够改写封闭联赛的格局。"
+   "body_zh": "在冠军赛失利三周后，OpTic在电竞世界杯黑色行动7决赛中5-3击败Team Heretics，获得40万美元。Shotzzy连续第二年当选MVP。",
+   "take_zh": "OpTic在最受瞩目的舞台挽救了赛季，说明EWC能够改写封闭联赛的格局。",
+   "deep": {
+    "facts": [
+     "OpTic Gaming bat Team Heretics 5-3 en finale du tournoi Call of Duty: Black Ops 7 de l’Esports World Cup 2026 et conserve son titre.",
+     "OpTic a mené 2-0, Heretics est revenu à 2-2, OpTic est passé à 4-2, Heretics a pris une troisième carte en Recherche et Destruction (avec un 1 contre 3 de ReeaL), puis OpTic a conclu en Hardpoint sur Den.",
+     "Parcours : défaite d’entrée contre 100 Thieves et passage précoce en loser bracket, victoire 4-0 contre FaZe en quart, puis 4-3 contre 100 Thieves en demi-finale.",
+     "OpTic touche 400 000 $ sur une dotation d’un million. Shotzzy est MVP pour la deuxième année de suite (25 000 $ de bonus).",
+     "OpTic remporte les 1 000 points de Call of Duty, mais ne figure pas au classement général des clubs car il ne joue pas d’autres jeux à l’EWC."
+    ],
+    "ctx": [
+     "Le 19 juillet, OpTic Texas avait perdu 5-2 contre FaZe Vegas en finale des Champs de la CDL à Las Vegas, manquant un troisième titre mondial de suite. En 2025, OpTic avait gagné les Champs et l’EWC."
+    ],
+    "analysis": [
+     "Le parcours par le loser bracket et la victoire nette contre FaZe, son bourreau des Champs, montrent la capacité de réaction d’OpTic. Le titre sauve une saison qui aurait pu se terminer sur une déception.",
+     "Pour Team Heretics, la finale confirme sa progression. Pour l’EWC, le cas d’OpTic illustre une limite du Club Championship : un club spécialisé sur un seul jeu peut gagner un tournoi sans peser au classement général."
+    ],
+    "watch": [
+     "La saison CDL 2027 sur Modern Warfare 4.",
+     "Les choix d’effectif d’OpTic à l’intersaison."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "OpTic Gaming beat Team Heretics 5-3 in the Call of Duty: Black Ops 7 final at Esports World Cup 2026, retaining its title.",
+     "OpTic led 2-0, Heretics levelled at 2-2, OpTic went 4-2 up, Heretics took a third map on Search and Destroy (with a ReeaL 1v3), then OpTic closed it out in Hardpoint on Den.",
+     "Path: an opening loss to 100 Thieves and an early drop to the lower bracket, a 4-0 quarter-final win over FaZe, then 4-3 against 100 Thieves in the semi-final.",
+     "OpTic takes $400,000 from a $1 million pool. Shotzzy is MVP for the second year running ($25,000 bonus).",
+     "OpTic earns Call of Duty’s 1,000 points but does not appear in the overall club standings as it plays no other EWC games."
+    ],
+    "ctx": [
+     "On 19 July, OpTic Texas lost 5-2 to FaZe Vegas in the CDL Champs final in Las Vegas, missing a third straight world title. In 2025, OpTic won both Champs and the EWC."
+    ],
+    "analysis": [
+     "The lower-bracket run and the clear win over FaZe, its Champs nemesis, show OpTic’s ability to respond. The title rescues a season that could have ended in disappointment.",
+     "For Team Heretics, the final confirms its progress. For the EWC, OpTic shows a limit of the Club Championship: a single-game club can win a tournament without weighing on the overall standings."
+    ],
+    "watch": [
+     "The 2027 CDL season on Modern Warfare 4.",
+     "OpTic’s roster decisions in the off-season."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب OpTic Gaming على Team Heretics بنتيجة 5-3 في نهائي Call of Duty: Black Ops 7 في كأس العالم للرياضات الإلكترونية 2026، محتفظًا بلقبه.",
+     "تقدّم OpTic 2-0، فعادل Heretics 2-2، ثم تقدّم OpTic 4-2، وأخذ Heretics خريطة ثالثة في نمط البحث والتدمير (مع حسم ReeaL لموقف واحد ضد ثلاثة)، قبل أن يحسم OpTic في Hardpoint على Den.",
+     "المسار: خسارة افتتاحية أمام 100 Thieves ونزول مبكر إلى الجهة السفلى، ثم فوز 4-0 على FaZe في ربع النهائي، و4-3 على 100 Thieves في نصف النهائي.",
+     "يحصل OpTic على 400,000 دولار من جوائز بقيمة مليون، واختير Shotzzy أفضل لاعب للعام الثاني على التوالي (مكافأة 25,000 دولار).",
+     "نال OpTic نقاط Call of Duty الـ1,000، لكنه لا يظهر في الترتيب العام للأندية لأنه لا يشارك في ألعاب أخرى."
+    ],
+    "ctx": [
+     "في 19 يوليو خسر OpTic Texas أمام FaZe Vegas بنتيجة 5-2 في نهائي CDL Champs في لاس فيغاس، مفوتًا لقبًا عالميًا ثالثًا على التوالي. وفي 2025 فاز OpTic ببطولتي Champs وكأس العالم."
+    ],
+    "analysis": [
+     "يُظهر المسار عبر الجهة السفلى والفوز الواضح على FaZe، الذي هزمه في Champs، قدرة OpTic على الرد. وينقذ اللقب موسمًا كان يمكن أن ينتهي بخيبة.",
+     "بالنسبة لـTeam Heretics يؤكد النهائي تقدّمه. وبالنسبة للبطولة، يكشف OpTic حدود بطولة الأندية: يمكن لنادٍ متخصص في لعبة واحدة الفوز ببطولة دون التأثير في الترتيب العام."
+    ],
+    "watch": [
+     "موسم CDL 2027 على Modern Warfare 4.",
+     "قرارات OpTic بشأن التشكيلة في فترة التوقف."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "OpTic Gaming在2026年电竞世界杯《使命召唤：黑色行动7》决赛中以5比3击败Team Heretics，成功卫冕。",
+     "OpTic先以2比0领先，Heretics扳成2比2，OpTic再以4比2拿到赛点，Heretics在搜索与摧毁中扳回第三图（ReeaL完成1打3），最终OpTic在Den地图的据点争夺中锁定胜局。",
+     "晋级之路：首战负于100 Thieves早早落入败者组，四分之一决赛4比0击败FaZe，半决赛4比3战胜100 Thieves。",
+     "OpTic从100万美元奖金池中获得40万美元。Shotzzy连续第二年当选MVP（额外奖金2.5万美元）。",
+     "OpTic拿下使命召唤项目的1000分，但由于未参加其他项目，不计入俱乐部总排名。"
+    ],
+    "ctx": [
+     "7月19日，OpTic Texas在拉斯维加斯CDL冠军赛决赛中2比5负于FaZe Vegas，错失世界冠军三连冠。2025年OpTic曾包揽冠军赛和电竞世界杯冠军。"
+    ],
+    "analysis": [
+     "从败者组杀出并完胜冠军赛上击败自己的FaZe，体现了OpTic的反弹能力。这座冠军挽救了一个可能以失望收场的赛季。",
+     "对Team Heretics而言，打进决赛证明了其进步。对电竞世界杯而言，OpTic的例子说明了俱乐部锦标赛的局限：专注单一项目的俱乐部即使夺冠，也无法影响总排名。"
+    ],
+    "watch": [
+     "基于《现代战争4》的2027年CDL赛季。",
+     "OpTic休赛期的阵容决定。"
+    ]
+   }
   },
   {
    "date": "2026-08-08",
@@ -10207,7 +10767,87 @@
    "take_ar": "تبقى الصين متفوقة في Honor of Kings، لكن فتح البطولة لفرق Arena of Valor يمهد لمشهد أكثر عالمية.",
    "title_zh": "王者荣耀：快手电竞（Kuaishou Gaming）七局击败AG.AL登顶",
    "body_zh": "快手电竞在巴黎王者荣耀世界杯决赛中4-3击败卫冕冠军AG.AL。这是首届在沙特以外举办的赛事，也让YiNuo错失第三个EWC冠军。",
-   "take_zh": "中国在王者荣耀上依然无可撼动，但向Arena of Valor战队开放赛事，为更国际化的赛场铺平了道路。"
+   "take_zh": "中国在王者荣耀上依然无可撼动，但向Arena of Valor战队开放赛事，为更国际化的赛场铺平了道路。",
+   "deep": {
+    "facts": [
+     "Kuaishou Gaming (KSG) bat AG.AL 4-3 en finale de l’Honor of Kings World Cup de l’Esports World Cup 2026. AG.AL, tenant du titre, n’avait perdu aucune finale depuis trois ans.",
+     "KSG a gagné la première manche, AG.AL a égalisé grâce à un Storm Dragon pris après 22 minutes, KSG a repris l’avantage en 13 minutes, et la série est allée jusqu’à 3-3.",
+     "La septième manche s’est jouée en « Ultimate Battle » : les entraîneurs choisissent leurs héros sans voir ceux de l’adversaire. KSG l’a emportée.",
+     "Le jungler de KSG, He « JuHao » Weijia, est élu MVP (25 000 $), récompensé pour son agressivité et ses smites décisifs.",
+     "KSG touche 600 000 $ et 1 000 points pour le classement des clubs ; AG.AL, deuxième, reçoit 360 000 $ et 750 points."
+    ],
+    "ctx": [
+     "Honor of Kings est l’un des jeux mobiles les plus populaires en Chine. Pendant la même semaine, un match d’exhibition réunissait des stars d’Honor of Kings et d’Arena of Valor, sa version internationale."
+    ],
+    "analysis": [
+     "La défaite d’AG.AL met fin à une série impressionnante, mais les 750 points de la deuxième place compteront dans sa victoire finale au Club Championship. Dans ce classement, une finale perdue vaut presque une victoire.",
+     "Le format « Ultimate Battle » en manche décisive ajoute une part d’incertitude qui avantage les équipes les plus polyvalentes. KSG a montré la plus grande profondeur de héros."
+    ],
+    "watch": [
+     "La suite de la saison chinoise d’Honor of Kings.",
+     "L’ouverture internationale du jeu via Arena of Valor."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Kuaishou Gaming (KSG) beat AG.AL 4-3 in the Honor of Kings World Cup final at Esports World Cup 2026. Defending champions AG.AL had not lost a title match in three years.",
+     "KSG won game one, AG.AL levelled after taking a Storm Dragon at 22 minutes, KSG went ahead again in 13 minutes, and the series went to 3-3.",
+     "Game seven was an Ultimate Battle: coaches pick heroes without seeing the opponent’s picks. KSG won it.",
+     "KSG jungler He “JuHao” Weijia was named MVP ($25,000) for his aggression and key smites.",
+     "KSG earns $600,000 and 1,000 club points; runner-up AG.AL receives $360,000 and 750 points."
+    ],
+    "ctx": [
+     "Honor of Kings is one of China’s most popular mobile games. The same week, a showmatch brought together stars of Honor of Kings and Arena of Valor, its international version."
+    ],
+    "analysis": [
+     "The loss ends an impressive AG.AL streak, but the 750 runner-up points counted towards its eventual Club Championship win. In that ranking, a lost final is worth almost as much as a win.",
+     "An Ultimate Battle decider adds uncertainty that favours the most versatile teams. KSG showed the greatest hero depth."
+    ],
+    "watch": [
+     "The rest of the Chinese Honor of Kings season.",
+     "The game’s international opening through Arena of Valor."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب Kuaishou Gaming (KSG) على AG.AL بنتيجة 4-3 في نهائي كأس العالم Honor of Kings ضمن كأس العالم للرياضات الإلكترونية 2026. ولم يكن AG.AL، حامل اللقب، قد خسر أي نهائي منذ ثلاث سنوات.",
+     "فاز KSG بالمباراة الأولى، وعادل AG.AL بعد السيطرة على Storm Dragon في الدقيقة 22، ثم تقدم KSG مجددًا في 13 دقيقة، ووصلت السلسلة إلى 3-3.",
+     "أُقيمت المباراة السابعة بنظام Ultimate Battle، حيث يختار المدربون الأبطال دون رؤية اختيارات الخصم، وفاز بها KSG.",
+     "اختير لاعب الأدغال في KSG ‏He «JuHao» Weijia أفضل لاعب (25,000 دولار) لهجومه وحسمه للأهداف.",
+     "يحصل KSG على 600,000 دولار و1,000 نقطة في ترتيب الأندية، وAG.AL الوصيف على 360,000 دولار و750 نقطة."
+    ],
+    "ctx": [
+     "Honor of Kings هي من أشهر ألعاب الهواتف في الصين. وفي الأسبوع نفسه أقيمت مباراة استعراضية جمعت نجوم Honor of Kings وArena of Valor، نسختها الدولية."
+    ],
+    "analysis": [
+     "تنهي الخسارة سلسلة رائعة لـAG.AL، لكن نقاط الوصافة الـ750 أسهمت في فوزه النهائي ببطولة الأندية، إذ يكاد النهائي الخاسر يساوي الفوز في هذا الترتيب.",
+     "يضيف نظام Ultimate Battle في المباراة الحاسمة عنصر مفاجأة يخدم الفرق الأكثر تنوعًا، وقد أظهر KSG أكبر عمق في الأبطال."
+    ],
+    "watch": [
+     "بقية موسم Honor of Kings الصيني.",
+     "الانفتاح الدولي للعبة عبر Arena of Valor."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "快手电竞（KSG）在2026年电竞世界杯王者荣耀世界杯决赛中以4比3击败AG.AL。卫冕冠军AG.AL此前三年未输过一场决赛。",
+     "KSG拿下首局，AG.AL在第22分钟拿下风暴龙王扳平，KSG用13分钟再度领先，系列赛一路打到3比3。",
+     "第七局采用巅峰对决模式：教练在看不到对方选择的情况下选英雄。KSG赢下决胜局。",
+     "KSG打野He “JuHao” Weijia凭借积极的节奏和关键惩戒当选MVP（2.5万美元）。",
+     "KSG获得60万美元和1000点俱乐部积分；亚军AG.AL获得36万美元和750分。"
+    ],
+    "ctx": [
+     "王者荣耀是中国最受欢迎的手机游戏之一。同一周，王者荣耀与其国际版Arena of Valor的明星选手进行了表演赛。"
+    ],
+    "analysis": [
+     "这场失利终结了AG.AL的惊人纪录，但亚军的750分为其最终夺得俱乐部锦标赛冠军作出贡献。在这一排名中，输掉决赛几乎与夺冠同样有价值。",
+     "决胜局的巅峰对决模式增加了不确定性，有利于英雄池更深的队伍，而KSG展现了最强的英雄储备。"
+    ],
+    "watch": [
+     "王者荣耀国内赛季的后续比赛。",
+     "游戏通过Arena of Valor走向国际。"
+    ]
+   }
   },
   {
    "date": "2026-08-08",
@@ -10229,7 +10869,87 @@
    "take_ar": "يجلب هذا اللقب نقاطًا ثمينة لـ AG.AL الذي سيتوج لاحقًا ببطولة الأندية: كل لعبة لها وزنها.",
    "title_zh": "EWC铁拳8：M. Zubair从最后机会预选赛一路杀到冠军",
    "body_zh": "从最后机会预选赛杀出的巴基斯坦选手Khawaja “M. Zubair” Muhammad Zubair在总决赛中5-0横扫LowHigh，为AG.AL拿下本届赛事首冠。",
-   "take_zh": "这座冠军为最终赢得俱乐部冠军的AG.AL带来宝贵积分：每个冠军都很重要。"
+   "take_zh": "这座冠军为最终赢得俱乐部冠军的AG.AL带来宝贵积分：每个冠军都很重要。",
+   "deep": {
+    "facts": [
+     "Le 8 août au Paris Expo Porte de Versailles, le Pakistanais Khawaja « M. Zubair » Muhammad Zubair (AG.AL) remporte le tournoi Tekken 8 de l’Esports World Cup 2026 en battant le Coréen LowHigh 5-0 en grande finale.",
+     "Quasiment inconnu au niveau international, il avait échoué aux qualifications et n’est entré dans le tournoi que par le Last Chance Qualifier. Selon ProPakistani, il n’a plus perdu un seul set ensuite.",
+     "En demi-finale, il a battu son compatriote Arslan Ash 5-4 ; en finale, son Dragunov n’a laissé aucune chance au Bryan de LowHigh, ancien vainqueur de l’EVO et finaliste de l’EWC 2025.",
+     "Il remporte la plus grosse part d’une dotation d’un million de dollars et le prix Jafonso, réservé aux champions venus du Last Chance Qualifier.",
+     "Ses 1 000 points, ajoutés aux 750 d’Honor of Kings, portent AG.AL à 3 350 points et en tête du classement des clubs, devant Team Falcons (2 900)."
+    ],
+    "ctx": [
+     "Le prix Jafonso porte le nom de João « Jafonso » Vasconcelos, vainqueur d’EA Sports FC 24 à l’EWC 2024 après être passé par le Last Chance Qualifier. KIWOOM DRX entre au classement des clubs grâce à la deuxième place de LowHigh."
+    ],
+    "analysis": [
+     "Le parcours de M. Zubair confirme la profondeur exceptionnelle du Pakistan sur Tekken : après Arslan Ash, une nouvelle génération arrive au sommet. Le Last Chance Qualifier montre aussi son utilité en ouvrant la porte à des talents inconnus.",
+     "Pour AG.AL, ce titre est un tournant : il fait passer le club en tête du classement pour la première fois de l’édition. Chaque discipline, même individuelle, peut décider du Club Championship."
+    ],
+    "watch": [
+     "Les résultats de M. Zubair à l’EVO et sur le Tekken World Tour.",
+     "La réponse de LowHigh et d’Arslan Ash."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 8 August at Paris Expo Porte de Versailles, Pakistan’s Khawaja “M. Zubair” Muhammad Zubair (AG.AL) won the Esports World Cup 2026 Tekken 8 event, beating Korea’s LowHigh 5-0 in the grand final.",
+     "Virtually unknown internationally, he had failed to qualify and entered only through the Last Chance Qualifier. According to ProPakistani, he did not drop a set after that.",
+     "In the semi-final he beat compatriot Arslan Ash 5-4; in the final his Dragunov gave no room to the Bryan of LowHigh, a former EVO winner and EWC 2025 runner-up.",
+     "He takes the largest share of a $1 million prize pool and the Jafonso Award, reserved for champions who came through the Last Chance Qualifier.",
+     "His 1,000 points, added to 750 from Honor of Kings, take AG.AL to 3,350 points and top of the club standings, ahead of Team Falcons (2,900)."
+    ],
+    "ctx": [
+     "The Jafonso Award is named after João “Jafonso” Vasconcelos, EA Sports FC 24 winner at EWC 2024 after coming through the Last Chance Qualifier. KIWOOM DRX enters the club standings thanks to LowHigh’s second place."
+    ],
+    "analysis": [
+     "M. Zubair’s run confirms Pakistan’s exceptional depth in Tekken: after Arslan Ash, a new generation is reaching the top. The Last Chance Qualifier also proves its value by opening the door to unknown talent.",
+     "For AG.AL, the title is a turning point: it puts the club top of the standings for the first time this edition. Every discipline, even a solo one, can decide the Club Championship."
+    ],
+    "watch": [
+     "M. Zubair’s results at EVO and on the Tekken World Tour.",
+     "How LowHigh and Arslan Ash respond."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 8 أغسطس في Paris Expo Porte de Versailles، فاز الباكستاني خواجة «M. Zubair» محمد زبير (AG.AL) ببطولة Tekken 8 في كأس العالم للرياضات الإلكترونية 2026، بعد تغلبه على الكوري LowHigh بنتيجة 5-0 في النهائي الكبير.",
+     "كان شبه مجهول دوليًا، وقد فشل في التصفيات ولم يدخل البطولة إلا عبر تصفيات الفرصة الأخيرة، وبحسب ProPakistani لم يخسر أي مجموعة بعدها.",
+     "في نصف النهائي تغلّب على مواطنه Arslan Ash بنتيجة 5-4، وفي النهائي لم تترك شخصيته Dragunov أي فرصة لشخصية Bryan التي يلعب بها LowHigh، البطل السابق في EVO ووصيف نسخة 2025.",
+     "نال النصيب الأكبر من جوائز بقيمة مليون دولار، وجائزة Jafonso المخصصة للأبطال القادمين من تصفيات الفرصة الأخيرة.",
+     "رفعت نقاطه الـ1,000، مع 750 من Honor of Kings، رصيد AG.AL إلى 3,350 نقطة وإلى صدارة ترتيب الأندية أمام Team Falcons (2,900)."
+    ],
+    "ctx": [
+     "تحمل جائزة Jafonso اسم جواو «Jafonso» فاسكونسيلوس، بطل EA Sports FC 24 في نسخة 2024 بعد مروره بتصفيات الفرصة الأخيرة. ودخل KIWOOM DRX ترتيب الأندية بفضل وصافة LowHigh."
+    ],
+    "analysis": [
+     "يؤكد مسار M. Zubair العمق الاستثنائي لباكستان في Tekken: فبعد Arslan Ash يصل جيل جديد إلى القمة. كما تثبت تصفيات الفرصة الأخيرة جدواها بفتح الباب أمام مواهب مجهولة.",
+     "بالنسبة لـAG.AL، شكّل اللقب نقطة تحول إذ وضع النادي في الصدارة لأول مرة في هذه النسخة. فكل لعبة، حتى الفردية، قد تحسم بطولة الأندية."
+    ],
+    "watch": [
+     "نتائج M. Zubair في EVO وTekken World Tour.",
+     "ردّ LowHigh وArslan Ash."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "8月8日在巴黎凡尔赛门展览中心，巴基斯坦选手Khawaja “M. Zubair” Muhammad Zubair（AG.AL）在总决赛中5比0击败韩国选手LowHigh，夺得2026年电竞世界杯《铁拳8》冠军。",
+     "他此前在国际赛场几乎默默无闻，预选赛失利后只能通过最终入围赛进入正赛。据ProPakistani报道，此后他一局未失。",
+     "半决赛他以5比4击败同胞Arslan Ash；决赛中他的Dragunov让LowHigh的Bryan毫无还手之力，而LowHigh是前EVO冠军和2025年电竞世界杯亚军。",
+     "他拿走100万美元奖金池中的最大份额，并获得专为最终入围赛出身冠军设立的Jafonso奖。",
+     "他的1000分加上王者荣耀的750分，让AG.AL以3350分登顶俱乐部积分榜，领先Team Falcons（2900分）。"
+    ],
+    "ctx": [
+     "Jafonso奖以João “Jafonso” Vasconcelos命名，他在2024年电竞世界杯经最终入围赛晋级后夺得EA Sports FC 24冠军。KIWOOM DRX凭借LowHigh的亚军进入俱乐部积分榜。"
+    ],
+    "analysis": [
+     "M. Zubair的夺冠之路再次证明巴基斯坦在铁拳项目上的惊人深度：继Arslan Ash之后，新一代选手已登上巅峰。最终入围赛也证明了其价值，为无名天才打开了大门。",
+     "对AG.AL而言，这座冠军是转折点：俱乐部本届首次登顶积分榜。每个项目，即使是个人项目，都可能决定俱乐部锦标赛的归属。"
+    ],
+    "watch": [
+     "M. Zubair在EVO和铁拳世界巡回赛上的表现。",
+     "LowHigh和Arslan Ash的回应。"
+    ]
+   }
   },
   {
    "date": "2026-08-07",
@@ -10251,7 +10971,87 @@
    "take_ar": "حالة نموذجية لتكلفة دخول CS2 دون نتائج سريعة. وتعيد Gentle Mates تركيز مواردها على Valorant وRocket League.",
    "title_zh": "Gentle Mates进入反恐精英不到一年即宣布退出",
    "body_zh": "Gotaga的俱乐部解散了其西班牙阵容，该阵容重新启用Iberian Soul的名称。Gotaga解释称，该分部每年花费高达100万美元，无缘Major使这笔投资无法收回。",
-   "take_zh": "这是在CS2缺乏快速成绩时进入成本过高的典型案例。Gentle Mates将资源重新集中到无畏契约和火箭联盟。"
+   "take_zh": "这是在CS2缺乏快速成绩时进入成本过高的典型案例。Gentle Mates将资源重新集中到无畏契约和火箭联盟。",
+   "deep": {
+    "facts": [
+     "Le 7 août 2026, Gentle Mates a annoncé sur X la fin de son aventure sur Counter-Strike 2, moins d’un an après son arrivée en septembre 2025 avec un noyau espagnol.",
+     "Environ un mois plus tôt, le club avait vendu son AWPer Antonio « MartinezSa » Martinez à HEROIC.",
+     "Selon Gotaga, cofondateur de Vitality et dirigeant de Gentle Mates, la section coûtait jusqu’à un million de dollars par an ; sans qualification au Major, cet investissement ne pouvait pas être rentabilisé.",
+     "L’équipe pouvait battre des adversaires plus forts mais n’a jamais atteint un Major.",
+     "Les joueurs, désormais sans club, jouent sous le nom Iberian Soul avec un AWPer remplaçant. Ils ont indiqué à HLTV être en discussion avec des organisations ; SunPayus est une piste pour le poste d’AWPer."
+    ],
+    "ctx": [
+     "Gentle Mates reste présent sur Valorant et Call of Duty, et entretient une rivalité médiatique avec Vitality. Le club avait aussi une équipe Rocket League dans le top 8 de l’EWC 2026."
+    ],
+    "analysis": [
+     "Le cas Gentle Mates montre le coût d’entrée élevé sur CS2 : salaires, déplacements et staff pèsent lourd, alors que les revenus dépendent surtout de la présence dans les grands tournois. Sans Major, l’équation devient intenable.",
+     "Le retrait recentre le club sur des jeux où il a plus de visibilité, notamment auprès du public français. C’est une décision de gestion prudente, mais qui prive la scène CS2 française d’une deuxième organisation forte derrière Vitality."
+    ],
+    "watch": [
+     "La future organisation des joueurs d’Iberian Soul.",
+     "Un éventuel retour de Gentle Mates sur CS2 avec un autre projet."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 7 August 2026, Gentle Mates announced on X the end of its Counter-Strike 2 adventure, less than a year after arriving in September 2025 with a Spanish core.",
+     "About a month earlier, the club had sold AWPer Antonio “MartinezSa” Martinez to HEROIC.",
+     "According to Gotaga, Vitality co-founder and Gentle Mates CEO, the division cost up to $1 million a year; without Major qualification, that investment could not be recouped.",
+     "The team could beat stronger opponents but never reached a Major.",
+     "The players, now without a club, compete as Iberian Soul with a stand-in AWPer. They told HLTV they are in talks with organisations; SunPayus is an option for the AWP role."
+    ],
+    "ctx": [
+     "Gentle Mates remains in Valorant and Call of Duty and keeps a high-profile rivalry with Vitality. The club also had a Rocket League team in the EWC 2026 top eight."
+    ],
+    "analysis": [
+     "Gentle Mates shows CS2’s high cost of entry: salaries, travel and staff weigh heavily, while revenue depends mostly on reaching big events. Without a Major, the maths stops working.",
+     "The exit refocuses the club on games where it has more visibility, especially with French fans. It is a prudent decision, but it deprives the French CS2 scene of a second strong organisation behind Vitality."
+    ],
+    "watch": [
+     "The Iberian Soul players’ next organisation.",
+     "A possible Gentle Mates return to CS2 with a different project."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 7 أغسطس 2026 أعلنت Gentle Mates عبر X نهاية مغامرتها في Counter-Strike 2، بعد أقل من عام على دخولها في سبتمبر 2025 بنواة إسبانية.",
+     "قبل نحو شهر كان النادي قد باع قناصه أنطونيو «MartinezSa» مارتينيز إلى HEROIC.",
+     "بحسب Gotaga، الشريك المؤسس لـVitality والرئيس التنفيذي لـGentle Mates، كان القسم يكلف حتى مليون دولار سنويًا، ولم يكن ممكنًا استرداد ذلك دون التأهل إلى الماجور.",
+     "كان الفريق قادرًا على هزيمة منافسين أقوى لكنه لم يبلغ أي ماجور.",
+     "يلعب اللاعبون، الذين أصبحوا بلا نادٍ، باسم Iberian Soul مع قناص بديل، وأبلغوا HLTV أنهم في محادثات مع منظمات، وأن SunPayus خيار لمركز القناص."
+    ],
+    "ctx": [
+     "تبقى Gentle Mates حاضرة في Valorant وCall of Duty، وتحافظ على تنافس إعلامي مع Vitality. كما كان للنادي فريق Rocket League ضمن الثمانية الأوائل في كأس العالم 2026."
+    ],
+    "analysis": [
+     "تُظهر حالة Gentle Mates كلفة الدخول المرتفعة في CS2: الرواتب والسفر والطاقم تثقل الميزانية، بينما تعتمد العائدات أساسًا على بلوغ البطولات الكبرى. ودون ماجور تصبح المعادلة غير قابلة للاستمرار.",
+     "يعيد الانسحاب تركيز النادي على ألعاب يحظى فيها بظهور أكبر، خصوصًا لدى الجمهور الفرنسي. قرار حكيم إداريًا، لكنه يحرم ساحة CS2 الفرنسية من منظمة قوية ثانية خلف Vitality."
+    ],
+    "watch": [
+     "المنظمة المقبلة للاعبي Iberian Soul.",
+     "عودة محتملة لـGentle Mates إلى CS2 بمشروع آخر."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年8月7日，Gentle Mates在X上宣布结束CS2项目，距其2025年9月以西班牙核心阵容进军该项目不到一年。",
+     "大约一个月前，俱乐部已将狙击手Antonio “MartinezSa” Martinez出售给HEROIC。",
+     "据Vitality联合创始人、Gentle Mates首席执行官Gotaga透露，该分部每年花费高达100万美元；无法晋级Major，这笔投入就无法收回。",
+     "这支队伍能击败更强的对手，但从未打进Major。",
+     "失去俱乐部的选手们以Iberian Soul名义参赛，并使用替补狙击手。他们向HLTV表示正在与多家组织洽谈，SunPayus是狙击手位置的人选之一。"
+    ],
+    "ctx": [
+     "Gentle Mates仍保留无畏契约和使命召唤项目，并与Vitality保持高关注度的竞争关系。该俱乐部的火箭联盟战队也打进了2026年电竞世界杯前八。"
+    ],
+    "analysis": [
+     "Gentle Mates的例子说明CS2入场成本之高：薪资、差旅和工作人员开支巨大，而收入主要取决于能否打进大赛。没有Major资格，账就算不过来。",
+     "退出后俱乐部将资源集中在曝光度更高、尤其受法国观众关注的项目上。这是审慎的管理决定，但也让法国CS2失去了Vitality之外的第二支强力组织。"
+    ],
+    "watch": [
+     "Iberian Soul选手的下一家东家。",
+     "Gentle Mates未来是否会以新项目重返CS2。"
+    ]
+   }
   },
   {
    "id": 176,
@@ -10273,7 +11073,87 @@
    "take_ar": "الموسم الأول من Warzone Resurgence Series يشهد فوز فريق أوروبي، وهي حلبة باتل رويال تستحق متابعة رعاة Call of Duty.",
    "title_zh": "EWC Warzone：G2 Esports赢得Resurgence Series",
    "body_zh": "在巴黎进行11局决赛后，G2 Esports力压其他15支队伍，获得25万美元。这套三人阵容曾以FiveFears之名在EWC 2025获得第17名，今年2月签约G2。",
-   "take_zh": "Warzone Resurgence Series首个赛季就迎来欧洲冠军：这是使命召唤赞助商值得关注的大逃杀赛事。"
+   "take_zh": "Warzone Resurgence Series首个赛季就迎来欧洲冠军：这是使命召唤赞助商值得关注的大逃杀赛事。",
+   "deep": {
+    "facts": [
+     "G2 Esports remporte le championnat Warzone Resurgence Series de l’Esports World Cup 2026 à l’Accor Arena, devant 15 autres équipes, au terme d’une finale en 11 parties.",
+     "G2 a atteint la balle de match à la 10e partie et conclu à la 11e sur Rebirth Island, en gagnant une situation à 3 contre 1 ; cinq équipes étaient en balle de match au début de cette dernière partie.",
+     "Avant l’événement, le trio n’avait jamais gagné une partie en LAN ; il en a gagné quatre à Paris. Le tournant : un 2 contre 1 d’Anziety face à Gentle Mates dans la 4e partie.",
+     "G2 touche 250 000 $ et 1 000 points ; Anziety, MVP, reçoit 25 000 $ de plus. T1 finit deuxième (150 000 $), JD Gaming troisième et Twisted Minds, tenant du titre, quatrième.",
+     "Sous le nom FiveFears, ces joueurs avaient fini 17e, c’est-à-dire derniers, à l’EWC 2025. Cythe joue avec ce groupe depuis quatre ans."
+    ],
+    "ctx": [
+     "Les deux grandes finales précédentes du circuit Resurgence, à la DreamHack Birmingham et en Alabama, s’étaient aussi décidées à la 11e partie. Twisted Minds et Team Falcons, vainqueur de la phase de survie, étaient les favoris."
+    ],
+    "analysis": [
+     "Passer de la dernière place à la victoire en un an montre la valeur d’un groupe stable : ces joueurs ont progressé ensemble, et G2 a misé sur eux au bon moment.",
+     "Le format en balle de match produit des fins très serrées et donne leur chance aux outsiders. Pour Activision, un circuit battle royale capable de tels scénarios est un atout pour attirer sponsors et spectateurs."
+    ],
+    "watch": [
+     "La capacité de G2 à confirmer sur le circuit Resurgence.",
+     "Le format du Warzone à l’EWC 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "G2 Esports win the Warzone Resurgence Series championship at Esports World Cup 2026 at the Accor Arena, ahead of 15 other teams, after an 11-game final.",
+     "G2 reached match point in game 10 and closed it out in game 11 on Rebirth Island, winning a 3v1; five teams were on match point at the start of that last game.",
+     "Before the event the trio had never won a LAN game; it won four in Paris. The turning point: an Anziety 2v1 against Gentle Mates in game 4.",
+     "G2 earns $250,000 and 1,000 points; MVP Anziety receives an extra $25,000. T1 finished second ($150,000), JD Gaming third and defending champions Twisted Minds fourth.",
+     "As FiveFears, these players finished 17th, last, at EWC 2025. Cythe has played with this group for four years."
+    ],
+    "ctx": [
+     "The circuit’s two previous Resurgence grand finals, at DreamHack Birmingham and in Alabama, were also decided in game 11. Twisted Minds and Survival Stage winners Team Falcons were the favourites."
+    ],
+    "analysis": [
+     "Going from last place to the title in a year shows the value of a stable group: these players improved together, and G2 backed them at the right time.",
+     "The match-point format produces tight finishes and gives underdogs a chance. For Activision, a battle royale circuit capable of such storylines helps attract sponsors and viewers."
+    ],
+    "watch": [
+     "Whether G2 can confirm on the Resurgence circuit.",
+     "The Warzone format at EWC 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز G2 Esports ببطولة Warzone Resurgence Series في كأس العالم للرياضات الإلكترونية 2026 في Accor Arena، متقدمًا على 15 فريقًا، بعد نهائي من 11 مباراة.",
+     "بلغ G2 نقطة الحسم في المباراة العاشرة وحسم اللقب في الحادية عشرة على Rebirth Island بالفوز في موقف ثلاثة ضد واحد، وكانت خمسة فرق في نقطة الحسم مع بداية هذه المباراة.",
+     "قبل البطولة لم يكن الثلاثي قد فاز بأي مباراة حضورية، ففاز بأربع في باريس. وكانت نقطة التحول حسم Anziety لموقف اثنين ضد واحد أمام Gentle Mates في المباراة الرابعة.",
+     "يحصل G2 على 250,000 دولار و1,000 نقطة، وينال Anziety، أفضل لاعب، 25,000 دولار إضافية. وحلّ T1 ثانيًا (150,000 دولار) وJD Gaming ثالثًا وTwisted Minds حامل اللقب رابعًا.",
+     "باسم FiveFears أنهى هؤلاء اللاعبون نسخة 2025 في المركز 17 والأخير. ويلعب Cythe مع هذه المجموعة منذ أربع سنوات."
+    ],
+    "ctx": [
+     "حُسم النهائيان السابقان لدائرة Resurgence، في DreamHack برمنغهام وألاباما، في المباراة الحادية عشرة أيضًا. وكان Twisted Minds وTeam Falcons، الفائز بمرحلة البقاء، المرشحين."
+    ],
+    "analysis": [
+     "الانتقال من المركز الأخير إلى اللقب في عام يُظهر قيمة المجموعة المستقرة: فقد تطور هؤلاء اللاعبون معًا وراهن عليهم G2 في الوقت المناسب.",
+     "تنتج صيغة نقطة الحسم نهايات متقاربة وتمنح الفرق المغمورة فرصة. وبالنسبة لـActivision، تساعد دائرة باتل رويال بهذه السيناريوهات على جذب الرعاة والمشاهدين."
+    ],
+    "watch": [
+     "قدرة G2 على تأكيد مستواه في دائرة Resurgence.",
+     "صيغة Warzone في نسخة 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "G2 Esports在Accor Arena举行的2026年电竞世界杯战区复苏系列赛中力压其余15支队伍夺冠，决赛共进行11局。",
+     "G2在第10局进入赛点，第11局在复活岛赢下一场3打1锁定冠军；最后一局开始时共有五支队伍处于赛点。",
+     "赛前这支三人组从未赢过线下比赛的任何一局，在巴黎却赢了四局。转折点是第4局Anziety对阵Gentle Mates完成1打2。",
+     "G2获得25万美元和1000分；MVP Anziety额外获得2.5万美元。T1获得亚军（15万美元），JD Gaming第三，卫冕冠军Twisted Minds第四。",
+     "这批选手曾以FiveFears名义在2025年电竞世界杯排名第17，也就是垫底。Cythe已与这个团队共事四年。"
+    ],
+    "ctx": [
+     "复苏系列赛此前在DreamHack伯明翰和阿拉巴马的两次总决赛也都在第11局决出胜负。Twisted Minds和生存阶段胜者Team Falcons是热门。"
+    ],
+    "analysis": [
+     "一年内从垫底到夺冠，说明稳定团队的价值：选手们共同成长，G2也在正确的时机押注了他们。",
+     "赛点制带来极其胶着的结局，也给黑马机会。对动视而言，能产生这类故事的大逃杀赛事有助于吸引赞助商和观众。"
+    ],
+    "watch": [
+     "G2能否在复苏系列赛中延续表现。",
+     "2027年电竞世界杯的战区赛制。"
+    ]
+   }
   },
   {
    "date": "2026-08-02",
@@ -10295,7 +11175,87 @@
    "take_ar": "يخسر Twisted Minds نهائيًا جديدًا: النادي السعودي حاضر دائمًا في القمة لكنه لا ينجح في الحسم.",
    "title_zh": "ZETA DIVISION在巴黎赢得OWCS季中冠军赛",
    "body_zh": "在电竞世界杯决赛中，这支日本战队以4-2击败Twisted Minds，捧起首个国际冠军奖杯。",
-   "take_zh": "Twisted Minds再次倒在决赛：这家沙特俱乐部常驻顶端，却总差临门一脚。"
+   "take_zh": "Twisted Minds再次倒在决赛：这家沙特俱乐部常驻顶端，却总差临门一脚。",
+   "deep": {
+    "facts": [
+     "ZETA DIVISION bat Twisted Minds 4-2 en finale (BO7) du Midseason Championship de l’Overwatch Champions Series à l’Esports World Cup 2026 à Paris.",
+     "Les quatre premières cartes ont été gagnées par l’équipe qui les avait choisies ; ZETA a remporté la cinquième, puis la sixième sur Eichenwald, son choix.",
+     "En route vers la finale, ZETA n’a perdu qu’une carte, contre Geekay Esports. En demi-finale, ZETA a éliminé T1, qui a ensuite battu Weibo Gaming 3-0 pour la troisième place.",
+     "ZETA touche 400 000 $ et 1 000 points ; Twisted Minds 180 000 $ et 750 points ; T1 100 000 $. Kim « shu » Jin-seo est élu MVP (25 000 $).",
+     "Proper remporte son deuxième titre Overwatch à l’EWC après celui de 2025 avec Team Falcons, où il était MVP. Viol2t, ancien champion de l’Overwatch League, gagne son premier trophée avec ZETA."
+    ],
+    "ctx": [
+     "C’est le premier titre international majeur du club japonais sur Overwatch. Twisted Minds, club saoudien, échoue une nouvelle fois en finale."
+    ],
+    "analysis": [
+     "L’arrivée de Proper, champion en titre, a fait de ZETA un prétendant immédiat : le recrutement d’un joueur décisif reste le moyen le plus rapide de passer un cap.",
+     "Pour Twisted Minds, la régularité au sommet est réelle mais les finales perdues s’accumulent. Le club gagne toutefois des points précieux au classement des clubs, où il passe neuvième."
+    ],
+    "watch": [
+     "Les finales mondiales OWCS de fin d’année.",
+     "La capacité de Twisted Minds à enfin gagner une finale."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "ZETA DIVISION beat Twisted Minds 4-2 in the Bo7 final of the Overwatch Champions Series Midseason Championship at Esports World Cup 2026 in Paris.",
+     "The first four maps went to the team that picked them; ZETA won the fifth, then the sixth on its Eichenwald pick.",
+     "On the way to the final ZETA dropped only one map, to Geekay Esports. In the semi-final ZETA eliminated T1, who then beat Weibo Gaming 3-0 for third.",
+     "ZETA earns $400,000 and 1,000 points; Twisted Minds $180,000 and 750 points; T1 $100,000. Kim “shu” Jin-seo is MVP ($25,000).",
+     "Proper wins his second EWC Overwatch title after 2025 with Team Falcons, where he was MVP. Viol2t, a former Overwatch League champion, lifts his first trophy with ZETA."
+    ],
+    "ctx": [
+     "It is the Japanese club’s first major international Overwatch title. Saudi club Twisted Minds falls in a final once again."
+    ],
+    "analysis": [
+     "Signing Proper, the reigning champion, made ZETA an instant contender: recruiting a decisive player remains the fastest way to step up.",
+     "For Twisted Minds, consistency at the top is real but lost finals keep piling up. The club still gains valuable club-standings points, moving up to ninth."
+    ],
+    "watch": [
+     "The year-end OWCS World Finals.",
+     "Whether Twisted Minds can finally win a final."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب ZETA DIVISION على Twisted Minds بنتيجة 4-2 في نهائي (من سبع خرائط) Midseason Championship ضمن Overwatch Champions Series في كأس العالم للرياضات الإلكترونية 2026 بباريس.",
+     "فاز كل فريق بالخرائط التي اختارها في الخرائط الأربع الأولى، ثم فاز ZETA بالخامسة وبالسادسة على Eichenwald التي اختارها.",
+     "في طريقه إلى النهائي لم يخسر ZETA سوى خريطة واحدة أمام Geekay Esports. وأقصى في نصف النهائي T1 الذي تغلّب بعدها على Weibo Gaming بنتيجة 3-0 على المركز الثالث.",
+     "يحصل ZETA على 400,000 دولار و1,000 نقطة، وTwisted Minds على 180,000 دولار و750 نقطة، وT1 على 100,000 دولار. واختير كيم «shu» جين-سو أفضل لاعب (25,000 دولار).",
+     "يحرز Proper لقبه الثاني في Overwatch بكأس العالم بعد لقب 2025 مع Team Falcons حين كان أفضل لاعب، فيما يرفع Viol2t، البطل السابق لـOverwatch League، أول كأس مع ZETA."
+    ],
+    "ctx": [
+     "هذا أول لقب دولي كبير للنادي الياباني في Overwatch. ويخسر النادي السعودي Twisted Minds نهائيًا جديدًا."
+    ],
+    "analysis": [
+     "جعل التعاقد مع Proper، حامل اللقب، فريق ZETA منافسًا فوريًا، فاستقطاب لاعب حاسم يبقى أسرع طريق للارتقاء.",
+     "بالنسبة لـTwisted Minds، الثبات في القمة حقيقي لكن النهائيات الخاسرة تتراكم. ومع ذلك يكسب النادي نقاطًا ثمينة في ترتيب الأندية ويصعد إلى المركز التاسع."
+    ],
+    "watch": [
+     "نهائيات OWCS العالمية في نهاية العام.",
+     "قدرة Twisted Minds على الفوز أخيرًا بنهائي."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "ZETA DIVISION在巴黎2026年电竞世界杯守望先锋冠军系列赛季中冠军赛决赛（BO7）中以4比2击败Twisted Minds。",
+     "前四张地图均由选图方获胜；ZETA拿下第五图，随后在自选的艾兴瓦尔德拿下第六图。",
+     "晋级决赛途中ZETA只输给Geekay Esports一张图。半决赛ZETA淘汰T1，后者在季军赛3比0战胜Weibo Gaming。",
+     "ZETA获得40万美元和1000分；Twisted Minds获得18万美元和750分；T1获得10万美元。Kim “shu” Jin-seo当选MVP（2.5万美元）。",
+     "Proper继2025年随Team Falcons夺冠并当选MVP后，第二次赢得电竞世界杯守望先锋冠军。前守望先锋联赛冠军Viol2t随ZETA首次捧杯。"
+    ],
+    "ctx": [
+     "这是这家日本俱乐部在守望先锋项目上的首个国际大赛冠军。沙特俱乐部Twisted Minds再次倒在决赛。"
+    ],
+    "analysis": [
+     "引进卫冕冠军Proper让ZETA立刻成为争冠者：招募决定性选手仍是最快的提升方式。",
+     "Twisted Minds在顶端的稳定性毋庸置疑，但输掉的决赛越来越多。不过俱乐部仍在俱乐部积分榜上获得宝贵积分，升至第九。"
+    ],
+    "watch": [
+     "年底的OWCS世界总决赛。",
+     "Twisted Minds能否终于赢下一场决赛。"
+    ]
+   }
   },
   {
    "date": "2026-08-02",
@@ -10317,7 +11277,87 @@
    "take_ar": "لقب أول جاء أسرع من المتوقع لهذه التشكيلة التي ستحرز لاحقًا IEM Beijing.",
    "title_zh": "BLAST Bounty夏季赛：MOUZ 3-1击败Spirit，17个月来首冠",
    "body_zh": "重组后的MOUZ在马耳他夺冠，Spinx当选MVP。俱乐部自2025年PGL Cluj-Napoca以来未曾夺冠。",
-   "take_zh": "新阵容的首冠来得比预期更早，此后它还将拿下IEM北京。"
+   "take_zh": "新阵容的首冠来得比预期更早，此后它还将拿下IEM北京。",
+   "deep": {
+    "facts": [
+     "MOUZ bat Team Spirit 3-1 en finale de la BLAST Bounty Summer 2026, premier tournoi CS2 de premier rang depuis le Major de Cologne.",
+     "Dust2 (choix de Spirit) : 13-8 pour MOUZ, avec un grand Spinx. Mirage (choix de MOUZ) : 13-4, donk étant muselé.",
+     "Ancient (choix de Spirit) : Spirit réduit l’écart 13-9 grâce à une remontée côté CT menée par donk. Nuke : MOUZ conclut 13-10.",
+     "Avant le Major, MOUZ a confié le rôle de capitaine en jeu à xertioN ; selon Strafe, le choix a payé.",
+     "La recrue Oldřich « PR » Nový, pour son premier grand tournoi avec MOUZ, réalise 57 éliminations dans la finale, une de moins que donk."
+    ],
+    "ctx": [
+     "MOUZ sortait d’un Major de Cologne décevant. Vitality avait dominé le début de saison 2026, mais les résultats de l’été montraient que sa position n’était plus assurée."
+    ],
+    "analysis": [
+     "Gagner aussi vite avec un effectif remanié valide le changement de capitaine et le recrutement de PR. MOUZ redevient un candidat crédible aux titres.",
+     "Battre Spirit et contenir donk sur deux cartes montre que Spirit n’est pas imbattable. Spirit prendra cependant sa revanche quelques semaines plus tard, en finale à Porto."
+    ],
+    "watch": [
+     "La régularité de MOUZ sur les grands tournois d’automne.",
+     "L’intégration de PR dans la durée."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "MOUZ beat Team Spirit 3-1 in the BLAST Bounty Summer 2026 final, the first S-tier CS2 event since the Cologne Major.",
+     "Dust2 (Spirit’s pick): 13-8 to MOUZ, with Spinx standing out. Mirage (MOUZ’s pick): 13-4, with donk held quiet.",
+     "Ancient (Spirit’s pick): Spirit pulled one back 13-9 thanks to a donk-led CT-side surge. Nuke: MOUZ closed it 13-10.",
+     "Before the Major, MOUZ handed the in-game leader role to xertioN; according to Strafe, the call has paid off.",
+     "New signing Oldřich “PR” Nový, in his first big event with MOUZ, recorded 57 kills in the final, one fewer than donk."
+    ],
+    "ctx": [
+     "MOUZ was coming off a disappointing Cologne Major. Vitality dominated early 2026, but summer results suggested its position was no longer secure."
+    ],
+    "analysis": [
+     "Winning so quickly with a reshaped roster validates the IGL change and PR’s signing. MOUZ is a credible title contender again.",
+     "Beating Spirit and containing donk on two maps shows Spirit is not unbeatable. Spirit got revenge a few weeks later, in the Porto final."
+    ],
+    "watch": [
+     "MOUZ’s consistency at the big autumn events.",
+     "How PR settles in over time."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب MOUZ على Team Spirit بنتيجة 3-1 في نهائي BLAST Bounty Summer 2026، أول بطولة CS2 من الفئة العليا منذ ماجور كولونيا.",
+     "Dust2 (اختيار Spirit): ‏13-8 لـMOUZ مع تألق Spinx. وMirage (اختيار MOUZ): ‏13-4 مع تحييد donk.",
+     "Ancient (اختيار Spirit): قلّص Spirit الفارق 13-9 بفضل انتفاضة في جانب CT قادها donk. وNuke: حسم MOUZ السلسلة 13-10.",
+     "قبل الماجور منح MOUZ دور القائد داخل اللعبة لـxertioN، وبحسب Strafe أثمر القرار.",
+     "سجّل المنضم الجديد أولدريتش «PR» نوفي، في أول بطولة كبرى له مع MOUZ، 57 إقصاءً في النهائي، أقل بواحد من donk."
+    ],
+    "ctx": [
+     "كان MOUZ خارجًا من ماجور كولونيا مخيب. وهيمن Vitality على بداية 2026، لكن نتائج الصيف أظهرت أن مكانته لم تعد مضمونة."
+    ],
+    "analysis": [
+     "الفوز بهذه السرعة بتشكيلة معدلة يثبت صحة تغيير القائد والتعاقد مع PR، ويعود MOUZ منافسًا جادًا على الألقاب.",
+     "يُظهر الفوز على Spirit وتحييد donk في خريطتين أن Spirit ليس منيعًا، لكن Spirit ثأر بعد أسابيع في نهائي بورتو."
+    ],
+    "watch": [
+     "ثبات MOUZ في بطولات الخريف الكبرى.",
+     "اندماج PR على المدى الطويل."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "MOUZ在BLAST Bounty Summer 2026决赛中以3比1击败Team Spirit，这是科隆Major后的首个S级CS2赛事。",
+     "Dust2（Spirit选图）：MOUZ 13比8获胜，Spinx表现突出。Mirage（MOUZ选图）：13比4，donk被完全限制。",
+     "Ancient（Spirit选图）：donk带领CT方反扑，Spirit以13比9扳回一城。Nuke：MOUZ以13比10锁定胜局。",
+     "Major前MOUZ将指挥职责交给xertioN；Strafe认为这一决定已见成效。",
+     "新援Oldřich “PR” Nový首次随MOUZ参加大赛，决赛贡献57次击杀，仅比donk少一次。"
+    ],
+    "ctx": [
+     "MOUZ刚经历了一届令人失望的科隆Major。Vitality统治了2026年上半年，但夏季成绩显示其地位已不再稳固。"
+    ],
+    "analysis": [
+     "调整后的阵容如此迅速夺冠，证明了更换指挥和引进PR的正确性。MOUZ重新成为有力的争冠者。",
+     "击败Spirit并在两张图上限制住donk，说明Spirit并非不可战胜。不过几周后Spirit在波尔图决赛中完成复仇。"
+    ],
+    "watch": [
+     "MOUZ在秋季大赛中的稳定性。",
+     "PR的长期融入情况。"
+    ]
+   }
   },
   {
    "date": "2026-08-01",
@@ -10339,7 +11379,87 @@
    "take_ar": "تحصل Moonton على دليل على نجاح خطة توسعها العالمية، ويضيف Spirit لقبًا على الجوال إلى ألقابه في Dota 2.",
    "title_zh": "MSC 2026：Team Spirit成为首支夺得MLBB大赛冠军的非东南亚战队",
    "body_zh": "在巴黎EWC上，Team Spirit在季中杯决赛中4-3击败Yangon Galacticos，获得100万美元，这对东欧和中亚战队而言尚属首次。",
-   "take_zh": "沐瞳证明了其全球扩张计划行之有效，Spirit也在DOTA2荣誉之外增添了手游冠军。"
+   "take_zh": "沐瞳证明了其全球扩张计划行之有效，Spirit也在DOTA2荣誉之外增添了手游冠军。",
+   "deep": {
+    "facts": [
+     "Le 1er août à Paris, Team Spirit bat Yangon Galacticos (Birmanie) 4-3 en finale de la Mid Season Cup de Mobile Legends: Bang Bang, au sein de l’Esports World Cup 2026, et remporte un million de dollars.",
+     "Spirit, qui représente l’Europe de l’Est et l’Asie centrale, devient la première équipe hors d’Asie du Sud-Est à gagner un tournoi international majeur officiel de MLBB.",
+     "En phase finale, Spirit avait balayé Team Vamos (Malaisie) et ONIC (Indonésie). Les tenants du titre, Team Liquid Philippines et Selangor Red Giants, étaient sortis dès la phase de groupes.",
+     "Kid Bomba est élu MVP de la finale ; le jungler zauregoist n’a que 16 ans. Spirit s’était préparé lors d’un bootcamp en Malaisie face à des équipes asiatiques.",
+     "Avec un pic de 2,89 millions de spectateurs simultanés et 45,2 millions d’heures regardées (Esports Charts), la MSC a été le tournoi le plus regardé de l’EWC 2026."
+    ],
+    "ctx": [
+     "La MSC existe depuis neuf ans et se jouait pour la première fois en Europe. MLBB sera aussi présent aux Jeux asiatiques d’Aichi-Nagoya, et ses Mondiaux M8 auront lieu à Istanbul."
+    ],
+    "analysis": [
+     "Cette victoire valide la stratégie d’expansion mondiale annoncée par Moonton en janvier : un titre hors d’Asie du Sud-Est rend le jeu crédible pour les clubs occidentaux.",
+     "Pour Spirit, qui gagnera aussi TI et le tournoi CS2 de l’EWC plus tard dans l’été, le mobile devient un nouveau terrain de victoire. Le bootcamp en Malaisie montre la méthode : aller s’entraîner là où se trouve le niveau."
+    ],
+    "watch": [
+     "Les Mondiaux M8 à Istanbul.",
+     "L’arrivée d’autres clubs européens sur MLBB."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 1 August in Paris, Team Spirit beat Yangon Galacticos (Myanmar) 4-3 in the Mobile Legends: Bang Bang Mid Season Cup final at Esports World Cup 2026, winning $1 million.",
+     "Spirit, representing Eastern Europe and Central Asia, becomes the first team from outside Southeast Asia to win an official international MLBB major.",
+     "In the knockout stage Spirit swept Team Vamos (Malaysia) and ONIC (Indonesia). Defending champions Team Liquid Philippines and Selangor Red Giants went out in the group stage.",
+     "Kid Bomba is Finals MVP; jungler zauregoist is only 16. Spirit prepared at a bootcamp in Malaysia against Asian teams.",
+     "With a 2.89 million peak and 45.2 million hours watched (Esports Charts), the MSC was the most-watched tournament of EWC 2026."
+    ],
+    "ctx": [
+     "The MSC has run for nine years and was held in Europe for the first time. MLBB will also feature at the Aichi-Nagoya Asian Games, and its M8 World Championship will be held in Istanbul."
+    ],
+    "analysis": [
+     "This win validates the global expansion strategy Moonton announced in January: a title outside Southeast Asia makes the game credible for Western clubs.",
+     "For Spirit, which went on to win TI and the EWC CS2 event later that summer, mobile becomes another winning ground. The Malaysian bootcamp shows the method: train where the level is."
+    ],
+    "watch": [
+     "The M8 World Championship in Istanbul.",
+     "Other European clubs entering MLBB."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 1 أغسطس بباريس، تغلّب Team Spirit على Yangon Galacticos (ميانمار) بنتيجة 4-3 في نهائي Mid Season Cup للعبة Mobile Legends: Bang Bang ضمن كأس العالم للرياضات الإلكترونية 2026، وحصد مليون دولار.",
+     "أصبح Spirit، ممثل أوروبا الشرقية وآسيا الوسطى، أول فريق من خارج جنوب شرق آسيا يفوز ببطولة دولية كبرى رسمية في MLBB.",
+     "في الأدوار الإقصائية اكتسح Spirit فريقي Team Vamos (ماليزيا) وONIC (إندونيسيا)، فيما خرج حاملا اللقب Team Liquid Philippines وSelangor Red Giants من دور المجموعات.",
+     "اختير Kid Bomba أفضل لاعب في النهائي، ولا يتجاوز عمر لاعب الأدغال zauregoist ستة عشر عامًا. واستعد Spirit في معسكر بماليزيا أمام فرق آسيوية.",
+     "بذروة بلغت 2.89 مليون مشاهد متزامن و45.2 مليون ساعة مشاهدة (Esports Charts)، كانت MSC الأكثر مشاهدة في نسخة 2026."
+    ],
+    "ctx": [
+     "تقام MSC منذ تسع سنوات، وأُقيمت في أوروبا للمرة الأولى. وستحضر MLBB أيضًا في دورة الألعاب الآسيوية في آيتشي-ناغويا، وتقام بطولة العالم M8 في إسطنبول."
+    ],
+    "analysis": [
+     "يثبت هذا الفوز استراتيجية التوسع العالمي التي أعلنتها Moonton في يناير: لقب من خارج جنوب شرق آسيا يجعل اللعبة جذابة للأندية الغربية.",
+     "بالنسبة لـSpirit، الذي سيفوز لاحقًا هذا الصيف بـTI وببطولة CS2 في كأس العالم، تصبح ألعاب الهاتف ساحة فوز جديدة. ويكشف معسكر ماليزيا الأسلوب: التدرب حيث يوجد المستوى."
+    ],
+    "watch": [
+     "بطولة العالم M8 في إسطنبول.",
+     "دخول أندية أوروبية أخرى إلى MLBB."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "8月1日在巴黎，Team Spirit在2026年电竞世界杯无尽对决季中杯决赛中以4比3击败缅甸的Yangon Galacticos，赢得100万美元。",
+     "代表东欧和中亚赛区的Spirit成为首支在官方国际大赛中夺冠的东南亚以外队伍。",
+     "淘汰赛中Spirit横扫马来西亚的Team Vamos和印尼的ONIC。卫冕冠军Team Liquid Philippines和Selangor Red Giants均在小组赛出局。",
+     "Kid Bomba当选决赛MVP；打野zauregoist年仅16岁。Spirit曾在马来西亚集训，与亚洲队伍进行训练赛。",
+     "据Esports Charts统计，季中杯峰值观看人数达289万，观看总时长4520万小时，是2026年电竞世界杯收视最高的赛事。"
+    ],
+    "ctx": [
+     "季中杯已举办九年，此次首次在欧洲举行。无尽对决还将亮相爱知·名古屋亚运会，M8世界锦标赛将在伊斯坦布尔举行。"
+    ],
+    "analysis": [
+     "这一冠军证明了沐瞳1月宣布的全球扩张战略：东南亚以外队伍夺冠，让游戏对西方俱乐部更具吸引力。",
+     "对当年夏天稍后还将夺得TI和电竞世界杯CS2冠军的Spirit来说，移动电竞成为新的胜利阵地。马来西亚集训也说明了其方法：去高水平所在地训练。"
+    ],
+    "watch": [
+     "伊斯坦布尔M8世界锦标赛。",
+     "更多欧洲俱乐部进军无尽对决。"
+    ]
+   }
   },
   {
    "date": "2026-08-01",
@@ -10361,7 +11481,87 @@
    "take_ar": "يراهن Team Falcons على المواهب الشابة وينجح: اكتشاف المواهب أصبح ميزة حاسمة في سباق بطولة الأندية.",
    "title_zh": "15岁的Craime成为EWC史上最年轻的冠军",
    "body_zh": "智利选手Jaime “Craime” Bustos代表Team Falcons赢得巴黎电竞世界杯街头霸王6项目冠军，获得25万美元，终结了从最后机会预选赛杀出的Hibiki的连胜之路。",
-   "take_zh": "Team Falcons重用年轻人并取得成功：发掘人才正成为俱乐部冠军争夺中的决定性优势。"
+   "take_zh": "Team Falcons重用年轻人并取得成功：发掘人才正成为俱乐部冠军争夺中的决定性优势。",
+   "deep": {
+    "facts": [
+     "Le 1er août au Paris Expo Porte de Versailles, le Chilien Jaime « Craime » Bustos (Team Falcons) remporte le tournoi Street Fighter 6 de l’Esports World Cup 2026 en battant Hibiki 5-2 en grande finale, après avoir perdu la première manche.",
+     "À 15 ans, 2 mois et 25 jours, il devient le plus jeune champion de l’histoire de l’EWC. Il a fait ses débuts en compétition en 2024 ; c’est son premier titre majeur.",
+     "Parcours : une seule manche perdue en groupes, victoire 5-3 en quart contre MenaRD, vainqueur de l’EVO 2026, puis contre Yamaguchi, vainqueur de l’EVO Japan 2026, en demi-finale.",
+     "Hibiki, vétéran japonais de 30 ans, faisait partie des cinq joueurs qualifiés sur 269 au Last Chance Qualifier.",
+     "Craime gagne 250 000 $, une place pour la Capcom Cup 13 et 1 000 points, qui font passer Team Falcons en tête du classement des clubs. Hinao prend la troisième place (70 000 $)."
+    ],
+    "ctx": [
+     "C’était la première victoire de Falcons dans cette édition, après un début difficile marqué par l’élimination en groupes du tenant du titre Xiao Hai. En 2025, un autre Chilien de 15 ans, Blaz, avait fini deuxième."
+    ],
+    "analysis": [
+     "Battre successivement les vainqueurs de l’EVO et de l’EVO Japan à 15 ans place Craime parmi les plus grands espoirs du jeu de combat. Le Chili, avec Blaz et lui, devient une nation à suivre sur Street Fighter.",
+     "Pour Team Falcons, ce titre arrive au bon moment et montre l’intérêt de recruter jeune. Dans la course au Club Championship, un joueur individuel peut rapporter autant qu’une équipe entière."
+    ],
+    "watch": [
+     "La Capcom Cup 13, où Craime est qualifié.",
+     "Le duel entre les jeunes générations chiliennes et japonaises."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 1 August at Paris Expo Porte de Versailles, Chile’s Jaime “Craime” Bustos (Team Falcons) won the Esports World Cup 2026 Street Fighter 6 event, beating Hibiki 5-2 in the grand final after losing the first game.",
+     "At 15 years, 2 months and 25 days, he becomes the youngest champion in EWC history. He made his competitive debut in 2024; this is his first major title.",
+     "Path: only one game lost in groups, a 5-3 quarter-final win over EVO 2026 winner MenaRD, then a semi-final win over EVO Japan 2026 winner Yamaguchi.",
+     "Hibiki, a 30-year-old Japanese veteran, was one of five players to qualify out of 269 in the Last Chance Qualifier.",
+     "Craime earns $250,000, a Capcom Cup 13 spot and 1,000 points, putting Team Falcons top of the club standings. Hinao took third ($70,000)."
+    ],
+    "ctx": [
+     "It was Falcons’ first win of the edition, after a rough start including defending champion Xiao Hai’s group-stage exit. In 2025, another 15-year-old Chilean, Blaz, finished second."
+    ],
+    "analysis": [
+     "Beating the EVO and EVO Japan winners back to back at 15 puts Craime among fighting games’ brightest prospects. With him and Blaz, Chile becomes a Street Fighter nation to watch.",
+     "For Team Falcons, the title came at the right moment and shows the value of recruiting young. In the Club Championship race, a single player can earn as much as a whole team."
+    ],
+    "watch": [
+     "Capcom Cup 13, where Craime has qualified.",
+     "The duel between the young Chilean and Japanese generations."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 1 أغسطس في Paris Expo Porte de Versailles، فاز التشيلي خايمي «Craime» بوستوس (Team Falcons) ببطولة Street Fighter 6 في كأس العالم للرياضات الإلكترونية 2026، بعد تغلبه على Hibiki بنتيجة 5-2 في النهائي الكبير إثر خسارته الجولة الأولى.",
+     "بعمر 15 عامًا وشهرين و25 يومًا أصبح أصغر بطل في تاريخ البطولة. وقد بدأ مشواره التنافسي في 2024، وهذا أول لقب كبير له.",
+     "المسار: جولة واحدة خاسرة في المجموعات، ثم فوز 5-3 في ربع النهائي على MenaRD بطل EVO 2026، ثم على Yamaguchi بطل EVO Japan 2026 في نصف النهائي.",
+     "كان Hibiki، المخضرم الياباني البالغ 30 عامًا، من بين خمسة لاعبين تأهلوا من أصل 269 في تصفيات الفرصة الأخيرة.",
+     "يحصل Craime على 250,000 دولار ومقعد في Capcom Cup 13 و1,000 نقطة رفعت Team Falcons إلى صدارة ترتيب الأندية. وحلّ Hinao ثالثًا (70,000 دولار)."
+    ],
+    "ctx": [
+     "كان هذا أول فوز لـFalcons في هذه النسخة بعد بداية صعبة شهدت خروج حامل اللقب Xiao Hai من المجموعات. وفي 2025 أنهى تشيلي آخر في الخامسة عشرة، Blaz، في المركز الثاني."
+    ],
+    "analysis": [
+     "الفوز على بطلي EVO وEVO Japan تواليًا في الخامسة عشرة يضع Craime بين أبرز المواهب في ألعاب القتال، وتصبح تشيلي مع Blaz دولة يجب متابعتها في Street Fighter.",
+     "بالنسبة لـTeam Falcons جاء اللقب في الوقت المناسب ويُظهر فائدة استقطاب المواهب الشابة، ففي سباق بطولة الأندية قد يجلب لاعب واحد ما يجلبه فريق كامل."
+    ],
+    "watch": [
+     "Capcom Cup 13 التي تأهل إليها Craime.",
+     "المواجهة بين الأجيال الشابة في تشيلي واليابان."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "8月1日在巴黎凡尔赛门展览中心，智利选手Jaime “Craime” Bustos（Team Falcons）在首局失利后以5比2击败Hibiki，夺得2026年电竞世界杯《街头霸王6》冠军。",
+     "他以15岁2个月25天的年龄成为电竞世界杯史上最年轻的冠军。他2024年开始职业比赛，这是他的首个大赛冠军。",
+     "晋级之路：小组赛只输一局，四分之一决赛5比3击败EVO 2026冠军MenaRD，半决赛击败EVO Japan 2026冠军Yamaguchi。",
+     "30岁的日本老将Hibiki是最终入围赛269名选手中晋级的五人之一。",
+     "Craime获得25万美元、Capcom Cup 13资格和1000分，助Team Falcons登上俱乐部积分榜榜首。Hinao获得季军（7万美元）。"
+    ],
+    "ctx": [
+     "这是Falcons本届的首个冠军，此前该队开局不顺，卫冕冠军Xiao Hai小组赛即出局。2025年，另一位15岁的智利选手Blaz获得亚军。"
+    ],
+    "analysis": [
+     "15岁就接连击败EVO和EVO Japan冠军，让Craime跻身格斗游戏最顶尖的新星之列。有了他和Blaz，智利成为值得关注的街霸强国。",
+     "对Team Falcons而言，这一冠军来得正是时候，也说明了培养年轻选手的价值。在俱乐部锦标赛的竞争中，一名个人选手带来的积分可以与整支队伍相当。"
+    ],
+    "watch": [
+     "Craime已获得资格的Capcom Cup 13。",
+     "智利与日本年轻一代的对决。"
+    ]
+   }
   },
   {
    "date": "2026-08-01",
@@ -10383,7 +11583,87 @@
    "take_ar": "فوز فريق أوروبي على الأراضي الأمريكية يُظهر أن المنافسة في Rivals أكثر توازنًا بين المناطق مما كان متوقعًا.",
    "title_zh": "NAVI全胜赢得漫威争锋季中总决赛",
    "body_zh": "在洛杉矶，NAVI在决赛中4-2击败Liquid Citadel，全程未输一个系列赛，从50万美元奖金中获得16万美元。Terra当选MVP。",
-   "take_zh": "欧洲队伍在美国本土夺冠，说明漫威争锋各赛区实力比预想的更均衡。"
+   "take_zh": "欧洲队伍在美国本土夺冠，说明漫威争锋各赛区实力比预想的更均衡。",
+   "deep": {
+    "facts": [
+     "NAVI remporte les Marvel Rivals Ignite 2026 Mid-Season Finals, disputées en LAN à Los Angeles du 29 juillet au 2 août, en battant Liquid Citadel 4-2 en grande finale.",
+     "Qualifié directement pour les playoffs grâce à sa victoire au Stage 1 EMEA, NAVI a battu 100 Thieves 2-0, Virtus.pro 2-0, puis Liquid Citadel 3-1 en finale du winner bracket.",
+     "Liquid Citadel, meilleure équipe nord-américaine, était revenu par le loser bracket en écrasant RAD 3-0.",
+     "Sur 500 000 $ de dotation : 160 000 $ pour NAVI, 80 000 $ pour Liquid Citadel, 60 000 $ pour RAD et 50 000 $ pour Swamp. Terra reçoit la médaille de MVP.",
+     "L’effectif de NAVI : fate, Raajaro, Lv1Crook, TrqstMe, Jur3ky et Terra, entraînés par Shuh. Le titre place NAVI en tête du classement régional EMEA."
+    ],
+    "ctx": [
+     "Marvel Rivals, lancé fin 2024 par NetEase, structure sa scène autour du circuit Ignite, avec des étapes régionales et des finales internationales en LAN."
+    ],
+    "analysis": [
+     "Gagner en Amérique du Nord sans perdre une série, en battant deux fois la meilleure équipe locale, place NAVI comme référence mondiale sur le jeu.",
+     "Pour un jeu récent, l’arrivée de grands clubs comme NAVI et Liquid apporte crédibilité et public. Il reste à voir si NetEase pourra soutenir ce circuit dans la durée."
+    ],
+    "watch": [
+     "La grande finale Ignite 2026 de fin d’année.",
+     "La rivalité NAVI – Liquid Citadel."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "NAVI win the Marvel Rivals Ignite 2026 Mid-Season Finals, a LAN in Los Angeles from 29 July to 2 August, beating Liquid Citadel 4-2 in the grand final.",
+     "Seeded straight into the playoffs after winning EMEA Stage 1, NAVI beat 100 Thieves 2-0, Virtus.pro 2-0, then Liquid Citadel 3-1 in the upper final.",
+     "Liquid Citadel, North America’s top team, came back through the lower bracket by crushing RAD 3-0.",
+     "From a $500,000 pool: $160,000 for NAVI, $80,000 for Liquid Citadel, $60,000 for RAD and $50,000 for Swamp. Terra takes the MVP medal.",
+     "NAVI’s roster: fate, Raajaro, Lv1Crook, TrqstMe, Jur3ky and Terra, coached by Shuh. The title puts NAVI top of the EMEA regional leaderboard."
+    ],
+    "ctx": [
+     "Marvel Rivals, launched by NetEase in late 2024, builds its scene around the Ignite circuit, with regional stages and international LAN finals."
+    ],
+    "analysis": [
+     "Winning in North America without dropping a series, and beating the top local team twice, makes NAVI the global benchmark in the game.",
+     "For a recent game, big clubs like NAVI and Liquid bring credibility and audiences. It remains to be seen whether NetEase can sustain the circuit long term."
+    ],
+    "watch": [
+     "The year-end Ignite 2026 grand final.",
+     "The NAVI – Liquid Citadel rivalry."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز NAVI بنهائيات منتصف الموسم Marvel Rivals Ignite 2026، التي أُقيمت حضوريًا في لوس أنجلوس من 29 يوليو إلى 2 أغسطس، بعد تغلبه على Liquid Citadel بنتيجة 4-2 في النهائي الكبير.",
+     "تأهل NAVI مباشرة إلى الأدوار الإقصائية بفضل فوزه بالمرحلة الأولى في EMEA، فتغلّب على 100 Thieves بنتيجة 2-0 وVirtus.pro بنتيجة 2-0، ثم على Liquid Citadel بنتيجة 3-1 في نهائي الجهة العليا.",
+     "عاد Liquid Citadel، أفضل فريق في أمريكا الشمالية، عبر الجهة السفلى بسحق RAD بنتيجة 3-0.",
+     "من جوائز بقيمة 500,000 دولار: 160,000 لـNAVI، و80,000 لـLiquid Citadel، و60,000 لـRAD، و50,000 لـSwamp. ونال Terra ميدالية أفضل لاعب.",
+     "تشكيلة NAVI: ‏fate وRaajaro وLv1Crook وTrqstMe وJur3ky وTerra، بقيادة المدرب Shuh. ويضع اللقب NAVI في صدارة الترتيب الإقليمي لـEMEA."
+    ],
+    "ctx": [
+     "تبني Marvel Rivals، التي أطلقتها NetEase أواخر 2024، مشهدها حول دائرة Ignite بمراحل إقليمية ونهائيات دولية حضورية."
+    ],
+    "analysis": [
+     "الفوز في أمريكا الشمالية دون خسارة أي سلسلة، والتغلب مرتين على أفضل فريق محلي، يجعل NAVI المرجع العالمي في اللعبة.",
+     "بالنسبة للعبة حديثة، تجلب الأندية الكبرى مثل NAVI وLiquid المصداقية والجمهور، ويبقى السؤال هل تستطيع NetEase دعم هذه الدائرة على المدى الطويل."
+    ],
+    "watch": [
+     "النهائي الكبير لـIgnite 2026 في نهاية العام.",
+     "التنافس بين NAVI وLiquid Citadel."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "NAVI在7月29日至8月2日于洛杉矶举行的漫威争锋Ignite 2026季中总决赛中，以4比2击败Liquid Citadel夺冠。",
+     "凭借EMEA第一阶段冠军直接进入季后赛的NAVI先后2比0击败100 Thieves和Virtus.pro，并在胜者组决赛3比1战胜Liquid Citadel。",
+     "北美头号队伍Liquid Citadel从败者组杀回，败者组决赛3比0横扫RAD。",
+     "50万美元奖金池中：NAVI获得16万美元，Liquid Citadel 8万美元，RAD 6万美元，Swamp 5万美元。Terra获得MVP奖牌。",
+     "NAVI阵容为fate、Raajaro、Lv1Crook、TrqstMe、Jur3ky和Terra，主教练Shuh。夺冠后NAVI升至EMEA赛区积分榜首位。"
+    ],
+    "ctx": [
+     "网易于2024年底推出的漫威争锋以Ignite赛事体系为核心，包括各赛区比赛和国际线下总决赛。"
+    ],
+    "analysis": [
+     "在北美一场系列赛未输、两次击败当地最强队伍，NAVI成为该项目的全球标杆。",
+     "对于一款新游戏，NAVI和Liquid等大俱乐部的加入带来了公信力和观众。网易能否长期支持这一赛事体系仍有待观察。"
+    ],
+    "watch": [
+     "年底的Ignite 2026总决赛。",
+     "NAVI与Liquid Citadel的对抗。"
+    ]
+   }
   },
   {
    "date": "2026-07-31",
@@ -10405,7 +11685,87 @@
    "take_ar": "التصنيف الرسمي أساس اكتشاف المواهب، وهو أول لبنة في مشهد احترافي مستقبلي.",
    "title_zh": "Deadlock终于推出排位竞技模式",
    "body_zh": "Valve发布了该游戏最大的更新之一：全面改造匹配系统，并推出带有新段位体系的竞技模式。",
-   "take_zh": "官方天梯是发掘人才的基础，也是未来职业赛场的第一块基石。"
+   "take_zh": "官方天梯是发掘人才的基础，也是未来职业赛场的第一块基石。",
+   "deep": {
+    "facts": [
+     "Valve a publié une grosse mise à jour de Deadlock qui refond le matchmaking et sépare les parties en un mode standard et un mode compétitif classé.",
+     "Le mode standard reste non classé et ouvert aux groupes de toute taille ; le matchmaking tient compte de l’expérience de chaque joueur sur chaque héros.",
+     "Le classé compte huit rangs, chacun divisé en six sous-niveaux. Il faut 60 victoires en mode standard et 15 victoires avec chaque héros qu’on veut jouer, avec au moins trois héros éligibles.",
+     "Chaque saison commence par huit parties de placement ; une partie fait varier d’environ 250 points. La première saison court jusqu’au 7 octobre, et le meilleur rang atteint reste affiché dans l’historique.",
+     "Le classé permet trois bannissements par équipe (contre deux en standard) et un changement de héros avant la partie. Quitter une partie après cinq minutes entraîne une défaite et une suspension du classé."
+    ],
+    "ctx": [
+     "Valve prévient que les premières semaines peuvent apporter des files d’attente plus longues et des parties moins équilibrées, faute de joueurs éligibles. Sans circuit officiel, la scène Deadlock repose sur des tournois communautaires."
+    ],
+    "analysis": [
+     "Un classement officiel est la base de toute scène compétitive : il permet de repérer les meilleurs joueurs et donne aux organisateurs une référence pour inviter ou classer les équipes.",
+     "Les conditions d’accès élevées (60 victoires et trois héros maîtrisés) protègent la qualité des parties mais freinent l’arrivée de nouveaux joueurs. L’équilibre entre exigence et accessibilité sera clé."
+    ],
+    "watch": [
+     "Le bilan de la première saison classée, le 7 octobre.",
+     "Les tournois qui s’appuieront sur le nouveau classement."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Valve released a major Deadlock update that rebuilds matchmaking and splits games into a standard mode and a ranked competitive mode.",
+     "Standard mode stays unranked and open to groups of any size; matchmaking accounts for each player’s experience with each hero.",
+     "Ranked has eight tiers, each split into six subdivisions. Players need 60 standard wins and 15 wins with each hero they want to play, with at least three eligible heroes.",
+     "Each season opens with eight placement games; a match moves about 250 points. The first season runs until 7 October, and the best rank reached stays on record.",
+     "Ranked allows three bans per team (two in standard) and one pre-match hero swap. Leaving after five minutes means a loss and a ranked suspension."
+    ],
+    "ctx": [
+     "Valve warns the first weeks may bring longer queues and less balanced games while few players are eligible. Without an official circuit, the Deadlock scene relies on community tournaments."
+    ],
+    "analysis": [
+     "An official ranking underpins any competitive scene: it identifies the best players and gives organisers a reference for inviting or seeding teams.",
+     "High entry requirements (60 wins and three heroes) protect match quality but slow newcomers. Balancing demand and accessibility will be key."
+    ],
+    "watch": [
+     "The first ranked season’s results on 7 October.",
+     "Tournaments that build on the new ranking."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أطلقت Valve تحديثًا كبيرًا لـDeadlock يعيد بناء نظام إيجاد المباريات ويفصل بين نمط عادي ونمط تنافسي مصنف.",
+     "يبقى النمط العادي غير مصنف ومفتوحًا لمجموعات بأي حجم، ويأخذ نظام المطابقة في الحسبان خبرة كل لاعب مع كل بطل.",
+     "يضم النمط المصنف ثماني رتب لكل منها ست درجات فرعية. ويشترط 60 فوزًا في النمط العادي و15 فوزًا بكل بطل يريد اللاعب استخدامه، مع ثلاثة أبطال مؤهلين على الأقل.",
+     "يبدأ كل موسم بثماني مباريات تحديد مستوى، وتغيّر المباراة نحو 250 نقطة. ويستمر الموسم الأول حتى 7 أكتوبر، وتبقى أعلى رتبة مسجلة في سجل اللاعب.",
+     "يتيح النمط المصنف ثلاثة حظر لكل فريق (مقابل اثنين في العادي) وتبديل البطل مرة قبل المباراة. ومغادرة المباراة بعد خمس دقائق تعني خسارة وإيقافًا عن النمط المصنف."
+    ],
+    "ctx": [
+     "تحذر Valve من أن الأسابيع الأولى قد تشهد انتظارًا أطول ومباريات أقل توازنًا لقلة اللاعبين المؤهلين. ودون دائرة رسمية، يعتمد مشهد Deadlock على بطولات المجتمع."
+    ],
+    "analysis": [
+     "التصنيف الرسمي أساس أي مشهد تنافسي، فهو يكشف أفضل اللاعبين ويمنح المنظمين مرجعًا لدعوة الفرق أو تصنيفها.",
+     "تحمي شروط الدخول المرتفعة (60 فوزًا وثلاثة أبطال) جودة المباريات لكنها تبطئ دخول اللاعبين الجدد، وسيكون التوازن بين الصرامة وسهولة الوصول حاسمًا."
+    ],
+    "watch": [
+     "حصيلة الموسم المصنف الأول في 7 أكتوبر.",
+     "البطولات التي ستعتمد على التصنيف الجديد."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Valve为Deadlock推出大型更新，重做匹配系统，并将对局分为标准模式和竞技排位模式。",
+     "标准模式不计排名，任意人数组队均可；匹配会考虑每位玩家对各英雄的熟练度。",
+     "排位共八个段位，每段分六个小级。参加排位需在标准模式取得60场胜利，所用英雄各取得15场胜利，且至少三名英雄满足条件。",
+     "每赛季开始时有八场定级赛；每局积分变化约250分。首个赛季持续到10月7日，达到的最高段位将永久记录。",
+     "排位每队可禁三名英雄（标准模式两名），赛前可换一次英雄。开局五分钟后退出将判负并被暂停排位资格。"
+    ],
+    "ctx": [
+     "Valve提醒，由于符合条件的玩家较少，最初几周排队时间可能更长、对局平衡性较差。在没有官方赛事的情况下，Deadlock赛事圈依靠社区比赛。"
+    ],
+    "analysis": [
+     "官方排名是任何竞技生态的基础：它能发现最优秀的选手，也为主办方邀请或排位队伍提供参照。",
+     "较高的准入门槛（60胜和三名英雄）保证了对局质量，但也会延缓新玩家加入。如何平衡门槛与可及性将是关键。"
+    ],
+    "watch": [
+     "10月7日首个排位赛季的结果。",
+     "以新排名为基础的赛事。"
+    ]
+   }
   },
   {
    "date": "2026-07-31",
@@ -10414,20 +11774,100 @@
    "signal": false,
    "une": false,
    "title": "Dota 2 : le Compendium de TI 2026 sort, sans arcana cette année",
-   "body": "Gratuit pour tous, le Compendium arrive avec le patch 7.41e. Les meilleurs pronostiqueurs gagnent un jeton de terrain à la place du jeton d’arcana de l’an dernier. Le trésor Tyrian Regalia propose des objets Immortels aux couleurs du tournoi.",
-   "take": "À la fin des ventes, la dotation de TI a atteint 3,9 M$, le record depuis l’abandon du Battle Pass, selon Escorenews.",
+   "body": "Le Compendium arrive avec le patch 7.41e. Les meilleurs pronostiqueurs gagnent un jeton de terrain à la place du jeton d’arcana de l’an dernier. Le trésor Tyrian Regalia propose des objets Immortels aux couleurs du tournoi.",
+   "take": "La dotation de base de TI était de 1,6 M$ ; les ventes liées au tournoi l’ont portée à 3,33 M$ selon GosuGamers, loin des sommets de l’époque du Battle Pass.",
    "source": "Escorenews",
    "url": "https://escorenews.com/en/dota-2/news/79929-the-international-2026-compendium-is-released-in-dota-2-with-terrain-bundle-rumors-confirmed",
    "id": 59,
    "title_en": "Dota 2: the TI 2026 Compendium launches, with no arcana this year",
-   "body_en": "Free for everyone, the Compendium arrives with patch 7.41e. Top predictors earn a terrain token instead of last year’s arcana token. The Tyrian Regalia treasure offers Immortal items in the tournament’s colors.",
-   "take_en": "By the end of sales, the TI prize pool reached $3.9M, the highest since the Battle Pass was dropped, according to Escorenews.",
+   "body_en": "The Compendium arrives with patch 7.41e. Top predictors earn a terrain token instead of last year’s arcana token. The Tyrian Regalia treasure offers Immortal items in the tournament’s colors.",
+   "take_en": "TI’s base prize pool was $1.6M; tournament-linked sales lifted it to $3.33M according to GosuGamers, far from the Battle Pass era peaks.",
    "title_ar": "Dota 2: صدور Compendium بطولة TI 2026 دون مظهر Arcana هذا العام",
-   "body_ar": "يصل الـ Compendium مجانًا للجميع مع التحديث 7.41e. ويحصل أفضل المتوقعين على رمز تضاريس بدلًا من رمز Arcana في العام الماضي. ويقدم كنز Tyrian Regalia عناصر Immortal بألوان البطولة.",
-   "take_ar": "مع نهاية المبيعات، بلغت جوائز TI نحو 3.9 مليون دولار، وهو الأعلى منذ التخلي عن Battle Pass، وفق Escorenews.",
+   "body_ar": "يصل الـ Compendium مع التحديث 7.41e. ويحصل أفضل المتوقعين على رمز تضاريس بدلًا من رمز Arcana في العام الماضي. ويقدم كنز Tyrian Regalia عناصر Immortal بألوان البطولة.",
+   "take_ar": "بلغ الأساس في جوائز TI ‏1.6 مليون دولار، ورفعتها المبيعات المرتبطة بالبطولة إلى 3.33 مليون بحسب GosuGamers، بعيدًا عن ذروة حقبة Battle Pass.",
    "title_zh": "DOTA2：TI 2026互动指南上线，今年没有至宝",
-   "body_zh": "互动指南对所有人免费，随7.41e版本推出。预测成绩最好的玩家将获得地形代币，取代去年的至宝代币。Tyrian Regalia宝藏提供赛事配色的不朽物品。",
-   "take_zh": "据Escorenews统计，销售结束时TI奖金池达到390万美元，是取消勇士令状以来的最高值。"
+   "body_zh": "互动指南随7.41e版本推出。预测成绩最好的玩家将获得地形代币，取代去年的至宝代币。Tyrian Regalia宝藏提供赛事配色的不朽物品。",
+   "take_zh": "TI基础奖金为160万美元，据GosuGamers统计，赛事相关销售使其增至333万美元，远低于勇士令状时代的高峰。",
+   "deep": {
+    "facts": [
+     "Valve a publié le Compendium de The International 2026 dans la nuit du 30 au 31 juillet, avec le patch 7.41e, environ deux semaines avant le tournoi.",
+     "Le principe reste le même : on gagne des points en participant aux pronostics, au fantasy et à d’autres activités liées au tournoi, puis on débloque des récompenses.",
+     "Les récompenses comprennent des abonnements Dota Plus, des réductions sur les répliques physiques de l’Aegis, le trésor Tyrian Regalia et un jeton de terrain qui remplace le jeton d’arcana de l’an dernier.",
+     "Le jeton de terrain permet de choisir un terrain sorti pour une ancienne édition de TI. Le Tyrian Regalia propose cinq objets Immortels de saisons passées dans une nouvelle teinte violette, liés au compte.",
+     "TI 2026 se joue du 13 au 23 août à Shanghai, avec 16 équipes et une dotation de base de 1,6 million de dollars ; l’achat de packs de soutien alimente cette dotation."
+    ],
+    "ctx": [
+     "Depuis l’abandon du Battle Pass en 2023, les dotations de TI ont fortement baissé. En 2026, la dotation finale a atteint 3,33 millions de dollars selon GosuGamers."
+    ],
+    "analysis": [
+     "Remplacer l’arcana par un terrain réutilisé réduit le coût de production pour Valve, mais aussi l’attrait du Compendium pour les joueurs qui attendaient un objet inédit.",
+     "Pour les équipes, la conséquence est directe : moins de ventes, c’est une dotation plus faible. TI reste le tournoi le plus prestigieux de Dota 2, mais n’est plus le plus riche de l’esport."
+    ],
+    "watch": [
+     "Le modèle de financement que Valve retiendra pour TI 2027.",
+     "Les réactions de la communauté aux récompenses recyclées."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Valve released The International 2026 Compendium overnight on 30–31 July alongside patch 7.41e, about two weeks before the tournament.",
+     "The structure is unchanged: earn points through predictions, fantasy and other tournament activities, then unlock rewards.",
+     "Rewards include Dota Plus subscriptions, discounts on physical Aegis replicas, the Tyrian Regalia treasure and a Terrain Token replacing last year’s Arcana Token.",
+     "The Terrain Token lets players pick a terrain released for a past TI. The Tyrian Regalia offers five past Immortal items in a new purple tint, bound to the account.",
+     "TI 2026 runs from 13 to 23 August in Shanghai with 16 teams and a $1.6 million base prize pool; Supporter Bundle purchases add to it."
+    ],
+    "ctx": [
+     "Since the Battle Pass was dropped in 2023, TI prize pools have fallen sharply. In 2026 the final pool reached $3.33 million according to GosuGamers."
+    ],
+    "analysis": [
+     "Replacing the arcana with a reused terrain lowers Valve’s production cost, but also the Compendium’s appeal for players expecting a new item.",
+     "For teams the consequence is direct: fewer sales mean a smaller prize pool. TI remains Dota 2’s most prestigious event, but no longer esports’ richest."
+    ],
+    "watch": [
+     "The funding model Valve chooses for TI 2027.",
+     "Community reaction to recycled rewards."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أطلقت Valve دليل The International 2026 (Compendium) ليلة 30-31 يوليو مع التحديث 7.41e، قبل نحو أسبوعين من البطولة.",
+     "يبقى المبدأ نفسه: كسب النقاط عبر التوقعات والفانتازي وأنشطة أخرى مرتبطة بالبطولة، ثم فتح المكافآت.",
+     "تشمل المكافآت اشتراكات Dota Plus وخصومات على نسخ Aegis المادية وكنز Tyrian Regalia ورمز تضاريس يحل محل رمز Arcana في العام الماضي.",
+     "يتيح رمز التضاريس اختيار تضاريس صدرت لنسخة سابقة من TI. ويقدم Tyrian Regalia خمسة عناصر Immortal من مواسم سابقة بلون بنفسجي جديد، مرتبطة بالحساب.",
+     "تقام TI 2026 من 13 إلى 23 أغسطس في شنغهاي بمشاركة 16 فريقًا وجوائز أساسية بقيمة 1.6 مليون دولار، وتسهم مشتريات حزم الدعم في رفعها."
+    ],
+    "ctx": [
+     "منذ التخلي عن Battle Pass في 2023 تراجعت جوائز TI بشدة. وفي 2026 بلغت الجوائز النهائية 3.33 مليون دولار بحسب GosuGamers."
+    ],
+    "analysis": [
+     "يقلل استبدال Arcana بتضاريس معاد استخدامها كلفة الإنتاج على Valve، لكنه يقلل أيضًا جاذبية الدليل لمن كان ينتظر عنصرًا جديدًا.",
+     "بالنسبة للفرق النتيجة مباشرة: مبيعات أقل تعني جوائز أصغر. تبقى TI أعرق بطولات Dota 2، لكنها لم تعد الأغنى في الرياضات الإلكترونية."
+    ],
+    "watch": [
+     "نموذج التمويل الذي ستعتمده Valve لـTI 2027.",
+     "ردود فعل المجتمع على المكافآت المعاد تدويرها."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Valve于7月30日至31日夜间随7.41e版本推出TI 2026互动指南，距赛事开始约两周。",
+     "玩法不变：通过竞猜、梦幻战队等赛事相关活动积累点数，解锁奖励。",
+     "奖励包括Dota Plus订阅、实体冠军盾复制品折扣、Tyrian Regalia宝藏，以及取代去年至宝代币的地形代币。",
+     "地形代币可让玩家选择往届TI推出过的地形。Tyrian Regalia提供五件往季不朽物品的紫色新版本，绑定账号。",
+     "TI 2026于8月13日至23日在上海举行，16支队伍参赛，基础奖金160万美元；购买支持者礼包可增加奖金。"
+    ],
+    "ctx": [
+     "自2023年取消勇士令状以来，TI奖金大幅下降。据GosuGamers统计，2026年最终奖金为333万美元。"
+    ],
+    "analysis": [
+     "用重复利用的地形取代至宝降低了Valve的制作成本，但也削弱了互动指南对期待新物品玩家的吸引力。",
+     "对战队来说影响直接：销量越少，奖金越低。TI仍是Dota 2最具声望的赛事，但已不再是电竞界奖金最高的比赛。"
+    ],
+    "watch": [
+     "Valve为TI 2027选择的资金模式。",
+     "社区对重复奖励的反应。"
+    ]
+   }
   },
   {
    "date": "2026-07-29",
@@ -10449,7 +11889,87 @@
    "take_ar": "تعويض للأندية التي تراجعت عائداتها من الملصقات بعد إلغاء الكبسولات.",
    "title_zh": "科隆贴纸：Valve承认动态定价失败",
    "body_zh": "部分贴纸在官方商店售价超过1,000美元。Valve承认该系统未能形成合理价格，推出更便宜的“Ranked”系列，销售至9月29日。一半收入归战队、选手和主办方。",
-   "take_zh": "这是对俱乐部的一种补偿，取消胶囊后它们的贴纸收入出现下滑。"
+   "take_zh": "这是对俱乐部的一种补偿，取消胶囊后它们的贴纸收入出现下滑。",
+   "deep": {
+    "facts": [
+     "Le 29 juillet 2026, Valve a annoncé de nouveaux stickers pour le Major de Cologne en reconnaissant que son système de prix dynamiques n’avait pas donné des prix raisonnables.",
+     "Cologne était le premier Major sans capsules de stickers ; certains stickers dépassaient 1 000 $ pièce dans la boutique, au-delà parfois de la limite de 2 000 $ du portefeuille Steam en un achat.",
+     "À l’inverse, la plupart des stickers d’équipes et de joueurs moins connus valaient très peu. Selon HLTV, une équipe du Stage 2 est passée de 600 000 $ de revenus au Major de Budapest à 120 000 $, dont 60 000 $ pour le club.",
+     "La nouvelle série « Ranked » propose des stickers carrés à prix fixe (60 $ maximum), avec le logo ou la signature et le classement final ; ceux de Team Falcons portent la mention « Champion ».",
+     "Ils restent en vente jusqu’au 29 septembre. Valve rappelle que 50 % des revenus des objets de Cologne vont aux équipes, aux joueurs et à l’organisateur."
+    ],
+    "ctx": [
+     "Les stickers de Major sont une source de revenus essentielle pour les clubs CS2. Fin juillet, une équipe du Stage 1 ne gagnait plus qu’environ 100 $ par jour."
+    ],
+    "analysis": [
+     "Le retrait des capsules a concentré les ventes sur quelques équipes et joueurs stars, au détriment des petites structures. Les prix fixes de la série Ranked corrigent en partie cet effet.",
+     "Ce rattrapage tardif montre que Valve ajuste encore son modèle économique. Pour les clubs les plus modestes, l’enjeu est vital : les stickers peuvent représenter une part importante du budget annuel."
+    ],
+    "watch": [
+     "Le système de stickers retenu pour le Major de Singapour.",
+     "Les chiffres de ventes de la série Ranked."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 29 July 2026, Valve announced new stickers for the Cologne Major, admitting its dynamic pricing system had not produced reasonable prices.",
+     "Cologne was the first Major without sticker capsules; some stickers topped $1,000 each in the store, sometimes above Steam’s $2,000 wallet limit for one purchase.",
+     "Conversely, most stickers of lesser-known teams and players were worth little. According to HLTV, one Stage 2 team went from $600,000 at the Budapest Major to $120,000, with $60,000 for the org.",
+     "The new Ranked series offers square fixed-price stickers (up to $60) showing the logo or signature and final placement; Team Falcons’ carry a “Champion” banner.",
+     "They stay on sale until 29 September. Valve notes that 50% of Cologne item revenue goes to teams, players and the organiser."
+    ],
+    "ctx": [
+     "Major stickers are a key revenue stream for CS2 clubs. By late July, one Stage 1 team was earning only about $100 a day."
+    ],
+    "analysis": [
+     "Removing capsules concentrated sales on a few star teams and players, at the expense of smaller organisations. Ranked series fixed prices partly correct that.",
+     "This late fix shows Valve is still adjusting its economic model. For smaller clubs it is vital: stickers can be a big share of the annual budget."
+    ],
+    "watch": [
+     "The sticker system used for the Singapore Major.",
+     "Ranked series sales figures."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 29 يوليو 2026 أعلنت Valve ملصقات جديدة لماجور كولونيا، معترفة بأن نظام التسعير الديناميكي لم ينتج أسعارًا معقولة.",
+     "كانت كولونيا أول ماجور دون كبسولات ملصقات، وتجاوز سعر بعض الملصقات 1,000 دولار للواحد في المتجر، أحيانًا فوق حد محفظة Steam البالغ 2,000 دولار للعملية الواحدة.",
+     "في المقابل كانت معظم ملصقات الفرق واللاعبين الأقل شهرة بلا قيمة تقريبًا. وبحسب HLTV انخفضت عائدات فريق من المرحلة الثانية من 600,000 دولار في ماجور بودابست إلى 120,000، منها 60,000 للنادي.",
+     "تقدم سلسلة Ranked الجديدة ملصقات مربعة بسعر ثابت (60 دولارًا كحد أقصى) تحمل الشعار أو التوقيع والترتيب النهائي، وتحمل ملصقات Team Falcons شارة «Champion».",
+     "تبقى معروضة حتى 29 سبتمبر. وتذكّر Valve بأن 50% من عائدات عناصر كولونيا تذهب إلى الفرق واللاعبين والمنظم."
+    ],
+    "ctx": [
+     "ملصقات الماجور مصدر دخل أساسي لأندية CS2. وفي أواخر يوليو لم يعد أحد فرق المرحلة الأولى يكسب سوى نحو 100 دولار يوميًا."
+    ],
+    "analysis": [
+     "ركّز إلغاء الكبسولات المبيعات على عدد قليل من الفرق واللاعبين النجوم على حساب المنظمات الصغيرة، وتصحح الأسعار الثابتة لسلسلة Ranked ذلك جزئيًا.",
+     "يُظهر هذا التدارك المتأخر أن Valve ما زالت تعدّل نموذجها الاقتصادي. وبالنسبة للأندية الصغيرة المسألة حيوية، إذ قد تمثل الملصقات جزءًا كبيرًا من الميزانية السنوية."
+    ],
+    "watch": [
+     "نظام الملصقات المعتمد في ماجور سنغافورة.",
+     "أرقام مبيعات سلسلة Ranked."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年7月29日，Valve宣布为科隆Major推出新贴纸，并承认动态定价机制未能产生合理价格。",
+     "科隆是首个取消贴纸胶囊的Major；部分贴纸在商店中单价超过1000美元，有时甚至超过Steam钱包单次2000美元的上限。",
+     "相反，大多数知名度较低的队伍和选手贴纸几乎没有价值。据HLTV报道，一支第二阶段队伍的贴纸收入从布达佩斯Major的60万美元降至12万美元，俱乐部只拿到6万美元。",
+     "新的“排名”系列为固定价格的方形贴纸（最高60美元），印有队标或签名及最终名次；Team Falcons的贴纸带有“冠军”横幅。",
+     "这些贴纸将销售至9月29日。Valve表示，科隆相关物品收入的50%归队伍、选手和主办方。"
+    ],
+    "ctx": [
+     "Major贴纸是CS2俱乐部的重要收入来源。到7月底，一支第一阶段队伍每天只能赚约100美元。"
+    ],
+    "analysis": [
+     "取消胶囊使销售集中在少数明星队伍和选手身上，损害了小型组织的利益。排名系列的固定价格在一定程度上纠正了这一问题。",
+     "这一迟来的补救说明Valve仍在调整其经济模式。对小俱乐部而言事关生存：贴纸收入可能占年度预算的很大一部分。"
+    ],
+    "watch": [
+     "新加坡Major采用的贴纸机制。",
+     "排名系列的销售数据。"
+    ]
+   }
   },
   {
    "date": "2026-07-26",
@@ -10471,7 +11991,87 @@
    "take_ar": "تبرز EA حلبة مفتوحة يمكن فيها لمتأهل متأخر أن يبلغ القمة، وهي حجة جيدة لجذب لاعبين جدد.",
    "title_zh": "FC Pro：罗马尼亚选手RVPLegend加冕世界冠军",
    "body_zh": "在巴黎电竞世界杯，RVPLegend在FC Pro世界锦标赛决赛中以6-5击败LevyFinn（36名选手，奖金150万美元），获得25万美元，这是罗马尼亚选手首次夺冠。两名决赛选手均从附加赛杀出；卫冕冠军ManuBachoore在16强赛中负于Vejrgang。",
-   "take_zh": "EA展示了一个开放的赛事体系，最后时刻晋级的选手也能一路夺冠，这对吸引新选手很有说服力。"
+   "take_zh": "EA展示了一个开放的赛事体系，最后时刻晋级的选手也能一路夺冠，这对吸引新选手很有说服力。",
+   "deep": {
+    "facts": [
+     "Le Roumain Razvan « RvPLegend » Puiu bat l’Allemand Levy « levyfinn » Rieck 6-5 en finale du FC Pro World Championship 2026, disputé du 22 au 26 juillet au Paris Expo Porte de Versailles dans le cadre de l’EWC.",
+     "Classé 30e avant le tournoi, il s’était qualifié pour les Play-Ins en finissant deuxième de l’Open Cup Europe de l’Est ; il n’en est sorti qu’à la différence de buts, puis a dû gagner trois matchs à élimination directe.",
+     "En phase principale, il a battu notamment GugaFerraz, Neat et jafonsogv (champion EWC 2024), puis Alihan aux tirs au but et Nassada 10-8 aux tirs au but en demi-finale.",
+     "En finale, il menait 4-2 à la pause puis 6-2, avant que levyfinn ne revienne à un but. Il touche 250 000 $ sur 1,5 million et devient le premier Roumain champion du monde FC Pro.",
+     "Bonanno prend la troisième place (75 000 $) face à Nassada. Le tenant du titre ManuBachoore a été éliminé en huitièmes par Vejrgang, lui-même battu 11-5 par Nassada."
+    ],
+    "ctx": [
+     "Le tournoi réunissait 36 joueurs. Le trophée porte le nom de Diogo Jota. Avant la finale, Karim Benzema et Amine ont disputé un match d’exhibition contre les créateurs Bruce et Brak."
+    ],
+    "analysis": [
+     "Le parcours de RvPLegend illustre l’ouverture du circuit FC Pro : un joueur classé 30e, passé tout près de l’élimination dès les Play-Ins, peut aller jusqu’au titre. C’est un bon argument pour attirer de nouveaux compétiteurs.",
+     "Les éliminations précoces des favoris (Vejrgang, ManuBachoore, nicolas99fc) montrent aussi à quel point le niveau est resserré. Sur un jeu aussi aléatoire, la régularité reste très difficile à maintenir."
+    ],
+    "watch": [
+     "La saison FC Pro 2027 sur le prochain jeu d’EA.",
+     "Les résultats de RvPLegend en tant que champion."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Romania’s Razvan “RvPLegend” Puiu beat Germany’s Levy “levyfinn” Rieck 6-5 in the final of the 2026 FC Pro World Championship, held from 22 to 26 July at Paris Expo Porte de Versailles as part of the EWC.",
+     "Ranked 30th going in, he reached the Play-Ins by finishing second in the Europe East Open Cup; he got out of his group only on goal difference, then had to win three knockout matches.",
+     "In the main event he beat GugaFerraz, Neat and jafonsogv (EWC 2024 champion) among others, then Alihan on penalties and Nassada 10-8 on penalties in the semi-final.",
+     "In the final he led 4-2 at half-time, then 6-2, before levyfinn pulled back to within one. He earns $250,000 of $1.5 million and becomes the first Romanian FC Pro world champion.",
+     "Bonanno took third ($75,000) against Nassada. Defending champion ManuBachoore went out in the round of 16 to Vejrgang, who was himself beaten 11-5 by Nassada."
+    ],
+    "ctx": [
+     "The event had 36 players. The trophy bears Diogo Jota’s name. Before the final, Karim Benzema and Amine played a showmatch against creators Bruce and Brak."
+    ],
+    "analysis": [
+     "RvPLegend’s run shows how open the FC Pro circuit is: a 30th-ranked player who nearly went out in the Play-Ins can go all the way. A strong argument for attracting new competitors.",
+     "Early exits for favourites (Vejrgang, ManuBachoore, nicolas99fc) also show how tight the level is. In such an unpredictable game, consistency remains very hard."
+    ],
+    "watch": [
+     "The 2027 FC Pro season on EA’s next game.",
+     "RvPLegend’s results as champion."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب الروماني رازفان «RvPLegend» بويو على الألماني ليفي «levyfinn» ريك بنتيجة 6-5 في نهائي FC Pro World Championship 2026، الذي أقيم من 22 إلى 26 يوليو في Paris Expo Porte de Versailles ضمن كأس العالم للرياضات الإلكترونية.",
+     "كان مصنفًا الثلاثين قبل البطولة، وتأهل إلى الملحق بعد حلوله ثانيًا في Open Cup أوروبا الشرقية، ولم يخرج من مجموعته إلا بفارق الأهداف، ثم احتاج إلى الفوز في ثلاث مباريات إقصائية.",
+     "في البطولة الرئيسية تغلّب خصوصًا على GugaFerraz وNeat وjafonsogv (بطل 2024)، ثم على Alihan بركلات الترجيح، وعلى Nassada بنتيجة 10-8 بركلات الترجيح في نصف النهائي.",
+     "في النهائي تقدم 4-2 بين الشوطين ثم 6-2، قبل أن يقلّص levyfinn الفارق إلى هدف. ويحصل على 250,000 دولار من أصل 1.5 مليون، ويصبح أول روماني يتوج بطلًا للعالم في FC Pro.",
+     "حلّ Bonanno ثالثًا (75,000 دولار) على حساب Nassada. وخرج حامل اللقب ManuBachoore من دور الستة عشر أمام Vejrgang، الذي خسر بدوره 11-5 أمام Nassada."
+    ],
+    "ctx": [
+     "شارك في البطولة 36 لاعبًا، وتحمل الكأس اسم ديوغو جوتا. وقبل النهائي خاض كريم بنزيمة وأمين مباراة استعراضية أمام صانعي المحتوى Bruce وBrak."
+    ],
+    "analysis": [
+     "يُظهر مسار RvPLegend انفتاح دائرة FC Pro: لاعب مصنف الثلاثين كاد يخرج من الملحق يمكنه بلوغ اللقب، وهي حجة قوية لجذب منافسين جدد.",
+     "كما تُظهر الإقصاءات المبكرة للمرشحين (Vejrgang وManuBachoore وnicolas99fc) مدى تقارب المستوى. ففي لعبة بهذا القدر من المفاجآت يبقى الثبات صعبًا جدًا."
+    ],
+    "watch": [
+     "موسم FC Pro 2027 على لعبة EA المقبلة.",
+     "نتائج RvPLegend بصفته بطلًا."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "罗马尼亚选手Razvan “RvPLegend” Puiu在7月22日至26日于巴黎凡尔赛门展览中心举行的2026年FC Pro世界锦标赛（电竞世界杯项目）决赛中，以6比5击败德国选手Levy “levyfinn” Rieck。",
+     "赛前排名第30的他以东欧公开杯亚军身份进入附加赛，仅凭净胜球小组出线，随后又连赢三场淘汰赛才进入正赛。",
+     "正赛中他先后击败GugaFerraz、Neat和2024年电竞世界杯冠军jafonsogv等人，随后点球战胜Alihan，半决赛又以点球10比8淘汰Nassada。",
+     "决赛半场他以4比2领先，随后扩大到6比2，levyfinn追到只差一球。他从150万美元奖金池中获得25万美元，成为首位夺得FC Pro世界冠军的罗马尼亚选手。",
+     "Bonanno击败Nassada获得季军（7.5万美元）。卫冕冠军ManuBachoore在16强被Vejrgang淘汰，而Vejrgang又以5比11负于Nassada。"
+    ],
+    "ctx": [
+     "赛事共有36名选手参加，奖杯以迪奥戈·若塔命名。决赛前，本泽马和Amine与创作者Bruce和Brak进行了表演赛。"
+    ],
+    "analysis": [
+     "RvPLegend的夺冠之路说明FC Pro赛事的开放性：一名排名第30、险些在附加赛出局的选手也能问鼎，这对吸引新选手很有说服力。",
+     "热门选手（Vejrgang、ManuBachoore、nicolas99fc）早早出局，也说明整体水平非常接近。在这样充满变数的游戏中，保持稳定极其困难。"
+    ],
+    "watch": [
+     "基于EA下一部作品的2027年FC Pro赛季。",
+     "RvPLegend作为卫冕冠军的表现。"
+    ]
+   }
   },
   {
    "date": "2026-07-20",
@@ -10493,7 +12093,87 @@
    "take_ar": "PVISION يؤكد أنه من أبرز المرشحين هذا الموسم، قبل شهر من The International.",
    "title_zh": "EWC DOTA2：PVISION在巴黎3-1击败BB Team夺冠",
    "body_zh": "整个赛事几乎无人能敌的PVISION输掉决赛首局，随后连赢三局。",
-   "take_zh": "在国际邀请赛前一个月，PVISION证明自己是本赛季的夺冠热门之一。"
+   "take_zh": "在国际邀请赛前一个月，PVISION证明自己是本赛季的夺冠热门之一。",
+   "deep": {
+    "facts": [
+     "PVISION bat BB Team 3-1 en grande finale du tournoi Dota 2 de l’Esports World Cup 2026 à Paris.",
+     "BB Team gagne la première manche grâce au Slardar de gpk, choisi pour contrer l’Ember Spirit de PVISION ; PVISION égalise au terme d’une deuxième manche de 62 minutes, puis enchaîne les deux suivantes.",
+     "Evgeniy « Noticed » Ignatenko est élu MVP de la finale : il a limité l’impact du carry adverse Kiritych pendant trois manches de suite.",
+     "PVISION n’avait perdu qu’une manche en phase de groupes, contre Team Spirit, vainqueur de l’EWC 2025. BB Team a joué 20 manches pour atteindre la finale, plus que toute autre équipe.",
+     "PVISION ne participe pas au Club Championship : ses résultats ne comptent pas. BB Team, deuxième, gagne 750 points."
+    ],
+    "ctx": [
+     "L’effectif de PVISION : No[o]ne-, Satanic, Dukalis (capitaine), 9Class et Noticed, entraînés par Puppey. No[o]ne- joue en professionnel depuis près de 12 ans."
+    ],
+    "analysis": [
+     "Revenir après une première manche perdue et gagner une partie de plus d’une heure montre la solidité de PVISION. L’équipe arrivait à The International parmi les favoris.",
+     "À TI, l’équipe entraînée par Puppey atteindra la finale invaincue, avant de perdre 3-2 contre Spirit. Le titre parisien était donc un vrai indicateur de forme."
+    ],
+    "watch": [
+     "Les choix d’effectif de PVISION pour la saison 2026-2027.",
+     "La suite de la carrière de No[o]ne-."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "PVISION beat BB Team 3-1 in the Esports World Cup 2026 Dota 2 grand final in Paris.",
+     "BB Team took game one thanks to gpk’s Slardar, picked to counter PVISION’s Ember Spirit; PVISION levelled after a 62-minute game two, then won the next two.",
+     "Evgeniy “Noticed” Ignatenko was Grand Final MVP, limiting opposing carry Kiritych across three straight games.",
+     "PVISION dropped only one group-stage game, to EWC 2025 winners Team Spirit. BB Team played 20 games to reach the final, more than any other team.",
+     "PVISION is not in the Club Championship, so its results do not count. Runner-up BB Team earns 750 points."
+    ],
+    "ctx": [
+     "PVISION’s roster: No[o]ne-, Satanic, Dukalis (captain), 9Class and Noticed, coached by Puppey. No[o]ne- has played professionally for nearly 12 years."
+    ],
+    "analysis": [
+     "Coming back from a game down and winning an hour-plus game shows PVISION’s solidity. The team headed to The International among the favourites.",
+     "At TI, Puppey’s team did reach the final unbeaten before losing 3-2 to Spirit. The Paris title was a genuine form indicator."
+    ],
+    "watch": [
+     "PVISION’s roster choices for 2026–27.",
+     "What comes next in No[o]ne-’s career."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب PVISION على BB Team بنتيجة 3-1 في النهائي الكبير لبطولة Dota 2 في كأس العالم للرياضات الإلكترونية 2026 بباريس.",
+     "فاز BB Team بالمباراة الأولى بفضل Slardar الذي لعبه gpk لمواجهة Ember Spirit لدى PVISION، فعادل PVISION بعد مباراة ثانية استمرت 62 دقيقة ثم فاز بالمباراتين التاليتين.",
+     "اختير يفغيني «Noticed» إغناتينكو أفضل لاعب في النهائي، إذ حدّ من تأثير لاعب الحمل المنافس Kiritych في ثلاث مباريات متتالية.",
+     "لم يخسر PVISION سوى مباراة واحدة في دور المجموعات أمام Team Spirit بطل 2025. ولعب BB Team عشرين مباراة لبلوغ النهائي، أكثر من أي فريق آخر.",
+     "لا يشارك PVISION في بطولة الأندية فلا تُحتسب نتائجه، بينما يكسب BB Team الوصيف 750 نقطة."
+    ],
+    "ctx": [
+     "تشكيلة PVISION: ‏No[o]ne- وSatanic وDukalis (القائد) و9Class وNoticed، بقيادة المدرب Puppey. ويلعب No[o]ne- باحتراف منذ نحو 12 عامًا."
+    ],
+    "analysis": [
+     "العودة بعد خسارة المباراة الأولى والفوز في مباراة تجاوزت ساعة يُظهران صلابة PVISION، الذي توجه إلى The International بين المرشحين.",
+     "في TI بلغ فريق Puppey النهائي دون هزيمة قبل أن يخسر 3-2 أمام Spirit، فكان لقب باريس مؤشرًا حقيقيًا على مستواه."
+    ],
+    "watch": [
+     "خيارات PVISION في التشكيلة لموسم 2026-2027.",
+     "مستقبل مسيرة No[o]ne-."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "PVISION在巴黎2026年电竞世界杯Dota 2总决赛中以3比1击败BB Team。",
+     "BB Team首局凭借gpk克制PVISION灰烬之灵的斯拉达取胜；PVISION在长达62分钟的第二局扳平，随后连下两局。",
+     "Evgeniy “Noticed” Ignatenko当选总决赛MVP，他连续三局限制了对方核心Kiritych的发挥。",
+     "PVISION小组赛只输给2025年电竞世界杯冠军Team Spirit一局。BB Team打了20局才进入决赛，是所有队伍中最多的。",
+     "PVISION未参加俱乐部锦标赛，成绩不计入积分；亚军BB Team获得750分。"
+    ],
+    "ctx": [
+     "PVISION阵容：No[o]ne-、Satanic、Dukalis（队长）、9Class和Noticed，主教练Puppey。No[o]ne-的职业生涯已近12年。"
+    ],
+    "analysis": [
+     "首局落后后逆转并赢下一场超过一小时的比赛，体现了PVISION的稳健。该队以热门身份前往TI。",
+     "在TI上，Puppey执教的这支队伍不败杀进决赛，最终2比3负于Spirit。巴黎冠军确实反映了其状态。"
+    ],
+    "watch": [
+     "PVISION在2026-2027赛季的阵容选择。",
+     "No[o]ne-职业生涯的下一步。"
+    ]
+   }
   },
   {
    "date": "2026-07-19",
@@ -10515,7 +12195,87 @@
    "take_ar": "نهاية هيمنة OpTic تعيد خلط الأوراق قبل 2027، ومركز الفريق الباريسي يؤكد نجاح التجربة الأوروبية.",
    "title_zh": "FaZe Vegas加冕CDL世界冠军，OpTic冲击三连冠失败",
    "body_zh": "在拉斯维加斯举行的2026年冠军赛决赛中，FaZe Vegas以5-2击败OpTic Texas，获得80万美元。Simp当选决赛MVP；Gentle Mates获得前四，创下队史最佳。",
-   "take_zh": "OpTic王朝的终结为2027年重新洗牌，而巴黎战队的前四也表明欧洲力量已在联赛站稳脚跟。"
+   "take_zh": "OpTic王朝的终结为2027年重新洗牌，而巴黎战队的前四也表明欧洲力量已在联赛站稳脚跟。",
+   "deep": {
+    "facts": [
+     "FaZe Vegas bat OpTic Texas 5-2 en grande finale des Champs 2026 de la Call of Duty League, le 19 juillet à la Michelob ULTRA Arena de Las Vegas, à domicile.",
+     "OpTic gagne la première carte (Hardpoint sur Colossus, 250-216), puis FaZe en enchaîne quatre ; OpTic revient à 4-2 en Overload, avant que FaZe conclue 6-5 en Recherche et Destruction sur Hacienda.",
+     "FaZe a gagné tout le tournoi par le winner bracket : 3-1 contre G2 Minnesota, 3-0 contre Riyadh Falcons, puis 3-2 contre OpTic en finale du winner bracket.",
+     "Sur 2 millions de dollars : 800 000 $ pour FaZe, 480 000 $ pour OpTic, 320 000 $ pour Riyadh Falcons et 160 000 $ pour Paris Gentle Mates, quatrièmes.",
+     "Simp, 25 ans, est MVP et gagne son troisième titre CDL, égalant le record de Crimsix, Clayster, Karma et Shotzzy. Abuzah et 04 décrochent leur premier titre mondial après la finale perdue en 2025 contre OpTic."
+    ],
+    "ctx": [
+     "OpTic visait un troisième titre de suite après ses victoires sur Modern Warfare III et Black Ops 6. C’est le deuxième titre de FaZe aux Champs, après 2021 quand l’équipe était basée à Atlanta."
+    ],
+    "analysis": [
+     "La fin de la série d’OpTic marque un changement de cycle juste avant le passage à Modern Warfare 4. FaZe, invaincu tout le tournoi, devient la référence de la saison à venir.",
+     "Pour Paris Gentle Mates, la quatrième place est un résultat important : la franchise européenne s’installe parmi les meilleures équipes d’un circuit longtemps dominé par les Américains."
+    ],
+    "watch": [
+     "La saison CDL 2027 sur Modern Warfare 4.",
+     "La revanche d’OpTic, qui gagnera l’EWC trois semaines plus tard."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "FaZe Vegas beat OpTic Texas 5-2 in the 2026 Call of Duty League Champs grand final on 19 July at the Michelob ULTRA Arena in Las Vegas, at home.",
+     "OpTic won map one (Colossus Hardpoint, 250-216), then FaZe took four in a row; OpTic pulled back to 4-2 in Overload before FaZe closed it out 6-5 in Search and Destroy on Hacienda.",
+     "FaZe won the whole event through the upper bracket: 3-1 over G2 Minnesota, 3-0 over Riyadh Falcons, then 3-2 over OpTic in the winners’ final.",
+     "From $2 million: $800,000 for FaZe, $480,000 for OpTic, $320,000 for Riyadh Falcons and $160,000 for fourth-placed Paris Gentle Mates.",
+     "Simp, 25, is MVP and wins his third CDL title, tying the record of Crimsix, Clayster, Karma and Shotzzy. Abuzah and 04 win their first world title after losing the 2025 final to OpTic."
+    ],
+    "ctx": [
+     "OpTic was chasing a third straight title after winning on Modern Warfare III and Black Ops 6. It is FaZe’s second Champs title, after 2021 when the team was based in Atlanta."
+    ],
+    "analysis": [
+     "The end of OpTic’s run marks a change of cycle just before the switch to Modern Warfare 4. FaZe, unbeaten all event, becomes the benchmark for next season.",
+     "For Paris Gentle Mates, fourth place is a major result: the European franchise is settling among the best teams in a circuit long dominated by Americans."
+    ],
+    "watch": [
+     "The 2027 CDL season on Modern Warfare 4.",
+     "OpTic’s response, winning the EWC three weeks later."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب FaZe Vegas على OpTic Texas بنتيجة 5-2 في النهائي الكبير لبطولة Champs 2026 في Call of Duty League يوم 19 يوليو في Michelob ULTRA Arena بلاس فيغاس، على أرضه.",
+     "فاز OpTic بالخريطة الأولى (Hardpoint على Colossus، ‏250-216)، ثم فاز FaZe بأربع متتالية، وقلّص OpTic الفارق إلى 4-2 في Overload قبل أن يحسم FaZe بنتيجة 6-5 في البحث والتدمير على Hacienda.",
+     "فاز FaZe بالبطولة كلها عبر الجهة العليا: 3-1 على G2 Minnesota، و3-0 على Riyadh Falcons، ثم 3-2 على OpTic في نهائي الجهة العليا.",
+     "من أصل مليوني دولار: 800,000 لـFaZe، و480,000 لـOpTic، و320,000 لـRiyadh Falcons، و160,000 لـParis Gentle Mates صاحب المركز الرابع.",
+     "اختير Simp (25 عامًا) أفضل لاعب وأحرز لقبه الثالث في CDL معادلًا رقم Crimsix وClayster وKarma وShotzzy. ونال Abuzah و04 أول لقب عالمي بعد خسارة نهائي 2025 أمام OpTic."
+    ],
+    "ctx": [
+     "كان OpTic يسعى إلى لقب ثالث متتالٍ بعد فوزه على Modern Warfare III وBlack Ops 6. وهذا ثاني لقب لـFaZe في Champs بعد 2021 حين كان الفريق في أتلانتا."
+    ],
+    "analysis": [
+     "تمثل نهاية سلسلة OpTic تغيّر دورة قبيل الانتقال إلى Modern Warfare 4، ويصبح FaZe، الذي لم يُهزم طوال البطولة، المرجع للموسم المقبل.",
+     "بالنسبة لـParis Gentle Mates، يُعد المركز الرابع نتيجة مهمة، إذ يرسخ الامتياز الأوروبي مكانه بين أفضل فرق دائرة هيمن عليها الأمريكيون طويلًا."
+    ],
+    "watch": [
+     "موسم CDL 2027 على Modern Warfare 4.",
+     "ردّ OpTic الذي فاز بكأس العالم بعد ثلاثة أسابيع."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "7月19日，FaZe Vegas在主场拉斯维加斯Michelob ULTRA Arena举行的2026年使命召唤联赛冠军赛总决赛中，以5比2击败OpTic Texas。",
+     "OpTic拿下首图（Colossus据点争夺，250比216），随后FaZe连下四图；OpTic在超载模式中追至2比4，FaZe最终在Hacienda搜索与摧毁中以6比5锁定胜局。",
+     "FaZe全程从胜者组晋级：3比1胜G2 Minnesota，3比0胜Riyadh Falcons，胜者组决赛3比2胜OpTic。",
+     "200万美元奖金中：FaZe获得80万美元，OpTic 48万美元，Riyadh Falcons 32万美元，第四名Paris Gentle Mates 16万美元。",
+     "25岁的Simp当选MVP，第三次夺得CDL冠军，追平Crimsix、Clayster、Karma和Shotzzy的纪录。Abuzah和04在2025年决赛输给OpTic后首获世界冠军。"
+    ],
+    "ctx": [
+     "OpTic此前在《现代战争III》和《黑色行动6》赛季连续夺冠，此次冲击三连冠。这是FaZe第二次夺得冠军赛冠军，上一次是2021年，当时队伍驻地在亚特兰大。"
+    ],
+    "analysis": [
+     "OpTic连冠终结，标志着在切换至《现代战争4》前的周期更替。全程不败的FaZe成为新赛季的标杆。",
+     "对Paris Gentle Mates而言，第四名是重要成绩：这支欧洲战队在长期由美国队伍主导的联赛中站稳了脚跟。"
+    ],
+    "watch": [
+     "基于《现代战争4》的2027年CDL赛季。",
+     "三周后夺得电竞世界杯冠军的OpTic的回应。"
+    ]
+   }
   },
   {
    "date": "2026-07-19",
@@ -10537,7 +12297,87 @@
    "take_ar": "رغم الخسارة، KC هي الفريق الأوروبي الوحيد الذي بلغ نهائي LoL في البطولة، وعلى أرضه.",
    "title_zh": "EWC：Karmine Corp在巴黎决赛中0-3负于Dplus KIA",
    "body_zh": "击败T1的次日，KC在电竞世界杯英雄联盟项目决赛中不敌这支韩国战队。",
-   "take_zh": "虽然落败，KC仍是唯一一支在主场打进EWC英雄联盟决赛的欧洲队伍。"
+   "take_zh": "虽然落败，KC仍是唯一一支在主场打进EWC英雄联盟决赛的欧洲队伍。",
+   "deep": {
+    "facts": [
+     "Dplus KIA bat la Karmine Corp 3-0 en finale du tournoi League of Legends de l’Esports World Cup 2026 à Paris.",
+     "Selon esports.gg, la KC a montré des signes de résistance dans les deux premières manches, mais aucun dans la troisième, face à une équipe supérieure en phase de lane, en contrôle de carte et en combats.",
+     "Parcours de la KC : défaite d’entrée contre Gen.G, victoires contre Team Secret et Sentinels, puis Anyone’s Legend en quart et T1 en demi-finale.",
+     "Parcours de Dplus KIA, troisième des qualifications coréennes : défaite d’entrée contre Anyone’s Legend, victoires contre FURIA et G2, puis BLG 2-1 et Gen.G 2-1. Gen.G finit troisième en battant T1 2-1.",
+     "L’effectif de Dplus KIA : Siwoo, Lucid, ShowMaker, Smash et Career. C’est sa première grande percée internationale depuis les Worlds 2024."
+    ],
+    "ctx": [
+     "Hanwha Life, vainqueur du MSI quelques jours plus tôt, a été éliminé par T1 en quart. G2 est sorti en phase de groupes. Selon Esports Charts, l’audience moyenne du tournoi LoL a progressé d’un tiers."
+    ],
+    "analysis": [
+     "Le parcours de la KC jusqu’en finale, avec la victoire sur T1, est le meilleur résultat d’une équipe européenne sur LoL à l’EWC. Le 3-0 en finale rappelle pourtant l’écart qui reste avec les meilleures équipes coréennes.",
+     "Ce tournoi a servi de répétition générale : la KC confirmera aux Worlds en atteignant les quarts de finale, où T1 prendra sa revanche 3-1."
+    ],
+    "watch": [
+     "L’effectif de la KC pour 2027.",
+     "La place du tournoi LoL à l’EWC 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Dplus KIA beat Karmine Corp 3-0 in the Esports World Cup 2026 League of Legends final in Paris.",
+     "According to esports.gg, KC showed signs of resistance in the first two games but none in the third, against a team stronger in lane, map control and teamfights.",
+     "KC’s path: an opening loss to Gen.G, wins over Team Secret and Sentinels, then Anyone’s Legend in the quarter-final and T1 in the semi-final.",
+     "Dplus KIA’s path, as third seed from the Korean qualifier: an opening loss to Anyone’s Legend, wins over FURIA and G2, then BLG 2-1 and Gen.G 2-1. Gen.G finished third by beating T1 2-1.",
+     "Dplus KIA’s roster: Siwoo, Lucid, ShowMaker, Smash and Career. It is the team’s first big international breakthrough since Worlds 2024."
+    ],
+    "ctx": [
+     "Hanwha Life, MSI winner a few days earlier, was knocked out by T1 in the quarter-final. G2 went out in the group stage. According to Esports Charts, the LoL event’s average viewership rose by a third."
+    ],
+    "analysis": [
+     "KC’s run to the final, including the win over T1, is the best result by a European team in LoL at the EWC. The 3-0 final still shows the gap that remains with the best Korean teams.",
+     "The event served as a dress rehearsal: KC confirmed at Worlds by reaching the quarter-finals, where T1 got revenge 3-1."
+    ],
+    "watch": [
+     "KC’s roster for 2027.",
+     "LoL’s place at EWC 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب Dplus KIA على Karmine Corp بنتيجة 3-0 في نهائي بطولة League of Legends في كأس العالم للرياضات الإلكترونية 2026 بباريس.",
+     "بحسب esports.gg، أظهرت KC بوادر مقاومة في المباراتين الأوليين دون الثالثة، أمام فريق متفوق في المسارات والسيطرة على الخريطة والمعارك الجماعية.",
+     "مسار KC: خسارة افتتاحية أمام Gen.G، ثم فوز على Team Secret وSentinels، ثم على Anyone’s Legend في ربع النهائي وT1 في نصف النهائي.",
+     "مسار Dplus KIA، ثالث التصفيات الكورية: خسارة افتتاحية أمام Anyone’s Legend، ثم فوز على FURIA وG2، ثم على BLG ‏2-1 وGen.G ‏2-1. وحلّ Gen.G ثالثًا بفوزه على T1 ‏2-1.",
+     "تشكيلة Dplus KIA: ‏Siwoo وLucid وShowMaker وSmash وCareer. وهذا أول اختراق دولي كبير للفريق منذ Worlds 2024."
+    ],
+    "ctx": [
+     "خرج Hanwha Life، بطل MSI قبل أيام، أمام T1 في ربع النهائي، وخرج G2 من دور المجموعات. وبحسب Esports Charts ارتفع متوسط المشاهدة في بطولة LoL بمقدار الثلث."
+    ],
+    "analysis": [
+     "يمثل بلوغ KC النهائي، مع الفوز على T1، أفضل نتيجة لفريق أوروبي في LoL ضمن البطولة، لكن خسارة النهائي 3-0 تذكّر بالفارق القائم مع أفضل الفرق الكورية.",
+     "كانت البطولة بروفة عامة: فقد أكدت KC مستواها في Worlds ببلوغ ربع النهائي، حيث ثأر T1 بنتيجة 3-1."
+    ],
+    "watch": [
+     "تشكيلة KC لعام 2027.",
+     "مكانة LoL في نسخة 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Dplus KIA在巴黎2026年电竞世界杯英雄联盟决赛中以3比0击败Karmine Corp。",
+     "据esports.gg报道，KC在前两局尚有抵抗，第三局则毫无还手之力，对手在对线、地图控制和团战上全面占优。",
+     "KC晋级之路：首战负于Gen.G，随后战胜Team Secret和Sentinels，四分之一决赛击败Anyone’s Legend，半决赛击败T1。",
+     "作为韩国预选赛第三名的Dplus KIA：首战负于Anyone’s Legend，随后战胜FURIA和G2，再以2比1淘汰BLG和Gen.G。Gen.G在季军赛2比1战胜T1。",
+     "Dplus KIA阵容：Siwoo、Lucid、ShowMaker、Smash和Career。这是该队自2024年全球总决赛以来首次在国际赛场取得重大突破。"
+    ],
+    "ctx": [
+     "几天前刚夺得MSI冠军的Hanwha Life在四分之一决赛被T1淘汰，G2小组赛出局。据Esports Charts统计，英雄联盟项目的平均观看人数增长了三分之一。"
+    ],
+    "analysis": [
+     "KC击败T1打进决赛，是欧洲队伍在电竞世界杯英雄联盟项目上的最佳成绩。但决赛0比3也说明与韩国顶级队伍仍有差距。",
+     "这次比赛成为一次预演：KC随后在全球总决赛打进八强，T1在那里以3比1完成复仇。"
+    ],
+    "watch": [
+     "KC 2027年的阵容。",
+     "英雄联盟在2027年电竞世界杯中的地位。"
+    ]
+   }
   },
   {
    "id": 185,
@@ -10559,7 +12399,87 @@
    "take_ar": "يملك النادي الفرنسي بهذه التشكيلة أحد أكثر الفرق تتويجًا في العالم، وهي ميزة نادرة لشركائه في جنوب شرق آسيا.",
    "title_zh": "女子MLBB：Team Vitality在巴黎卫冕世界冠军",
    "body_zh": "Vitality的印尼阵容在电竞世界杯MLBB女子国际赛决赛中4-2击败NAVI PH，连续第二次夺得EWC冠军，也是第四个MWI冠军，奖金15万美元。",
-   "take_zh": "凭借这套阵容，这家法国俱乐部拥有全球电竞中最成功的队伍之一，这对其东南亚合作伙伴而言是难得的资产。"
+   "take_zh": "凭借这套阵容，这家法国俱乐部拥有全球电竞中最成功的队伍之一，这对其东南亚合作伙伴而言是难得的资产。",
+   "deep": {
+    "facts": [
+     "Le 18 juillet à Paris, Team Vitality (club français, effectif indonésien) bat NAVI PH 4-2 en finale (BO7) du MLBB Women’s International de l’Esports World Cup 2026.",
+     "NAVI gagne la première manche, Vitality égalise puis prend l’avantage 2-1 et conclut à la sixième manche. La finale rejouait celle de 2024, gagnée par NAVI.",
+     "C’est le deuxième titre EWC de suite pour Vitality et son quatrième MWI. L’équipe touche 150 000 $ et 1 000 points.",
+     "Viorelle « Vival » Chen est élue MVP pour la deuxième fois (25 000 $ de bonus).",
+     "Geltik Cyber Team, seule équipe européenne en phase finale, prend la troisième place en battant Galaxy Phoenix 3-0 (50 000 $ et 500 points)."
+    ],
+    "ctx": [
+     "Le tournoi, renommé Women’s International au lieu de Women’s Invitational, faisait ses vrais débuts en Europe. Selon Esports Charts, il a battu son record d’audience avec 565 500 spectateurs simultanés."
+    ],
+    "analysis": [
+     "Avec quatre titres mondiaux, cet effectif est l’un des plus titrés de l’esport féminin, toutes disciplines confondues. Pour Vitality, c’est aussi un actif d’image fort en Asie du Sud-Est, marché clé du mobile.",
+     "Les 1 000 points comptent aussi pour le Club Championship, où Vitality finira troisième : la section féminine contribue directement au classement général du club."
+    ],
+    "watch": [
+     "La capacité de Vitality à garder cet effectif.",
+     "La progression des équipes européennes comme Geltik Cyber Team."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 18 July in Paris, Team Vitality (French club, Indonesian roster) beat NAVI PH 4-2 in the Bo7 final of the MLBB Women’s International at Esports World Cup 2026.",
+     "NAVI won game one, Vitality levelled, went 2-1 up and closed it out in game six. The final was a rematch of 2024, won by NAVI.",
+     "It is Vitality’s second straight EWC title and fourth MWI. The team earns $150,000 and 1,000 points.",
+     "Viorelle “Vival” Chen is MVP for the second time ($25,000 bonus).",
+     "Geltik Cyber Team, the only European team in the knockout stage, took third by beating Galaxy Phoenix 3-0 ($50,000 and 500 points)."
+    ],
+    "ctx": [
+     "Renamed Women’s International instead of Women’s Invitational, the event made its proper European debut. According to Esports Charts, it set its viewership record with 565,500 peak viewers."
+    ],
+    "analysis": [
+     "With four world titles, this roster is among the most decorated in women’s esports across all games. For Vitality it is also a strong image asset in Southeast Asia, a key mobile market.",
+     "The 1,000 points also count towards the Club Championship, where Vitality finished third: the women’s team contributes directly to the club’s overall ranking."
+    ],
+    "watch": [
+     "Whether Vitality can keep this roster.",
+     "The progress of European teams like Geltik Cyber Team."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 18 يوليو بباريس، تغلّب Team Vitality (نادٍ فرنسي بتشكيلة إندونيسية) على NAVI PH بنتيجة 4-2 في نهائي (من سبع مباريات) MLBB Women’s International ضمن كأس العالم للرياضات الإلكترونية 2026.",
+     "فاز NAVI بالمباراة الأولى، فعادل Vitality ثم تقدم 2-1 وحسم في المباراة السادسة. وكان النهائي إعادة لنهائي 2024 الذي فاز به NAVI.",
+     "هذا ثاني لقب متتالٍ لـVitality في كأس العالم ورابع لقب في MWI، ويحصل الفريق على 150,000 دولار و1,000 نقطة.",
+     "اختيرت فيوريل «Vival» تشين أفضل لاعبة للمرة الثانية (مكافأة 25,000 دولار).",
+     "حلّ Geltik Cyber Team، الفريق الأوروبي الوحيد في الأدوار الإقصائية، ثالثًا بفوزه على Galaxy Phoenix بنتيجة 3-0 (50,000 دولار و500 نقطة)."
+    ],
+    "ctx": [
+     "أُعيدت تسمية البطولة إلى Women’s International بدل Women’s Invitational، وخاضت ظهورها الأوروبي الفعلي الأول. وبحسب Esports Charts حطمت رقمها في المشاهدة بذروة 565,500 مشاهد."
+    ],
+    "analysis": [
+     "بأربعة ألقاب عالمية، تعد هذه التشكيلة من أكثر فرق الرياضات الإلكترونية النسائية تتويجًا في كل الألعاب، وهي لـVitality رصيد صورة قوي في جنوب شرق آسيا، السوق الرئيسية لألعاب الهاتف.",
+     "تُحتسب النقاط الـ1,000 أيضًا في بطولة الأندية التي أنهاها Vitality ثالثًا، فالفريق النسائي يسهم مباشرة في الترتيب العام للنادي."
+    ],
+    "watch": [
+     "قدرة Vitality على الاحتفاظ بهذه التشكيلة.",
+     "تطور الفرق الأوروبية مثل Geltik Cyber Team."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "7月18日在巴黎，Team Vitality（法国俱乐部，印尼阵容）在2026年电竞世界杯无尽对决女子国际赛决赛（BO7）中以4比2击败NAVI PH。",
+     "NAVI先下一城，Vitality扳平后以2比1领先，并在第六局锁定胜局。这场决赛是2024年决赛的重演，当年NAVI夺冠。",
+     "这是Vitality连续第二次夺得电竞世界杯冠军，也是第四个MWI冠军。队伍获得15万美元和1000分。",
+     "Viorelle “Vival” Chen第二次当选MVP（额外奖金2.5万美元）。",
+     "唯一进入淘汰赛的欧洲队伍Geltik Cyber Team以3比0战胜Galaxy Phoenix获得季军（5万美元和500分）。"
+    ],
+    "ctx": [
+     "赛事由“女子邀请赛”更名为“女子国际赛”，正式在欧洲亮相。据Esports Charts统计，本届峰值观看人数达56.55万，创赛事纪录。"
+    ],
+    "analysis": [
+     "四夺世界冠军，让这支阵容跻身各项目女子电竞中荣誉最多的队伍之列。对Vitality而言，这也是其在东南亚这一移动电竞关键市场的重要品牌资产。",
+     "这1000分同样计入俱乐部锦标赛，Vitality最终排名第三：女子战队直接为俱乐部总排名作出贡献。"
+    ],
+    "watch": [
+     "Vitality能否留住这支阵容。",
+     "Geltik Cyber Team等欧洲队伍的进步。"
+    ]
+   }
   },
   {
    "date": "2026-07-18",
@@ -10581,7 +12501,87 @@
    "take_ar": "بحسب Esports Charts، تجاوزت ذروة مشاهدة النهائي 802 ألف مشاهد متزامن، وهي الأعلى لـ Free Fire منذ أربع سنوات.",
    "title_zh": "EWC Free Fire：墨西哥战队LYON在巴黎夺冠",
    "body_zh": "LYON赢得电竞世界杯Free Fire项目冠军，获得30万美元，并直接晋级2026年全球总决赛。这是拉丁美洲战队首次在该项目夺得EWC冠军。",
-   "take_zh": "据Esports Charts统计，决赛同时观看人数超过80.2万，是Free Fire四年来的最佳成绩。"
+   "take_zh": "据Esports Charts统计，决赛同时观看人数超过80.2万，是Free Fire四年来的最佳成绩。",
+   "deep": {
+    "facts": [
+     "Le club mexicain LYON remporte le tournoi Free Fire de l’Esports World Cup 2026 à Paris, devant 11 autres finalistes, après sept manches de phase finale.",
+     "À la 5e manche, LYON réalise 33 éliminations et un Booyah, battant le record de l’EWC (28 éliminations, Team Falcons en 2024). Joker termine meilleur éliminateur de l’équipe avec 11 éliminations.",
+     "LYON atteint le « Champion Rush Point » après la 6e manche puis prend le Booyah de la 7e, aidé par un AG.AL réduit et une poussée mal calculée de LOUD.",
+     "Après une phase de groupes décevante, LYON avait fini premier de la phase de survie la veille, avec 25 et 20 éliminations dans deux manches.",
+     "LYON touche 300 000 $, 1 000 points et une place directe pour les Global Finals 2026. Selon Esports Charts, le pic d’audience (802 488 spectateurs, à la 7e manche) est le plus haut pour Free Fire depuis 2022."
+    ],
+    "ctx": [
+     "Le public parisien soutenait surtout les équipes brésiliennes LOUD et Fluxo W7M. LYON ne participait qu’à deux tournois de l’EWC, dont League of Legends où il a fini dans les dernières places."
+    ],
+    "analysis": [
+     "Le record d’audience montre la puissance du jeu en Inde, en Asie du Sud-Est et en Amérique latine : les diffusions en hindi, vietnamien et indonésien ont chacune dépassé 200 000 spectateurs.",
+     "Pour LYON, ce titre donne une visibilité mondiale à un club mexicain, quelques mois avant que son équipe League of Legends atteigne les quarts de finale des Worlds. C’est un exemple de club latino-américain multi-jeux qui gagne en stature."
+    ],
+    "watch": [
+     "Les Free Fire Global Finals 2026.",
+     "Le retour du marché indien dans l’écosystème Free Fire."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Mexican club LYON wins the Esports World Cup 2026 Free Fire event in Paris, ahead of 11 other finalists, after seven final-stage rounds.",
+     "In round 5, LYON scored 33 eliminations and a Booyah, breaking the EWC record (28 eliminations, Team Falcons in 2024). Joker led the team with 11 eliminations.",
+     "LYON reached Champion Rush Point after round 6, then took the round 7 Booyah, helped by a short-handed AG.AL and a poorly timed LOUD push.",
+     "After a disappointing group stage, LYON had topped the survival stage the day before, with 25 and 20 eliminations in two rounds.",
+     "LYON earns $300,000, 1,000 points and a direct Global Finals 2026 spot. According to Esports Charts, the 802,488 peak (in round 7) is Free Fire’s highest since 2022."
+    ],
+    "ctx": [
+     "The Paris crowd mostly backed Brazilian teams LOUD and Fluxo W7M. LYON entered only two EWC tournaments, including League of Legends, where it finished near the bottom."
+    ],
+    "analysis": [
+     "The viewership record shows the game’s strength in India, Southeast Asia and Latin America: Hindi, Vietnamese and Indonesian broadcasts each topped 200,000 viewers.",
+     "For LYON, the title gives a Mexican club global visibility, months before its League of Legends team reached the Worlds quarter-finals. It is an example of a Latin American multi-game club growing in stature."
+    ],
+    "watch": [
+     "The 2026 Free Fire Global Finals.",
+     "India’s return to the Free Fire ecosystem."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يفوز النادي المكسيكي LYON ببطولة Free Fire في كأس العالم للرياضات الإلكترونية 2026 بباريس، متقدمًا على 11 فريقًا في النهائيات بعد سبع جولات.",
+     "في الجولة الخامسة سجّل LYON ‏33 إقصاءً وBooyah، محطمًا رقم البطولة (28 إقصاءً لـTeam Falcons في 2024). وكان Joker الأكثر إقصاءً في فريقه بـ11.",
+     "بلغ LYON نقطة Champion Rush بعد الجولة السادسة ثم أحرز Booyah السابعة، مستفيدًا من نقص في صفوف AG.AL وهجوم غير موفق التوقيت من LOUD.",
+     "بعد دور مجموعات مخيب، تصدّر LYON مرحلة البقاء في اليوم السابق مع 25 و20 إقصاءً في جولتين.",
+     "يحصل LYON على 300,000 دولار و1,000 نقطة ومقعد مباشر في Global Finals 2026. وبحسب Esports Charts فإن ذروة المشاهدة (802,488 في الجولة السابعة) هي الأعلى للعبة منذ 2022."
+    ],
+    "ctx": [
+     "ساند الجمهور الباريسي خصوصًا الفريقين البرازيليين LOUD وFluxo W7M. ولم يشارك LYON إلا في بطولتين، منها League of Legends التي أنهاها في المراكز الأخيرة."
+    ],
+    "analysis": [
+     "يُظهر رقم المشاهدة قوة اللعبة في الهند وجنوب شرق آسيا وأمريكا اللاتينية، إذ تجاوز البث بالهندية والفيتنامية والإندونيسية 200,000 مشاهد لكل منها.",
+     "بالنسبة لـLYON، يمنح اللقب ناديًا مكسيكيًا ظهورًا عالميًا قبل أشهر من بلوغ فريقه في League of Legends ربع نهائي Worlds، وهو مثال على نادٍ لاتيني متعدد الألعاب تتعاظم مكانته."
+    ],
+    "watch": [
+     "Free Fire Global Finals 2026.",
+     "عودة السوق الهندية إلى منظومة Free Fire."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "墨西哥俱乐部LYON在巴黎2026年电竞世界杯Free Fire项目中，经过七轮决赛力压其余11支队伍夺冠。",
+     "第5轮LYON拿下33次淘汰并吃鸡，打破Team Falcons在2024年创下的28次淘汰纪录。Joker以11次淘汰成为队内最佳。",
+     "LYON在第6轮后进入冠军冲刺点，第7轮吃鸡锁定冠军，期间AG.AL减员，LOUD推进时机失误。",
+     "小组赛表现不佳的LYON在前一天以生存阶段第一名晋级，其中两轮分别拿下25和20次淘汰。",
+     "LYON获得30万美元、1000分和2026年全球总决赛直通资格。据Esports Charts统计，第7轮时的峰值观看人数802,488，是该游戏自2022年以来的最高值。"
+    ],
+    "ctx": [
+     "巴黎观众主要支持巴西队伍LOUD和Fluxo W7M。LYON本届只参加了两个项目，其中英雄联盟排名垫底附近。"
+    ],
+    "analysis": [
+     "收视纪录显示该游戏在印度、东南亚和拉美的强大影响力：印地语、越南语和印尼语直播的峰值均超过20万。",
+     "对LYON而言，这座冠军让这家墨西哥俱乐部获得全球曝光，几个月后其英雄联盟战队还打进了全球总决赛八强。这是拉美多项目俱乐部地位提升的一个例子。"
+    ],
+    "watch": [
+     "2026年Free Fire全球总决赛。",
+     "印度市场重返Free Fire生态。"
+    ]
+   }
   },
   {
    "date": "2026-07-18",
@@ -10603,7 +12603,87 @@
    "take_ar": "فوز رمزي على حامل لقب العالم بعد أسابيع من إخفاق MSI، يعيد المصداقية للمشروع قبل بطولة العالم.",
    "title_zh": "EWC：Karmine Corp在巴黎半决赛2-1击败T1",
    "body_zh": "作为LEC二号种子，KC在巴黎凡尔赛门展览中心的主场观众面前，于半决赛爆冷击败T1。",
-   "take_zh": "在MSI失利几周后战胜卫冕世界冠军，意义重大，在全球总决赛前重建了外界对项目的信心。"
+   "take_zh": "在MSI失利几周后战胜卫冕世界冠军，意义重大，在全球总决赛前重建了外界对项目的信心。",
+   "deep": {
+    "facts": [
+     "Le 18 juillet au Paris Expo Porte de Versailles, la Karmine Corp, deuxième de la LEC, bat T1 2-1 en première demi-finale du tournoi LoL de l’Esports World Cup 2026, avec un public largement acquis à sa cause.",
+     "Manche 1 : malgré le premier sang pour la KC, T1 domine grâce au Jayce de Doran face au Shyvana de Canna, prend le Baron et dépasse 10 000 pièces d’or d’avance à 27 minutes.",
+     "Manche 2 : la KC prend l’avantage tôt, Busio sur Bard part en roaming pour piéger le Cassiopeia de Faker, et Canna sur Rumble tue Doran. Avec 4 000 pièces d’or d’avance à 13 minutes, la KC égalise malgré un Baron volé par T1.",
+     "Manche 3 : T1 mène la phase de lane et obtient trois stacks de dragon, mais la KC gagne un combat décisif autour du dragon, résiste à la défense de T1 et ferme la partie.",
+     "Selon Insider Gaming, environ 1,47 million de spectateurs ont suivi ce match, record pour une rencontre LoL à l’EWC."
+    ],
+    "ctx": [
+     "T1 était le champion du monde en titre. Dans l’autre demi-finale, Dplus KIA a battu Gen.G."
+    ],
+    "analysis": [
+     "Revenir après une manche nettement perdue contre T1 montre la capacité de réaction de la KC. Le jeu de roaming de Busio et la lane de Canna ont fait la différence dans la manche 2.",
+     "L’audience record confirme l’attrait de la KC : le club fédère au-delà de la France. Pour le projet sportif, cette victoire donne du crédit avant la qualification aux Worlds en septembre."
+    ],
+    "watch": [
+     "La finale contre Dplus KIA.",
+     "La qualification de la KC pour les Worlds."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 18 July at Paris Expo Porte de Versailles, Karmine Corp, LEC second seed, beat T1 2-1 in the first semi-final of the Esports World Cup 2026 LoL event, with a crowd largely on its side.",
+     "Game 1: despite KC’s first blood, T1 dominated through Doran’s Jayce against Canna’s Shyvana, took Baron and led by over 10,000 gold at 27 minutes.",
+     "Game 2: KC got an early edge, Busio on Bard roamed to catch Faker’s Cassiopeia, and Canna on Rumble killed Doran. With a 4,000-gold lead at 13 minutes, KC levelled despite a Baron sneaked by T1.",
+     "Game 3: T1 led in lane and reached three dragon stacks, but KC won a decisive dragon fight, withstood T1’s defence and closed the game.",
+     "According to Insider Gaming, about 1.47 million viewers watched the match, a record for an EWC LoL game."
+    ],
+    "ctx": [
+     "T1 was the reigning world champion. In the other semi-final, Dplus KIA beat Gen.G."
+    ],
+    "analysis": [
+     "Bouncing back from a heavy game-one loss to T1 shows KC’s resilience. Busio’s roaming and Canna’s laning made the difference in game two.",
+     "The record audience confirms KC’s appeal beyond France. For the sporting project, the win built credibility ahead of Worlds qualification in September."
+    ],
+    "watch": [
+     "The final against Dplus KIA.",
+     "KC’s Worlds qualification."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 18 يوليو في Paris Expo Porte de Versailles، تغلّبت Karmine Corp، ثانية LEC، على T1 بنتيجة 2-1 في نصف النهائي الأول لبطولة LoL في كأس العالم للرياضات الإلكترونية 2026، وسط جمهور مناصر لها إلى حد كبير.",
+     "المباراة 1: رغم أول قتل لـKC، هيمن T1 بفضل Jayce الذي لعبه Doran أمام Shyvana لدى Canna، وأخذ Baron وتجاوز تقدمه 10,000 قطعة ذهبية في الدقيقة 27.",
+     "المباراة 2: تقدمت KC مبكرًا، وتجوّل Busio بشخصية Bard لاصطياد Cassiopeia لدى Faker، وقتل Canna بشخصية Rumble لاعب T1 ‏Doran. وبتقدم 4,000 قطعة ذهبية في الدقيقة 13 عادلت KC رغم Baron خطفه T1.",
+     "المباراة 3: تفوق T1 في المسارات وحصل على ثلاث طبقات تنين، لكن KC فازت بمعركة حاسمة حول التنين وصمدت أمام دفاع T1 وأنهت المباراة.",
+     "بحسب Insider Gaming، تابع المباراة نحو 1.47 مليون مشاهد، وهو رقم قياسي لمباراة LoL في البطولة."
+    ],
+    "ctx": [
+     "كان T1 بطل العالم. وفي نصف النهائي الآخر تغلّب Dplus KIA على Gen.G."
+    ],
+    "analysis": [
+     "تُظهر العودة بعد خسارة ثقيلة في المباراة الأولى أمام T1 قدرة KC على الرد، وكان تجوال Busio وأداء Canna في المسار حاسمين في المباراة الثانية.",
+     "يؤكد رقم المشاهدة جاذبية KC خارج فرنسا، ومنح الفوز المشروع الرياضي مصداقية قبل التأهل إلى Worlds في سبتمبر."
+    ],
+    "watch": [
+     "النهائي أمام Dplus KIA.",
+     "تأهل KC إلى Worlds."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "7月18日在巴黎凡尔赛门展览中心，LEC二号种子Karmine Corp在2026年电竞世界杯英雄联盟首场半决赛中以2比1击败T1，现场观众几乎一边倒支持KC。",
+     "第一局：KC拿下一血，但T1凭借Doran的杰斯压制Canna的希瓦娜，拿下大龙并在27分钟时领先超过1万经济。",
+     "第二局：KC早早取得优势，Busio的巴德游走抓死Faker的卡西奥佩娅，Canna的兰博单杀Doran。KC在13分钟领先4000经济，虽被T1偷掉大龙仍扳平比分。",
+     "第三局：T1对线占优并拿到三层龙魂，但KC在一波小龙团战中大胜，顶住T1的防守后结束比赛。",
+     "据Insider Gaming报道，这场比赛约有147万人观看，创电竞世界杯英雄联盟单场纪录。"
+    ],
+    "ctx": [
+     "T1是卫冕世界冠军。另一场半决赛中，Dplus KIA击败了Gen.G。"
+    ],
+    "analysis": [
+     "首局大败后扳回系列赛，体现了KC的反弹能力。第二局Busio的游走和Canna的对线发挥了决定性作用。",
+     "创纪录的收视证明了KC在法国之外的吸引力。对竞技项目而言，这场胜利在9月冲击全球总决赛资格前增强了信心。"
+    ],
+    "watch": [
+     "对阵Dplus KIA的决赛。",
+     "KC晋级全球总决赛。"
+    ]
+   }
   },
   {
    "date": "2026-07-15",
@@ -10625,7 +12705,87 @@
    "take_ar": "وهي أيضًا أول مظهر بطولة عالم للاعب المسار العلوي Doran.",
    "title_zh": "T1的2025全球总决赛冠军皮肤随26.14版本上线",
    "body_zh": "Riot推出T1夺得2025年世界冠军的英雄皮肤，并提供包含全套皮肤的捆绑包。这是T1和Faker的第六套冠军皮肤。",
-   "take_zh": "这也是上单Doran的第一款冠军皮肤。"
+   "take_zh": "这也是上单Doran的第一款冠军皮肤。",
+   "deep": {
+    "facts": [
+     "Riot a confirmé que les skins de T1 pour son titre aux Worlds 2025 sortiraient en juillet, avec le patch 26.14 du 15 juillet.",
+     "C’est la sixième série de skins Worlds pour T1 (anciennement SKT) et pour Faker, et la première pour le toplaner Choi « Doran ».",
+     "Les champions choisis n’avaient pas été officiellement confirmés au moment de l’annonce ; seules des rumeurs circulaient.",
+     "Un skin de balise pourrait concerner Tom, qui remplace kkOma comme entraîneur principal de T1.",
+     "Riot a aussi confirmé qu’une troisième légende rejoindrait le Hall of Legends après Faker et Uzi, avec des skins premium, autour des Worlds 2026 aux États-Unis. Le nom n’a pas été annoncé."
+    ],
+    "ctx": [
+     "Chaque équipe championne du monde reçoit une série de skins, dont une part des revenus revient à l’équipe et aux joueurs. Riot a donné ces dates dans une mise à jour de développement consacrée à ARAM et au classé à 5."
+    ],
+    "analysis": [
+     "Les skins de champions du monde sont une source de revenus importante pour les clubs LoL. Pour T1, déjà six fois titré, c’est une rente régulière qui renforce son avance économique.",
+     "Le Hall of Legends prolonge cette logique : Riot transforme l’histoire de l’esport en produits, ce qui crée un lien entre fans de compétition et joueurs occasionnels."
+    ],
+    "watch": [
+     "L’annonce du troisième membre du Hall of Legends.",
+     "Les skins du champion du monde 2026, Bilibili Gaming."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Riot confirmed that T1’s Worlds 2025 skins would release in July, with patch 26.14 on 15 July.",
+     "It is the sixth set of Worlds skins for T1 (formerly SKT) and Faker, and the first for toplaner Choi “Doran”.",
+     "The champion picks had not been officially confirmed at the time of the announcement; only rumours circulated.",
+     "A ward skin could feature Tom, who replaces kkOma as T1 head coach.",
+     "Riot also confirmed a third legend would join the Hall of Legends after Faker and Uzi, with premium skins, around Worlds 2026 in the United States. The name was not announced."
+    ],
+    "ctx": [
+     "Every world-champion team receives a skin set, with a share of revenue going to the team and players. Riot gave the dates in a dev update on ARAM and Ranked 5s."
+    ],
+    "analysis": [
+     "World-champion skins are a major revenue source for LoL clubs. For T1, six-time champions, it is a regular income that strengthens its economic lead.",
+     "The Hall of Legends extends this logic: Riot turns esports history into products, linking competitive fans with casual players."
+    ],
+    "watch": [
+     "The announcement of the third Hall of Legends member.",
+     "Skins for 2026 world champions Bilibili Gaming."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أكدت Riot أن أزياء T1 الخاصة بلقب Worlds 2025 ستصدر في يوليو مع التحديث 26.14 في 15 يوليو.",
+     "هذه سادس مجموعة أزياء Worlds لـT1 (SKT سابقًا) ولـFaker، والأولى للاعب المسار العلوي تشوي «Doran».",
+     "لم تكن الشخصيات المختارة مؤكدة رسميًا وقت الإعلان، بل كانت مجرد شائعات.",
+     "قد يخص زي الحارس Tom الذي حل محل kkOma مدربًا رئيسيًا لـT1.",
+     "أكدت Riot أيضًا أن أسطورة ثالثة ستنضم إلى Hall of Legends بعد Faker وUzi، مع أزياء مميزة، في فترة Worlds 2026 بالولايات المتحدة، دون إعلان الاسم."
+    ],
+    "ctx": [
+     "يحصل كل فريق بطل للعالم على مجموعة أزياء يعود جزء من عائداتها إلى الفريق واللاعبين. وقد أعلنت Riot المواعيد في تحديث تطويري عن ARAM والنمط المصنف الخماسي."
+    ],
+    "analysis": [
+     "أزياء أبطال العالم مصدر دخل مهم لأندية LoL، وهي لـT1، البطل ست مرات، دخل منتظم يعزز تفوقه الاقتصادي.",
+     "يمدّ Hall of Legends هذا المنطق: تحوّل Riot تاريخ الرياضات الإلكترونية إلى منتجات تربط عشاق المنافسة باللاعبين العاديين."
+    ],
+    "watch": [
+     "الإعلان عن العضو الثالث في Hall of Legends.",
+     "أزياء بطل العالم 2026 Bilibili Gaming."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "Riot确认，T1的2025年全球总决赛冠军皮肤将于7月随15日上线的26.14版本推出。",
+     "这是T1（前身SKT）和Faker的第六套冠军皮肤，也是上单Choi “Doran”的第一套。",
+     "公布时冠军皮肤的英雄选择尚未得到官方确认，只有传闻。",
+     "接替kkOma出任T1主教练的Tom可能获得守卫皮肤。",
+     "Riot还确认，继Faker和Uzi之后，第三位传奇将于2026年美国全球总决赛期间入选名人堂并推出高级皮肤，人选尚未公布。"
+    ],
+    "ctx": [
+     "每支世界冠军队伍都会获得一套冠军皮肤，部分收入归队伍和选手所有。Riot是在一篇关于极地大乱斗和五排排位的开发者更新中公布这些时间的。"
+    ],
+    "analysis": [
+     "冠军皮肤是英雄联盟俱乐部的重要收入来源。对六冠王T1而言，这是一笔稳定收入，巩固了其经济优势。",
+     "名人堂延续了这一逻辑：Riot把电竞历史转化为商品，连接竞技粉丝与休闲玩家。"
+    ],
+    "watch": [
+     "名人堂第三位成员的公布。",
+     "2026年世界冠军Bilibili Gaming的冠军皮肤。"
+    ]
+   }
   },
   {
    "date": "2026-07-12",
@@ -10647,7 +12807,87 @@
    "take_ar": "نادٍ أمريكي عريق يتوَّج أخيرًا، في وقت تستقر فيه البطولة في باريس.",
    "title_zh": "EWC无畏契约：100 Thieves在巴黎3-1击败NRG",
    "body_zh": "100 Thieves击败卫冕世界冠军，拿下首个无畏契约国际冠军，获得60万美元和1,000点俱乐部积分。",
-   "take_zh": "这家美国老牌俱乐部终于登顶，恰逢EWC落户巴黎。"
+   "take_zh": "这家美国老牌俱乐部终于登顶，恰逢EWC落户巴黎。",
+   "deep": {
+    "facts": [
+     "Le 12 juillet à Paris, 100 Thieves bat NRG 3-1 en finale (BO5) du tournoi Valorant de l’Esports World Cup 2026.",
+     "100 Thieves gagne nettement les deux premières cartes, NRG prend Haven, puis 100 Thieves renverse un retard de 9-3 sur Ascent pour l’emporter 14-12 en prolongation.",
+     "Parcours : deux victoires en groupes, puis MIBR.LOS en quart et Nongshim RedForce, vainqueur du Masters Santiago, en demi-finale.",
+     "Cryocells est élu MVP avec 65 éliminations et 25 assistances en finale. 100 Thieves touche 600 000 $ et 1 000 points.",
+     "Asuna, arrivé chez 100 Thieves à 17 ans il y a plus de cinq ans, gagne son premier trophée international majeur ; l’équipe a été reconstruite autour de recrues, dont le capitaine vora."
+    ],
+    "ctx": [
+     "NRG était champion du monde en titre (Champions). Nongshim RedForce, seule équipe Pacifique en playoffs, a pris la troisième place contre BBL Esports."
+    ],
+    "analysis": [
+     "Battre le champion du monde avec un capitaine débutant valide le pari de la reconstruction autour de jeunes joueurs. Le retournement sur Ascent montre aussi un mental solide.",
+     "Pour 100 Thieves, club historique en quête de trophées sur Valorant, ce titre change la perception du projet. Il lance aussi l’EWC de Paris sur une affiche de haut niveau."
+    ],
+    "watch": [
+     "Les résultats de 100 Thieves au Stage 2 et aux Champions.",
+     "La suite de la carrière de vora comme capitaine."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 12 July in Paris, 100 Thieves beat NRG 3-1 in the Bo5 final of the Esports World Cup 2026 Valorant event.",
+     "100 Thieves comfortably won the first two maps, NRG took Haven, then 100 Thieves overturned a 9-3 deficit on Ascent to win 14-12 in overtime.",
+     "Path: two group wins, then MIBR.LOS in the quarter-final and Masters Santiago winners Nongshim RedForce in the semi-final.",
+     "Cryocells is MVP with 65 kills and 25 assists in the final. 100 Thieves earns $600,000 and 1,000 points.",
+     "Asuna, who joined 100 Thieves at 17 over five years ago, wins his first major international trophy; the team was rebuilt around rookies, including IGL vora."
+    ],
+    "ctx": [
+     "NRG were the reigning world champions (Champions). Nongshim RedForce, the only Pacific team in the playoffs, took third against BBL Esports."
+    ],
+    "analysis": [
+     "Beating the world champions with a rookie IGL validates the rebuild around young players. The Ascent comeback also shows strong mentality.",
+     "For 100 Thieves, a historic club chasing Valorant trophies, the title changes how the project is seen. It also opened the Paris EWC with a top-level matchup."
+    ],
+    "watch": [
+     "100 Thieves’ results in Stage 2 and at Champions.",
+     "vora’s development as IGL."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 12 يوليو بباريس، تغلّب 100 Thieves على NRG بنتيجة 3-1 في نهائي (من خمس خرائط) بطولة Valorant في كأس العالم للرياضات الإلكترونية 2026.",
+     "فاز 100 Thieves بالخريطتين الأوليين بسهولة، وأخذ NRG خريطة Haven، ثم قلب 100 Thieves تأخره 9-3 على Ascent ليفوز 14-12 بعد الوقت الإضافي.",
+     "المسار: فوزان في المجموعات، ثم MIBR.LOS في ربع النهائي وNongshim RedForce بطل Masters سانتياغو في نصف النهائي.",
+     "اختير Cryocells أفضل لاعب بـ65 إقصاءً و25 مساعدة في النهائي. ويحصل 100 Thieves على 600,000 دولار و1,000 نقطة.",
+     "أحرز Asuna، الذي انضم إلى 100 Thieves في السابعة عشرة قبل أكثر من خمس سنوات، أول لقب دولي كبير، وقد أعيد بناء الفريق حول لاعبين جدد بينهم القائد vora."
+    ],
+    "ctx": [
+     "كان NRG بطل العالم (Champions). وحلّ Nongshim RedForce، الفريق الوحيد من منطقة المحيط الهادئ في الأدوار الإقصائية، ثالثًا على حساب BBL Esports."
+    ],
+    "analysis": [
+     "الفوز على بطل العالم بقائد مبتدئ يثبت صواب إعادة البناء حول اللاعبين الشباب، كما تُظهر العودة على Ascent صلابة ذهنية.",
+     "بالنسبة لـ100 Thieves، النادي العريق الباحث عن ألقاب في Valorant، يغيّر هذا اللقب النظرة إلى المشروع، كما افتتح نسخة باريس بمواجهة رفيعة."
+    ],
+    "watch": [
+     "نتائج 100 Thieves في المرحلة الثانية وفي Champions.",
+     "تطور vora قائدًا."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "7月12日在巴黎，100 Thieves在2026年电竞世界杯无畏契约决赛（BO5）中以3比1击败NRG。",
+     "100 Thieves轻松拿下前两张图，NRG扳回Haven，随后100 Thieves在Ascent上从3比9落后逆转，加时以14比12获胜。",
+     "晋级之路：小组赛两胜，四分之一决赛击败MIBR.LOS，半决赛击败大师赛圣地亚哥站冠军Nongshim RedForce。",
+     "Cryocells以决赛65次击杀和25次助攻当选MVP。100 Thieves获得60万美元和1000分。",
+     "17岁加盟100 Thieves、效力五年多的Asuna赢得首个国际大赛冠军；队伍围绕新秀重建，其中包括指挥vora。"
+    ],
+    "ctx": [
+     "NRG是卫冕世界冠军（全球冠军赛）。作为唯一进入季后赛的太平洋赛区队伍，Nongshim RedForce击败BBL Esports获得季军。"
+    ],
+    "analysis": [
+     "以新秀指挥击败世界冠军，证明了围绕年轻选手重建的正确性。Ascent上的逆转也体现了强大的心理素质。",
+     "对于渴望在无畏契约项目上夺冠的老牌俱乐部100 Thieves来说，这座冠军改变了外界对其项目的看法，也为巴黎电竞世界杯带来高水平的揭幕战。"
+    ],
+    "watch": [
+     "100 Thieves在第二阶段和全球冠军赛中的表现。",
+     "vora作为指挥的成长。"
+    ]
+   }
   },
   {
    "date": "2026-07-12",
@@ -10669,7 +12909,87 @@
    "take_ar": "يفوّت BLG «الطريق الذهبي» (جميع ألقاب الموسم)، لكنه سيثأر بإحراز بطولة العالم في نوفمبر.",
    "title_zh": "MSI 2026：Hanwha Life 3-2击败BLG，首夺MSI冠军",
    "body_zh": "在大田的主场观众面前，HLE五局赢下决赛。Zeus当选MVP，成为继Faker之后第二位同时获得全球总决赛和MSI决赛MVP的选手。",
-   "take_zh": "BLG错失“全冠”（一个赛季包揽所有冠军），但将在11月以全球总决赛冠军完成复仇。"
+   "take_zh": "BLG错失“全冠”（一个赛季包揽所有冠军），但将在11月以全球总决赛冠军完成复仇。",
+   "deep": {
+    "facts": [
+     "Le 12 juillet à Daejeon, en Corée du Sud, Hanwha Life Esports bat Bilibili Gaming 3-2 en finale du MSI 2026 et remporte son premier MSI.",
+     "HLE gagne la première manche, BLG les deux suivantes, puis HLE l’emporte dans la cinquième.",
+     "Zeus est élu MVP de la finale grâce à des choix surprises (Swain, Dr. Mundo). Il devient le deuxième joueur après Faker à avoir été MVP d’une finale des Worlds et du MSI.",
+     "BLG, champion de la LPL, avait gagné le First Stand, le Split 1 et le Split 2 de LPL, et visait la « Golden Road », c’est-à-dire tous les titres majeurs d’une saison. L’équipe était arrivée en finale par le winner bracket sans perdre une série.",
+     "HLE avait fini dernier de la LCK Cup 2026 avant de reconstruire son effectif, avec notamment Zeus et Gumayusi, anciens de T1, aux côtés de Kanavi et Zeka."
+    ],
+    "ctx": [
+     "Gen.G ne s’était pas qualifié pour ce MSI et T1 a été éliminé plus tôt que prévu."
+    ],
+    "analysis": [
+     "Passer de la dernière place de la LCK Cup au titre du MSI en quelques mois est une transformation spectaculaire : la reconstruction autour d’anciens de T1 a fonctionné immédiatement.",
+     "BLG manque la « Golden Road », mais prendra sa revanche : l’équipe remportera les Worlds 2026 en battant Gen.G 3-1 en finale le 14 novembre à New York."
+    ],
+    "watch": [
+     "Le parcours de HLE à l’EWC, où T1 l’éliminera en quart.",
+     "La suite de la saison de BLG jusqu’aux Worlds."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "On 12 July in Daejeon, South Korea, Hanwha Life Esports beat Bilibili Gaming 3-2 in the MSI 2026 final, winning its first MSI.",
+     "HLE won game one, BLG the next two, then HLE took game five.",
+     "Zeus is Finals MVP thanks to pocket picks (Swain, Dr. Mundo). He becomes the second player after Faker to be Finals MVP at both Worlds and MSI.",
+     "LPL champions BLG had won First Stand, LPL Split 1 and Split 2, and were chasing the Golden Road, every major title in one season. They reached the final through the upper bracket without losing a series.",
+     "HLE finished last at the 2026 LCK Cup before rebuilding its roster, notably with ex-T1 stars Zeus and Gumayusi alongside Kanavi and Zeka."
+    ],
+    "ctx": [
+     "Gen.G did not qualify for this MSI and T1 went out earlier than expected."
+    ],
+    "analysis": [
+     "Going from last at the LCK Cup to MSI champions in a few months is a spectacular turnaround: the rebuild around ex-T1 players worked immediately.",
+     "BLG missed the Golden Road but got revenge, winning Worlds 2026 by beating Gen.G 3-1 in the final on 14 November in New York."
+    ],
+    "watch": [
+     "HLE’s run at the EWC, where T1 knocked it out in the quarter-final.",
+     "BLG’s season through to Worlds."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "في 12 يوليو في دايجون بكوريا الجنوبية، تغلّب Hanwha Life Esports على Bilibili Gaming بنتيجة 3-2 في نهائي MSI 2026، محرزًا أول لقب له في MSI.",
+     "فاز HLE بالمباراة الأولى، وBLG بالمباراتين التاليتين، ثم فاز HLE بالخامسة.",
+     "اختير Zeus أفضل لاعب في النهائي بفضل اختيارات مفاجئة (Swain وDr. Mundo)، ليصبح ثاني لاعب بعد Faker ينال لقب أفضل لاعب في نهائيي Worlds وMSI.",
+     "كان BLG، بطل LPL، قد فاز بـFirst Stand وبالمرحلتين الأولى والثانية في LPL، وكان يسعى إلى «الطريق الذهبي» أي كل الألقاب الكبرى في موسم واحد، وبلغ النهائي عبر الجهة العليا دون خسارة أي سلسلة.",
+     "أنهى HLE كأس LCK 2026 في المركز الأخير قبل إعادة بناء تشكيلته، خصوصًا مع نجمي T1 السابقين Zeus وGumayusi إلى جانب Kanavi وZeka."
+    ],
+    "ctx": [
+     "لم يتأهل Gen.G إلى هذه النسخة من MSI، وخرج T1 مبكرًا على غير المتوقع."
+    ],
+    "analysis": [
+     "الانتقال من المركز الأخير في كأس LCK إلى لقب MSI في أشهر قليلة تحوّل مذهل: فقد نجحت إعادة البناء حول لاعبي T1 السابقين فورًا.",
+     "فوّت BLG «الطريق الذهبي» لكنه ثأر بالفوز ببطولة العالم 2026 بعد تغلبه على Gen.G بنتيجة 3-1 في النهائي يوم 14 نوفمبر في نيويورك."
+    ],
+    "watch": [
+     "مسار HLE في كأس العالم للرياضات الإلكترونية حيث أقصاه T1 في ربع النهائي.",
+     "بقية موسم BLG حتى Worlds."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "7月12日在韩国大田，Hanwha Life Esports在2026年MSI决赛中以3比2击败Bilibili Gaming，首次夺得MSI冠军。",
+     "HLE先下一城，BLG连扳两局，HLE在第五局获胜。",
+     "Zeus凭借奇招（斯维因、蒙多医生）当选决赛MVP，成为继Faker之后第二位同时获得全球总决赛和MSI决赛MVP的选手。",
+     "LPL冠军BLG此前已赢得First Stand以及LPL第一、第二赛段冠军，正在冲击“大满贯之路”，即一个赛季包揽所有大赛冠军。BLG从胜者组一路未输系列赛杀进决赛。",
+     "HLE在2026年LCK杯排名垫底后重组阵容，引进前T1明星Zeus和Gumayusi，与Kanavi和Zeka搭档。"
+    ],
+    "ctx": [
+     "Gen.G未能晋级本届MSI，T1也意外提前出局。"
+    ],
+    "analysis": [
+     "几个月内从LCK杯垫底到MSI夺冠，转变令人惊叹：围绕前T1选手的重建立竿见影。",
+     "BLG错失大满贯，但随后完成复仇：11月14日在纽约的全球总决赛决赛中以3比1击败Gen.G夺冠。"
+    ],
+    "watch": [
+     "HLE在电竞世界杯的表现，八强被T1淘汰。",
+     "BLG直至全球总决赛的赛季走势。"
+    ]
+   }
   },
   {
    "id": 184,
@@ -10691,7 +13011,87 @@
    "take_ar": "لقب في الأسبوع الافتتاحي يضع NAVI في صدارة ترتيب الأندية منذ البداية.",
    "title_zh": "饿狼传说：NAVI的DarkAngel成为EWC 2026首位冠军",
    "body_zh": "墨西哥选手DarkAngel在《饿狼传说：狼之城》总决赛中击败日本选手mi2ha4，成为2026年电竞世界杯的第一位冠军，为NAVI赢得1,000点俱乐部积分。",
-   "take_zh": "开幕周的冠军让NAVI从第一周起就领跑俱乐部积分榜。"
+   "take_zh": "开幕周的冠军让NAVI从第一周起就领跑俱乐部积分榜。",
+   "deep": {
+    "facts": [
+     "Le Mexicain Luis « DarkAngel » Castillo (NAVI) bat le Japonais mi2ha4 (Virtus.pro) 5-1 en grande finale (BO9) de Fatal Fury: City of the Wolves et devient le premier champion de l’Esports World Cup 2026.",
+     "DarkAngel mène 3-0 en sets, mi2ha4 en gagne un, puis DarkAngel conclut. En demi-finale, il avait battu Nemo 5-3 ; mi2ha4 avait éliminé SCORE, NaiWang et Laggia.",
+     "DarkAngel, joueur de Terry Bogard, était le seul membre du top 8 de l’an dernier présent dans le tableau final. Il avait fini deuxième de la DreamHack Birmingham 2026.",
+     "DarkAngel gagne 250 000 $ et 1 000 points pour NAVI ; mi2ha4, joueur de Rock Howard, 130 000 $ et 750 points pour Virtus.pro. Nemo prend la troisième place contre Laggia.",
+     "Le tableau final à huit réunissait des joueurs de six régions : États-Unis, Chine, Japon, Grèce, Mexique et Taïwan."
+    ],
+    "ctx": [
+     "DarkAngel, qui joue aussi à The King of Fighters, avait quitté Guadalajara pour Chihuahua grâce à l’aide financière de sa communauté locale de jeux de combat."
+    ],
+    "analysis": [
+     "Un champion mexicain sur un jeu de combat japonais confirme la mondialisation de la scène FGC : les talents viennent désormais de partout, pas seulement du Japon et de la Corée.",
+     "Pour NAVI, ce titre en ouverture apporte 1 000 points dès la première semaine et montre l’intérêt de recruter des joueurs individuels sur plusieurs jeux de combat dans la course au Club Championship."
+    ],
+    "watch": [
+     "Les prochains résultats de DarkAngel sur le circuit Fatal Fury.",
+     "La place de Fatal Fury à l’EWC 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Mexico’s Luis “DarkAngel” Castillo (NAVI) beat Japan’s mi2ha4 (Virtus.pro) 5-1 in the Bo9 grand final of Fatal Fury: City of the Wolves, becoming the first champion of Esports World Cup 2026.",
+     "DarkAngel led 3-0 in sets, mi2ha4 took one, then DarkAngel closed it out. In the semi-final he beat Nemo 5-3; mi2ha4 had eliminated SCORE, NaiWang and Laggia.",
+     "DarkAngel, a Terry Bogard player, was the only member of last year’s top eight in the final bracket. He was runner-up at DreamHack Birmingham 2026.",
+     "DarkAngel earns $250,000 and 1,000 points for NAVI; mi2ha4, a Rock Howard player, $130,000 and 750 points for Virtus.pro. Nemo took third against Laggia.",
+     "The eight-player final bracket featured players from six regions: the United States, China, Japan, Greece, Mexico and Chinese Taipei."
+    ],
+    "ctx": [
+     "DarkAngel, who also plays The King of Fighters, moved from Guadalajara to Chihuahua with financial help from his local fighting game community."
+    ],
+    "analysis": [
+     "A Mexican champion in a Japanese fighting game confirms the FGC’s globalisation: talent now comes from everywhere, not just Japan and Korea.",
+     "For NAVI, this opening title brings 1,000 points in week one and shows the value of signing solo players across several fighting games in the Club Championship race."
+    ],
+    "watch": [
+     "DarkAngel’s next results on the Fatal Fury circuit.",
+     "Fatal Fury’s place at EWC 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تغلّب المكسيكي لويس «DarkAngel» كاستيو (NAVI) على الياباني mi2ha4 (Virtus.pro) بنتيجة 5-1 في النهائي الكبير (من تسع مجموعات) للعبة Fatal Fury: City of the Wolves، ليصبح أول بطل في كأس العالم للرياضات الإلكترونية 2026.",
+     "تقدّم DarkAngel بثلاث مجموعات دون رد، وفاز mi2ha4 بواحدة، ثم حسم DarkAngel. وفي نصف النهائي تغلّب على Nemo بنتيجة 5-3، بينما أقصى mi2ha4 كلًا من SCORE وNaiWang وLaggia.",
+     "كان DarkAngel، لاعب شخصية Terry Bogard، الوحيد من ثمانية العام الماضي في الجدول النهائي، وكان وصيف DreamHack برمنغهام 2026.",
+     "يحصل DarkAngel على 250,000 دولار و1,000 نقطة لـNAVI، وmi2ha4، لاعب Rock Howard، على 130,000 دولار و750 نقطة لـVirtus.pro. وحلّ Nemo ثالثًا على حساب Laggia.",
+     "ضم الجدول النهائي الثماني لاعبين من ست مناطق: الولايات المتحدة والصين واليابان واليونان والمكسيك وتايوان."
+    ],
+    "ctx": [
+     "انتقل DarkAngel، الذي يلعب أيضًا The King of Fighters، من غوادالاخارا إلى تشيواوا بمساعدة مالية من مجتمع ألعاب القتال المحلي."
+    ],
+    "analysis": [
+     "يؤكد تتويج بطل مكسيكي في لعبة قتال يابانية عولمة مشهد ألعاب القتال، فالمواهب تأتي اليوم من كل مكان لا من اليابان وكوريا فقط.",
+     "بالنسبة لـNAVI، يجلب هذا اللقب الافتتاحي 1,000 نقطة في الأسبوع الأول، ويُظهر فائدة التعاقد مع لاعبين فرديين في عدة ألعاب قتال ضمن سباق بطولة الأندية."
+    ],
+    "watch": [
+     "نتائج DarkAngel المقبلة في دائرة Fatal Fury.",
+     "مكانة Fatal Fury في نسخة 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "墨西哥选手Luis “DarkAngel” Castillo（NAVI）在《饿狼传说：群狼之城》总决赛（BO9）中以5比1击败日本选手mi2ha4（Virtus.pro），成为2026年电竞世界杯首个冠军。",
+     "DarkAngel先以3比0领先，mi2ha4扳回一盘，随后DarkAngel锁定胜局。半决赛他以5比3击败Nemo；mi2ha4则先后淘汰SCORE、NaiWang和Laggia。",
+     "使用特瑞·博加德的DarkAngel是去年八强中唯一进入本届决赛圈的选手，他曾获得DreamHack伯明翰2026亚军。",
+     "DarkAngel获得25万美元，并为NAVI赢得1000分；使用洛克·霍华德的mi2ha4获得13万美元，为Virtus.pro赢得750分。Nemo击败Laggia获得季军。",
+     "八人决赛圈选手来自六个地区：美国、中国、日本、希腊、墨西哥和中国台北。"
+    ],
+    "ctx": [
+     "同样参加《拳皇》比赛的DarkAngel，在当地格斗游戏社区的资助下从瓜达拉哈拉搬到奇瓦瓦。"
+    ],
+    "analysis": [
+     "墨西哥选手在日本格斗游戏中夺冠，印证了格斗游戏圈的全球化：人才已不再只来自日本和韩国。",
+     "对NAVI而言，这一开幕冠军在第一周就带来1000分，也说明在俱乐部锦标赛竞争中签下多款格斗游戏个人选手的价值。"
+    ],
+    "watch": [
+     "DarkAngel在饿狼传说赛事中的后续成绩。",
+     "饿狼传说在2027年电竞世界杯中的地位。"
+    ]
+   }
   },
   {
    "date": "2026-07-11",
