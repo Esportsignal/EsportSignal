@@ -45,9 +45,18 @@ header { display:flex; align-items:center; justify-content:space-between; paddin
 .lang-seg button { min-width:34px; height:30px; padding:0 .55rem; border:none; border-radius:999px; background:transparent; color:var(--muted); font-family:inherit; font-size:.76rem; font-weight:600; cursor:pointer; }
 .lang-seg button[lang="ar"] { font-family:'IBM Plex Sans Arabic',sans-serif; font-size:.8rem; }
 .lang-seg button.active { background:var(--accent); color:#fff; }
+.lang-seg button { white-space:nowrap; }
+@media (max-width:380px) { .cta-btn { width:34px !important; height:34px !important; padding:0 !important; } .lang-seg button { min-width:26px !important; padding:0 .32rem !important; } header { padding:0 .7rem !important; gap:.5rem; } .logo { font-size:1rem !important; gap:.45rem; } .header-right { gap:.45rem !important; } .theme-btn { width:32px; height:32px; } }
+@media (max-width:340px) { .logo { font-size:.9rem !important; } .logo-pip { display:none; } .header-right { gap:.3rem !important; } }
+@media (max-width:420px) { .lang-seg button { min-width:28px; padding:0 .4rem; font-size:.72rem; } .lang-seg button[lang="ar"], .lang-seg button[lang="zh"] { font-size:.74rem; } }
 .lang-seg button:not(.active):hover { color:var(--text); }
 /* arabe : police et sens de lecture */
 :root[lang="ar"] body { font-family:'IBM Plex Sans Arabic','Source Sans 3',sans-serif; }
+:root[lang="zh"] body { font-family:'Source Sans 3','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif; }
+:root[lang="zh"] .feed-heading, :root[lang="zh"] .section-name, :root[lang="zh"] .card-title, :root[lang="zh"] .sb-title,
+:root[lang="zh"] .modal h2, :root[lang="zh"] .sheet-title, :root[lang="zh"] .stat-val, :root[lang="zh"] .modal-take strong { font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif; font-weight:700; }
+:root[lang="zh"] .card-body, :root[lang="zh"] .modal-body { line-height:1.8; }
+.lang-seg button[lang="zh"] { font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif; }
 :root[lang="ar"] .feed-heading, :root[lang="ar"] .section-name, :root[lang="ar"] .card-title, :root[lang="ar"] .sb-title,
 :root[lang="ar"] .modal h2, :root[lang="ar"] .sheet-title, :root[lang="ar"] .stat-val, :root[lang="ar"] .modal-take strong { font-family:'IBM Plex Sans Arabic',sans-serif; font-weight:700; }
 :root[lang="ar"] .card-body, :root[lang="ar"] .modal-body { line-height:1.85; }
@@ -188,6 +197,25 @@ article.card { display:block; }
 .tr-table button { background:none; border:none; padding:0; font:inherit; color:var(--text); text-align:start; cursor:pointer; line-height:1.45; }
 .tr-table button:hover { color:var(--accent2); text-decoration:underline; }
 .tr-note { font-size:.75rem; color:var(--dim); margin-top:1rem; }
+.mv-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.5rem; }
+.mv { width:100%; display:flex; flex-direction:column; gap:.45rem; text-align:start; background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:.7rem .85rem; cursor:pointer; font:inherit; color:inherit; }
+.mv:hover { border-color:rgba(124,110,245,.45); }
+.mv-meta { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; font-size:.74rem; color:var(--muted); }
+.mv-badge { font-size:.66rem; font-weight:600; padding:.1rem .5rem; border-radius:999px; }
+.mv-badge.s-off { background:rgba(76,175,125,.14); color:var(--green); }
+.mv-badge.s-press { background:rgba(91,156,246,.14); color:var(--blue); }
+.mv-badge.s-rumor { background:rgba(232,137,74,.14); color:var(--orange); }
+.mv-badge.s-coach { background:var(--bg3); color:var(--muted); }
+.mv-main { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .9rem; }
+.mv-p { font-size:.98rem; min-width:7.5rem; }
+.mv-path { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; }
+.tchip { display:inline-flex; align-items:center; gap:.4rem; padding:.2rem .6rem .2rem .25rem; border-radius:999px; background:var(--bg2); border:1px solid var(--border); font-size:.82rem; font-weight:600; }
+.tchip.ghost { padding:.2rem .65rem; font-weight:500; color:var(--muted); border-style:dashed; background:transparent; }
+.tlogo { width:22px; height:22px; border-radius:50%; color:#fff; font-size:.62rem; font-weight:700; display:inline-flex; align-items:center; justify-content:center; letter-spacing:.02em; }
+.arrow { color:var(--accent2); font-weight:700; }
+:root[dir="rtl"] .arrow { display:inline-block; transform:scaleX(-1); }
+.mv-tag.ext { font-size:.76rem; font-weight:600; color:var(--accent2); }
+.contact-link { background:none; border:none; padding:0; font:inherit; color:var(--accent2); cursor:pointer; text-decoration:underline; }
 @media (max-width:760px) { .tools-bar { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-inline:-1rem; padding-inline:1rem; } .tools-bar::-webkit-scrollbar { display:none; } .tool { flex-shrink:0; } .tr-table th:nth-child(2), .tr-table td:nth-child(2) { display:none; } .tr-table td.nw { white-space:normal; width:6.5rem; } }
 .perma-link { display:block; margin-top:.9rem; font-size:.8rem; color:var(--muted); }
 .source-url { display:block; font-size:.7rem; color:var(--dim); margin-top:.5rem; word-break:break-all; }

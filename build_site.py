@@ -30,7 +30,7 @@ MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "ao�
           "septembre", "octobre", "novembre", "décembre"]
 
 
-PERMALINK_JS = (r"<script>window.PERMALINK=function(a,l){var b=l==='fr'?'actu':(l==='en'?'en/news':'ar/news');"
+PERMALINK_JS = (r"<script>window.PERMALINK=function(a,l){var b=l==='fr'?'actu':(l+'/news');"
                 r"var t=l==='fr'?a.title:(a.title_en||a.title);"
                 r"var s=String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');"
                 r"if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>0)s=s.slice(0,i);}"
@@ -77,6 +77,8 @@ def main():
     tpl = re.sub(r'<link rel="preconnect".*?rel="stylesheet">', lambda m: local_fonts, tpl, count=1, flags=re.S)
     tpl = tpl.replace("</head>", PERMALINK_JS + "</head>", 1)
     cfg = site_pages.load_config(ROOT)
+    if cfg.get("contact_email"):
+        tpl = tpl.replace("const CONTACT_EMAIL = '';", "const CONTACT_EMAIL = " + json.dumps(cfg["contact_email"]) + ";", 1)
     if cfg.get("plausible_domain"):
         tpl = tpl.replace("</head>", f'<script defer data-domain="{e(cfg["plausible_domain"])}" src="https://plausible.io/js/script.js"></script>\n</head>', 1)
     arts = sorted(data["articles"], key=lambda a: (a["date"], a["id"]), reverse=True)
@@ -96,7 +98,8 @@ def main():
             f'<meta property="og:title" content="{e(title)}">\n<meta property="og:description" content="{e(desc)}">\n'
             f'<meta property="og:url" content="{SITE}/">\n<meta name="twitter:card" content="summary">\n'
             f'<link rel="alternate" hreflang="fr" href="{SITE}/">\n<link rel="alternate" hreflang="en" href="{SITE}/en/">\n'
-            f'<link rel="alternate" hreflang="ar" href="{SITE}/ar/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/">\n'
+            f'<link rel="alternate" hreflang="ar" href="{SITE}/ar/">\n<link rel="alternate" hreflang="zh-Hans" href="{SITE}/zh/">\n'
+            f'<link rel="alternate" hreflang="x-default" href="{SITE}/">\n'
             f'<link rel="alternate" type="application/rss+xml" title="Esport Signal" href="{SITE}/feed.xml">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>')
 
@@ -111,7 +114,7 @@ def main():
                  f'<span class="section-count">{len(arr)} info{"s" if len(arr) > 1 else ""}</span></div>'
                  + "".join(card(a, False) for a in arr) + "</section>")
     arch_links = ('<a href="/jeux/">Actualité par jeu</a><a href="/equipes/">Par équipe</a>'
-                  '<a href="/en/">English</a><a href="/ar/">العربية</a><a href="/a-propos.html">À propos</a>'
+                  '<a href="/en/">English</a><a href="/ar/">العربية</a><a href="/zh/">中文</a><a href="/a-propos.html">À propos</a><a href="/contact.html">Contact & support</a>'
                   '<a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a>'
                   '<a href="/transferts.html">Transferts</a><a href="/calendrier.ics">Calendrier (.ics)</a>'
                   '<a href="/feed.xml">Flux RSS</a><br>Archives : '

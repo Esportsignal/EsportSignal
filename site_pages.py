@@ -10,19 +10,22 @@ from datetime import datetime, timezone
 
 SITE = "https://esportsignal.com"
 
-LANGS = ("fr", "en", "ar")
-HOME = {"fr": "/", "en": "/en/", "ar": "/ar/"}
-NEWS_DIR = {"fr": "actu", "en": "en/news", "ar": "ar/news"}
-GAMES_DIR = {"fr": "jeux", "en": "en/games", "ar": "ar/games"}
-TEAMS_DIR = {"fr": "equipes", "en": "en/teams", "ar": "ar/teams"}
-ABOUT = {"fr": "a-propos.html", "en": "en/about.html", "ar": "ar/about.html"}
-FEED = {"fr": "feed.xml", "en": "en/feed.xml", "ar": "ar/feed.xml"}
-TRANSFERS = {"fr": "transferts.html", "en": "en/transfers.html", "ar": "ar/transfers.html"}
-ICS = {"fr": "calendrier.ics", "en": "en/calendar.ics", "ar": "ar/calendar.ics"}
+LANGS = ("fr", "en", "ar", "zh")
+HOME = {"fr": "/", "en": "/en/", "ar": "/ar/", "zh": "/zh/"}
+NEWS_DIR = {"fr": "actu", "en": "en/news", "ar": "ar/news", "zh": "zh/news"}
+GAMES_DIR = {"fr": "jeux", "en": "en/games", "ar": "ar/games", "zh": "zh/games"}
+TEAMS_DIR = {"fr": "equipes", "en": "en/teams", "ar": "ar/teams", "zh": "zh/teams"}
+ABOUT = {"fr": "a-propos.html", "en": "en/about.html", "ar": "ar/about.html", "zh": "zh/about.html"}
+FEED = {"fr": "feed.xml", "en": "en/feed.xml", "ar": "ar/feed.xml", "zh": "zh/feed.xml"}
+TRANSFERS = {"fr": "transferts.html", "en": "en/transfers.html", "ar": "ar/transfers.html", "zh": "zh/transfers.html"}
+CONTACT = {"fr": "contact.html", "en": "en/contact.html", "ar": "ar/contact.html", "zh": "zh/contact.html"}
+ICS = {"fr": "calendrier.ics", "en": "en/calendar.ics", "ar": "ar/calendar.ics", "zh": "zh/calendar.ics"}
 LEGAL = "mentions-legales.html"
 PRIVACY = {"fr": "confidentialite.html", "en": "en/privacy.html"}
-LOCALE = {"fr": "fr_FR", "en": "en_US", "ar": "ar_SA"}
-HTML_LANG = {"fr": "fr", "en": "en", "ar": "ar"}
+LOCALE = {"fr": "fr_FR", "en": "en_US", "ar": "ar_SA", "zh": "zh_CN"}
+HTML_LANG = {"fr": "fr", "en": "en", "ar": "ar", "zh": "zh-CN"}
+HREFLANG = {"fr": "fr", "en": "en", "ar": "ar", "zh": "zh-Hans"}
+SWITCH_LABEL = {"fr": "FR", "en": "EN", "ar": "عربي", "zh": "中文"}
 
 GAME_ORDER = ["CS2", "LoL", "Valorant", "RL", "R6", "Dota2", "CoD", "OW", "Rivals", "Fortnite",
               "Apex", "FC", "FGC", "Mobile", "Next", "Eco"]
@@ -37,6 +40,9 @@ GAME_LABEL = {
     "fr": {**_PROPER, "FGC": "Jeux de combat", "Mobile": "Jeux mobiles", "Next": "Nouveaux jeux", "Eco": "Écosystème & business"},
     "en": {**_PROPER, "FGC": "Fighting games", "Mobile": "Mobile games", "Next": "New games", "Eco": "Ecosystem & business"},
     "ar": {**_PROPER, "FGC": "ألعاب القتال", "Mobile": "ألعاب الجوال", "Next": "ألعاب جديدة", "Eco": "المنظومة والأعمال"},
+    "zh": {"CS2": "反恐精英2", "LoL": "英雄联盟", "Valorant": "无畏契约", "RL": "火箭联盟", "R6": "彩虹六号：围攻", "Dota2": "DOTA2",
+           "CoD": "使命召唤", "OW": "守望先锋", "Rivals": "漫威争锋", "Fortnite": "堡垒之夜", "Apex": "Apex英雄", "FC": "EA SPORTS FC",
+           "FGC": "格斗游戏", "Mobile": "手机游戏", "Next": "新游戏", "Eco": "生态与商业"},
 }
 _GSLUG = {"CS2": "counter-strike-2", "LoL": "league-of-legends", "Valorant": "valorant", "RL": "rocket-league",
           "R6": "rainbow-six-siege", "Dota2": "dota-2", "CoD": "call-of-duty", "OW": "overwatch",
@@ -46,6 +52,7 @@ GAME_SLUG = {
     "en": {**_GSLUG, "FGC": "fighting-games", "Mobile": "mobile-games", "Next": "new-games", "Eco": "ecosystem-business"},
 }
 GAME_SLUG["ar"] = GAME_SLUG["en"]
+GAME_SLUG["zh"] = GAME_SLUG["en"]
 
 CATS = {
     "fr": {"business": "Business & deals", "transfers": "Transferts", "compet": "Compétitions",
@@ -54,6 +61,7 @@ CATS = {
            "regul": "Regulation", "tech": "Platforms & games", "merch": "Merch & skins"},
     "ar": {"business": "الأعمال والصفقات", "transfers": "الانتقالات", "compet": "المنافسات",
            "regul": "التنظيم واللوائح", "tech": "المنصات والألعاب", "merch": "المنتجات والمظاهر"},
+    "zh": {"business": "商业与合作", "transfers": "转会", "compet": "赛事", "regul": "监管", "tech": "平台与游戏", "merch": "周边与皮肤"},
 }
 
 # Équipes suivies : nom affiché, slug, alias recherchés dans le titre et le résumé français
@@ -168,6 +176,56 @@ T = {
 }
 
 
+T["zh"] = dict(
+    tagline="面向从业者的电竞资讯", home="首页", games="游戏", teams="战队", about="关于我们",
+    legal="法律声明（法语）", privacy="隐私政策（英语）", rss="RSS订阅", live="打开实时资讯",
+    source="来源：", read_on="在{s}阅读原文", take="我们的解读", signal="重磅",
+    related="相关阅读", count="{n}条资讯", all_games="全部游戏", all_teams="全部战队",
+    game_h1="{g}电竞资讯", game_title="{g}电竞资讯、赛果与转会 | Esport Signal",
+    game_desc="2026年1月以来{g}的全部电竞资讯：赛果、转会、商业与皮肤，每条摘要均附来源链接。",
+    game_intro="自2026年1月以来共{n}条资讯，按时间倒序排列。每条摘要均附有来源链接。",
+    team_h1="{t}：全部电竞资讯", team_title="{t}电竞资讯、赛果与转会 | Esport Signal",
+    team_desc="2026年1月以来关于{t}的电竞资讯：赛果、转会与商业动态，均附来源。",
+    games_h1="按游戏浏览电竞资讯", games_title="按游戏浏览电竞资讯 | Esport Signal",
+    games_desc="选择一款游戏，查看2026年1月以来的全部电竞资讯。",
+    teams_h1="按战队浏览电竞资讯", teams_title="按战队浏览电竞资讯 | Esport Signal",
+    teams_desc="Karmine Corp、Vitality、Gentle Mates、G2、NAVI……按战队查看全部资讯。",
+    mentioned="相关战队", lang_name="中文", footer_note="摘要由Esport Signal撰写。文中提及的商标归其所有者所有。",
+    back="← 返回首页", feed_title="Esport Signal — 专业电竞资讯",
+    feed_desc="赛果、转会、商业与皮肤：每天更新三次的电竞资讯。",
+    theme="切换主题", langs="语言",
+    follow="实时关注：", follow_rss="本页RSS订阅",
+    rss_help="可添加到Feedly、Inoreader、Slack或Microsoft Teams，每有新资讯即可收到提醒。",
+    transfers="转会", transfers_title="2026电竞转会一览 | Esport Signal",
+    transfers_h1="转会一览", transfers_desc="Esport Signal自2026年1月以来追踪的全部转会、加盟与离队，按游戏分类，均附来源。",
+    col_date="日期", col_game="游戏", col_story="资讯", col_source="来源", filter_all="全部游戏", filter_label="按游戏筛选",
+    calendar="赛事日历（.ics）", tbc="具体日期待定",
+)
+
+MV = {
+    "fr": dict(off="Officiel", press="Selon la presse", rumor="Rumeur", ext="Prolongation", out="Départ", bench="Mis sur le banc",
+               coach="Staff", new="Arrivée", free="Libre", count="{n} mouvements suivis depuis janvier 2026, du plus récent au plus ancien.",
+               contact="Contact & support", contact_h1="Contacter le support",
+               contact_desc="Une question sur le site ou la newsletter, une erreur à signaler, une demande de partenariat ? Écrivez-nous, nous vous répondrons dès que possible.",
+               contact_soon="L’adresse de contact sera bientôt disponible.", contact_write="Écrire au support"),
+    "en": dict(off="Official", press="Reported", rumor="Rumour", ext="Extension", out="Departure", bench="Benched",
+               coach="Staff", new="Signing", free="Free agent", count="{n} moves tracked since January 2026, newest first.",
+               contact="Contact & support", contact_h1="Contact support",
+               contact_desc="A question about the site or the newsletter, an error to report, a partnership request? Write to us and we will get back to you as soon as possible.",
+               contact_soon="Our contact address will be available soon.", contact_write="Email support"),
+    "ar": dict(off="رسمي", press="حسب الإعلام", rumor="شائعة", ext="تمديد", out="رحيل", bench="إلى دكة البدلاء",
+               coach="الجهاز الفني", new="انضمام", free="لاعب حر", count="{n} انتقالًا ومستجدًا منذ يناير 2026، من الأحدث إلى الأقدم.",
+               contact="التواصل والدعم", contact_h1="تواصل مع الدعم",
+               contact_desc="لديك سؤال عن الموقع أو النشرة، أو خطأ تريد الإبلاغ عنه، أو طلب شراكة؟ راسلنا وسنرد عليك في أقرب وقت.",
+               contact_soon="سيتوفر عنوان التواصل قريبًا.", contact_write="راسل الدعم"),
+    "zh": dict(off="官宣", press="媒体消息", rumor="传闻", ext="续约", out="离队", bench="下放替补",
+               coach="教练组", new="加盟", free="自由身", count="自2026年1月以来共追踪{n}条人员变动，按时间倒序排列。",
+               contact="联系与支持", contact_h1="联系客服",
+               contact_desc="对网站或电子报有疑问、发现错误或有合作意向？请给我们写信，我们会尽快回复。",
+               contact_soon="联系邮箱即将公布。", contact_write="发邮件联系客服"),
+}
+
+
 def e(s):
     return escape(str(s), quote=True)
 
@@ -209,6 +267,8 @@ def fmt_date(iso, lang):
     y, m, d = map(int, iso.split("-"))
     if lang == "en":
         return f"{MONTHS['en'][m-1]} {d}, {y}"
+    if lang == "zh":
+        return f"{y}年{m}月{d}日"
     return f"{d} {MONTHS[lang][m-1]} {y}"
 
 
@@ -217,7 +277,7 @@ def count_label(n, lang):
         return T["fr"]["count"].format(n=n, s="s" if n > 1 else "")
     if lang == "en":
         return T["en"]["count"].format(n=n, s="ies" if n > 1 else "y")
-    return T["ar"]["count"].format(n=n)
+    return T[lang]["count"].format(n=n)
 
 
 def load_config(root):
@@ -234,7 +294,7 @@ def page(lang, path, title, desc, body, alternates=None, og_type="website", json
     t = T[lang]
     url = f"{SITE}/{path}" if path else f"{SITE}/"
     alt = alternates or {lang: path}
-    hreflang = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}/{p}">\n' for l, p in alt.items())
+    hreflang = "".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}/{p}">\n' for l, p in alt.items())
     if "fr" in alt and len(alt) > 1:
         hreflang += f'<link rel="alternate" hreflang="x-default" href="{SITE}/{alt["fr"]}">\n'
     ld = ""
@@ -245,7 +305,7 @@ def page(lang, path, title, desc, body, alternates=None, og_type="website", json
         plaus = f'<script defer data-domain="{e(cfg["plausible_domain"])}" src="https://plausible.io/js/script.js"></script>\n'
     switch = "".join(
         (f'<a href="/{alt[l]}" hreflang="{l}" lang="{l}"{" aria-current=\"true\" class=\"on\"" if l == lang else ""}>'
-         f'{"FR" if l == "fr" else "EN" if l == "en" else "عربي"}</a>')
+         f'{SWITCH_LABEL[l]}</a>')
         for l in LANGS if l in alt)
     privacy_link = PRIVACY.get(lang, PRIVACY["en"])
     nav = (f'<a href="/{GAMES_DIR[lang]}/">{e(t["games"])}</a><a href="/{TEAMS_DIR[lang]}/">{e(t["teams"])}</a>'
@@ -253,6 +313,7 @@ def page(lang, path, title, desc, body, alternates=None, og_type="website", json
     footer = (f'<footer class="pg-foot"><nav>'
               f'<a href="{HOME[lang]}">{e(t["home"])}</a><a href="/{GAMES_DIR[lang]}/">{e(t["games"])}</a>'
               f'<a href="/{TEAMS_DIR[lang]}/">{e(t["teams"])}</a><a href="/{ABOUT[lang]}">{e(t["about"])}</a>'
+              f'<a href="/{CONTACT[lang]}">{e(MV[lang]["contact"])}</a>'
               f'<a href="/{LEGAL}">{e(t["legal"])}</a><a href="/{privacy_link}">{e(t["privacy"])}</a>'
               f'<a href="/{TRANSFERS[lang]}">{e(t["transfers"])}</a><a href="/{ICS[lang]}">{e(t["calendar"])}</a>'
               f'<a href="/{FEED[lang]}">{e(t["rss"])}</a></nav>'
@@ -302,6 +363,39 @@ def crumbs(lang, items):
         {"@type": "ListItem", "position": i + 1, "name": label, **({"item": f"{SITE}/{p}"} if p is not None else {})}
         for i, (label, p) in enumerate(items)]}
     return f'<nav class="crumbs" aria-label="breadcrumb">{sep.join(parts)}</nav>', ld
+
+
+def team_chip(name, ghost=None):
+    if not name:
+        return f'<span class="tchip ghost">{e(ghost or "—")}</span>'
+    h = 0
+    for c in name:
+        h = (h * 31 + ord(c)) % 360
+    words = re.sub(r"[^A-Za-z0-9 ]", "", name).split()
+    ini = ("".join(w[0] for w in words)[:2].upper()) or name[:1]
+    return f'<span class="tchip"><span class="tlogo" style="background:hsl({h} 50% 42%)">{e(ini)}</span>{e(name)}</span>'
+
+
+def move_item(a, mv, lang):
+    M = MV[lang]
+    arrow = '<span class="arrow">→</span>'
+    if mv.get("t") == "ext":
+        path = team_chip(mv.get("to") or mv.get("from")) + f'<span class="mv-ext">⟳ {e(M["ext"])}</span>'
+    elif mv.get("t") == "bench":
+        path = team_chip(mv.get("from")) + arrow + team_chip(None, M["bench"])
+    elif mv.get("t") == "out":
+        path = team_chip(mv.get("from")) + arrow + team_chip(None, M["out"])
+    else:
+        path = (team_chip(mv["from"]) if mv.get("from") else team_chip(None, M["new"])) + arrow + team_chip(mv.get("to"), M["free"])
+    st = mv.get("s", "press")
+    badge = f'<span class="mv-badge s-{st}">{e(M.get(st, M["press"]))}</span>'
+    if mv.get("r") == "coach":
+        badge += f'<span class="mv-badge s-coach">{e(M["coach"])}</span>'
+    g = a["game"]
+    return (f'<li data-game="{g}"><a class="mv" href="/{article_path(a, lang)}">'
+            f'<span class="mv-meta"><span class="dot" style="background:{GAME_COLOR[g]}"></span>{e(GAME_LABEL[lang][g])} · '
+            f'<time datetime="{a["date"]}">{fmt_date(a["date"], lang)}</time>{badge}</span>'
+            f'<span class="mv-main"><strong class="mv-p">{e(mv["p"])}</strong><span class="mv-path">{path}</span></span></a></li>')
 
 
 def follow_block(lang, feed_path):
@@ -421,8 +515,8 @@ def build(root, data):
             tm = art_teams.get(a["id"], [])
             team_links = ""
             if tm:
-                team_links = (f'<p class="team-links"><strong>{e(t["mentioned"])} :</strong> ' if lang == "fr" else
-                              f'<p class="team-links"><strong>{e(t["mentioned"])}:</strong> ')
+                colon = " :" if lang == "fr" else ("：" if lang == "zh" else ":")
+                team_links = f'<p class="team-links"><strong>{e(t["mentioned"])}{colon}</strong> '
                 team_links += " ".join(f'<a href="/{team_path(s, lang)}">{e(n)}</a>' for s, n in tm) + "</p>"
             sig = f'<span class="signal">{e(t["signal"])}</span>' if a.get("signal") else ""
             rel = "".join(card(x, lang, show_game=False, heading="h3") for x in same_game)
@@ -459,7 +553,7 @@ def build(root, data):
             gteams = [(s, n) for s, (n, tl) in teams.items() if any(x["game"] == g for x in tl)]
             tl_html = ""
             if gteams:
-                tl_html = f'<p class="team-links"><strong>{e(t["mentioned"])}{" :" if lang == "fr" else ":"}</strong> ' + \
+                tl_html = f'<p class="team-links"><strong>{e(t["mentioned"])}{" :" if lang == "fr" else ("：" if lang == "zh" else ":")}</strong> ' + \
                           " ".join(f'<a href="/{team_path(s, lang)}">{e(n)}</a>' for s, n in gteams) + "</p>"
             gfeed = alts[lang][:-5] + ".xml"
             write(root, gfeed, rss_xml(lang, lst, f"Esport Signal — {label}", t["game_desc"].format(g=label), gfeed, alts[lang]))
@@ -512,14 +606,19 @@ def build(root, data):
         urls.append((f"{SITE}/{idx}", today, "daily", "0.6"))
 
     # 4. Accueils anglais et arabe (le français est la page principale index.html)
-    home_alts = {"fr": "", "en": "en/", "ar": "ar/"}
-    for lang in ("en", "ar"):
+    home_alts = {"fr": "", "en": "en/", "ar": "ar/", "zh": "zh/"}
+    for lang in ("en", "ar", "zh"):
         t = T[lang]
         if lang == "en":
             h1, intro = ("Esport Signal — professional esports news",
                          "Results, transfers, business, merch and skins across 16 games, summarised in plain English "
                          "three times a day, with a link to every source. Built for brands, agencies, clubs and journalists.")
             title = "Esport Signal — pro esports news: LoL, CS2, Valorant, Call of Duty and more"
+        elif lang == "zh":
+            h1, intro = ("Esport Signal — 专业电竞资讯",
+                         "涵盖16个项目的赛果、转会、商业动态、周边与皮肤，每天更新三次中文摘要，每条资讯均附来源链接。"
+                         "面向品牌、代理公司、俱乐部和媒体从业者。")
+            title = "Esport Signal — 专业电竞资讯：英雄联盟、CS2、无畏契约、使命召唤等"
         else:
             h1, intro = ("Esport Signal — أخبار الرياضات الإلكترونية للمحترفين",
                          "النتائج والانتقالات والأعمال والمنتجات والمظاهر في 16 لعبة، بملخصات عربية تُحدَّث ثلاث مرات يوميًا "
@@ -555,36 +654,47 @@ def build(root, data):
         t = T[lang]
         write(root, FEED[lang], rss_xml(lang, arts, t["feed_title"], t["feed_desc"], FEED[lang], HOME[lang].lstrip("/")))
 
-    # 7. Tableau des transferts
-    tr = [a for a in arts if a["cat"] == "transfers"]
+    # 7. Tableau des transferts (mouvements structurés « Joueur : Équipe A → Équipe B »)
+    mv_arts = [a for a in arts if a.get("moves")]
     tr_alts = dict(TRANSFERS)
     for lang in LANGS:
         t = T[lang]
-        games_in = [g for g in GAME_ORDER if any(a["game"] == g for a in tr)]
+        M = MV[lang]
+        games_in = [g for g in GAME_ORDER if any(a["game"] == g for a in mv_arts)]
         opts = f'<option value="">{e(t["filter_all"])}</option>' + "".join(
             f'<option value="{g}">{e(GAME_LABEL[lang][g])}</option>' for g in games_in)
-        rows = "".join(
-            f'<tr data-game="{a["game"]}"><td class="nowrap"><time datetime="{a["date"]}">{fmt_date(a["date"], lang)}</time></td>'
-            f'<td class="nowrap"><span class="dot" style="background:{GAME_COLOR[a["game"]]}"></span> {e(GAME_LABEL[lang][a["game"]])}</td>'
-            f'<td><a href="/{article_path(a, lang)}">{e(F(a, "title", lang))}</a></td>'
-            f'<td><a href="{e(a["url"])}" rel="noopener nofollow" target="_blank">{e(a["source"])}</a></td></tr>'
-            for a in tr)
+        items = "".join(move_item(a, mv, lang) for a in mv_arts for mv in a["moves"])
+        n = sum(len(a["moves"]) for a in mv_arts)
         cr, cr_ld = crumbs(lang, [(t["home"], HOME[lang].lstrip("/")), (t["transfers"], None)])
         tfeed = TRANSFERS[lang][:-5] + ".xml"
-        write(root, tfeed, rss_xml(lang, tr, f"Esport Signal — {t['transfers']}", t["transfers_desc"], tfeed, TRANSFERS[lang]))
+        write(root, tfeed, rss_xml(lang, mv_arts, f"Esport Signal — {t['transfers']}", t["transfers_desc"], tfeed, TRANSFERS[lang]))
         body = (f'{cr}<h1 class="pg-h1">{e(t["transfers_h1"])}</h1><p class="pg-intro">{e(t["transfers_desc"])}</p>'
                 f'{follow_block(lang, tfeed)}'
-                f'<label class="filter">{e(t["filter_label"])} <select id="gf">{opts}</select></label>'
-                f'<div class="table-wrap"><table class="data"><thead><tr><th>{e(t["col_date"])}</th><th>{e(t["col_game"])}</th>'
-                f'<th>{e(t["col_story"])}</th><th>{e(t["col_source"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<div class="mv-tools"><label class="filter">{e(t["filter_label"])} <select id="gf">{opts}</select></label>'
+                f'<span class="mv-count">{e(M["count"].format(n=n))}</span></div>'
+                f'<ul class="mv-list">{items}</ul>'
                 '<script>document.getElementById("gf").addEventListener("change",function(){var v=this.value;'
-                'document.querySelectorAll("tr[data-game]").forEach(function(r){r.hidden=!!v&&r.dataset.game!==v;});});</script>')
+                'document.querySelectorAll("li[data-game]").forEach(function(r){r.hidden=!!v&&r.dataset.game!==v;});});</script>')
         ld = {"@context": "https://schema.org", "@type": "Dataset", "name": t["transfers_h1"], "description": t["transfers_desc"],
               "url": f"{SITE}/{TRANSFERS[lang]}", "inLanguage": HTML_LANG[lang], "creator": publisher,
               "dateModified": today}
         write(root, TRANSFERS[lang], page(lang, TRANSFERS[lang], t["transfers_title"], t["transfers_desc"], body,
                                           alternates=tr_alts, jsonld=[ld, cr_ld], cfg=cfg))
-        urls.append((f"{SITE}/{TRANSFERS[lang]}", tr[0]["date"] if tr else today, "daily", "0.8"))
+        urls.append((f"{SITE}/{TRANSFERS[lang]}", mv_arts[0]["date"] if mv_arts else today, "daily", "0.8"))
+
+    # 7 bis. Contact
+    ct_alts = dict(CONTACT)
+    email = (cfg or {}).get("contact_email", "")
+    for lang in LANGS:
+        t = T[lang]
+        M = MV[lang]
+        cr, cr_ld = crumbs(lang, [(t["home"], HOME[lang].lstrip("/")), (M["contact"], None)])
+        action = (f'<p><a class="source-btn" href="mailto:{e(email)}">{e(M["contact_write"])} ✉</a></p><p class="mv-count">{e(email)}</p>'
+                  if email else f'<p class="mv-count">{e(M["contact_soon"])}</p>')
+        body = f'{cr}<h1 class="pg-h1">{e(M["contact_h1"])}</h1><div class="prose"><p>{e(M["contact_desc"])}</p>{action}</div>'
+        write(root, CONTACT[lang], page(lang, CONTACT[lang], f'{M["contact_h1"]} | Esport Signal', M["contact_desc"], body,
+                                        alternates=ct_alts, jsonld=[cr_ld], cfg=cfg))
+        urls.append((f"{SITE}/{CONTACT[lang]}", today, "yearly", "0.3"))
 
     # 8. Calendrier à ajouter à son agenda
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
@@ -674,7 +784,29 @@ def _about_ar(cfg):
     return ("من نحن — Esport Signal", "من نحن، وما الذي يغطيه Esport Signal، وكيف نختار الأخبار ونتحقق منها.", body)
 
 
-ABOUT_TEXT = {"fr": _about_fr, "en": _about_en, "ar": _about_ar}
+def _about_zh(cfg):
+    v = (cfg or {}).get("contact_email", "")
+    mail = f'<a href="mailto:{e(v)}">{e(v)}</a>' if v else f'<a href="/{CONTACT["zh"]}">联系页面</a>'
+    body = f"""<h1 class="pg-h1">关于我们</h1>
+<div class="prose">
+<p>Esport Signal是一项面向电竞从业者的资讯服务，读者包括品牌与广告主、代理公司、俱乐部、赛事主办方、媒体和投资人。我们的目标很简单：让你在几分钟内了解今天、本周或本月真正重要的事情，而不必浏览几十个网站。</p>
+<h2>你能在这里看到什么</h2>
+<ul>
+<li>重大赛事的结果、转会、商业合作、监管动态，以及周边和游戏内皮肤的发布。</li>
+<li>覆盖16个领域：英雄联盟、反恐精英2、无畏契约、火箭联盟、彩虹六号：围攻、DOTA2、使命召唤、守望先锋、漫威争锋、堡垒之夜、Apex英雄、EA SPORTS FC，以及格斗游戏、手机游戏、新游戏和商业生态。</li>
+<li>每条资讯都包含客观摘要、简短的“我们的解读”和原始来源链接。</li>
+<li>提供法语、英语、阿拉伯语和中文四种语言。</li>
+</ul>
+<h2>我们的方法</h2>
+<p>网站每天更新三次，大约在巴黎时间9点、15点和23点。资讯来自明确的来源：游戏厂商和赛事主办方的官方公告、Sheep Esports以及专业电竞媒体。只有在线上来源明确报道的消息才会发布，并始终附上来源链接。传闻会明确标注。</p>
+<p>摘要由我们用自己的语言撰写，不转载原文，欢迎你阅读原始文章。写作和翻译借助人工智能工具完成，并遵循严格规则：没有来源不发布，不编造任何数据。</p>
+<h2>发现错误？</h2>
+<p>请联系我们：{mail}。我们会尽快更正。</p>
+</div>"""
+    return ("关于Esport Signal：面向从业者的电竞资讯", "我们是谁、Esport Signal报道哪些内容，以及如何挑选和核实资讯。", body)
+
+
+ABOUT_TEXT = {"fr": _about_fr, "en": _about_en, "ar": _about_ar, "zh": _about_zh}
 
 
 def legal_text(cfg):
@@ -770,6 +902,9 @@ PAGES_CSS = """*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 --green:#4CAF7D;--orange:#E8894A;--blue:#5B9CF6;--purple:#A78BFA;--pink:#E879A0;--gold:#E0B44C;--shadow:none;color-scheme:dark}
 body{background:var(--bg);color:var(--text);font-family:'Source Sans 3',sans-serif;font-size:16px;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
 :root[lang="ar"] body{font-family:'IBM Plex Sans Arabic','Source Sans 3',sans-serif}
+:root[lang|="zh"] body{font-family:'Source Sans 3','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif}
+:root[lang|="zh"] .pg-h1,:root[lang|="zh"] .story h1,:root[lang|="zh"] .card-title,:root[lang|="zh"] .pg-h2,:root[lang|="zh"] .related h2,:root[lang|="zh"] .prose h2,:root[lang|="zh"] .take strong{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif;font-weight:700}
+:root[lang|="zh"] .card-body,:root[lang|="zh"] .story-body,:root[lang|="zh"] .prose{line-height:1.85}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent2);outline-offset:2px;border-radius:6px}
 .pg-head{display:flex;align-items:center;gap:1.2rem;padding:0 1.5rem;height:58px;border-bottom:1px solid var(--border);background:var(--bg);position:sticky;top:0;z-index:10}
@@ -832,6 +967,22 @@ table.data th{text-align:start;font-weight:600;color:var(--muted);background:var
 table.data td{padding:.65rem .8rem;border-top:1px solid var(--border);vertical-align:top}
 table.data td a{color:var(--text)}table.data td:last-child{white-space:nowrap}table.data td:last-child a{color:var(--muted)}
 .nowrap{white-space:nowrap}
+.mv-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-bottom:.9rem}.mv-tools .filter{margin:0}
+.mv-count{font-size:.82rem;color:var(--muted)}
+.mv-list{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.mv{display:flex;flex-direction:column;gap:.45rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.75rem .95rem;text-decoration:none;box-shadow:var(--shadow)}
+.mv:hover{border-color:rgba(124,110,245,.45)}
+.mv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.76rem;color:var(--muted)}
+.mv-badge{font-size:.68rem;font-weight:600;padding:.1rem .5rem;border-radius:999px}
+.mv-badge.s-off{background:rgba(76,175,125,.14);color:var(--green)}.mv-badge.s-press{background:rgba(91,156,246,.14);color:var(--blue)}
+.mv-badge.s-rumor{background:rgba(232,137,74,.14);color:var(--orange)}.mv-badge.s-coach{background:var(--bg3);color:var(--muted)}
+.mv-main{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}.mv-p{font-size:1rem;min-width:8rem}
+.mv-path{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.tchip{display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .65rem .2rem .25rem;border-radius:999px;background:var(--bg);border:1px solid var(--border);font-size:.84rem;font-weight:600}
+.tchip.ghost{padding:.2rem .7rem;font-weight:500;color:var(--muted);border-style:dashed;background:transparent}
+.tlogo{width:22px;height:22px;border-radius:50%;color:#fff;font-size:.62rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.arrow{color:var(--accent2);font-weight:700}:root[dir="rtl"] .arrow{display:inline-block;transform:scaleX(-1)}
+.mv-ext{font-size:.78rem;font-weight:600;color:var(--accent2)}
 .todo{background:rgba(232,137,74,.15);color:var(--orange);padding:0 .3rem;border-radius:4px}
 .pg-foot{border-top:1px solid var(--border);padding:1.6rem 1.25rem 2.2rem;text-align:center;font-size:.8rem;color:var(--dim)}
 .pg-foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.1rem;margin-bottom:.7rem}
