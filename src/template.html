@@ -2,7 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0D1117">
 <!--SEO_HEAD-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -155,16 +156,83 @@ article.card { display:block; }
   .shell { grid-template-columns:220px minmax(0,1fr); }
   .rightnav { grid-column:1 / -1; position:static; height:auto; border-left:none; border-top:1px solid var(--border); display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; padding:1.5rem 2rem; }
 }
+/* éléments propres au mobile, masqués sur grand écran */
+.cta-short, .filter-btn, .quick, .une-strip-wrap, .sheet-head, .sheet-apply, .sheet-backdrop { display:none; }
+.more-btn { display:block; width:100%; min-height:48px; margin:.4rem 0 0; border-radius:999px; border:1px solid var(--border); background:var(--bg2); color:var(--text); font-family:inherit; font-size:.92rem; font-weight:600; cursor:pointer; }
+
 @media (max-width:760px) {
+  body { font-size:16px; }
+  header { padding:0 1rem; padding-top:env(safe-area-inset-top); height:auto; min-height:54px; }
+  .logo { font-size:1.08rem; }
+  .cta-long, .updated { display:none; }
+  .cta-short { display:inline; }
+  .cta-btn { min-height:38px; padding:0 1rem; font-size:.85rem; }
   .shell { grid-template-columns:1fr; }
-  .sidenav { position:static; height:auto; border-right:none; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; gap:.25rem 1rem; padding:1rem; }
-  .nav-group { margin-bottom:.6rem; flex:1 1 100%; }
-  .nav-group .nav-btns { display:flex; flex-wrap:wrap; gap:.3rem; }
-  .nav-btn { width:auto; }
-  .main { padding:1.25rem 1rem 2rem; }
-  .rightnav { padding:1.25rem 1rem; }
-  .updated { display:none; }
-  header { padding:0 1rem; }
+
+  /* filtres : panneau qui monte du bas de l’écran */
+  .sidenav { position:fixed; left:0; right:0; bottom:0; top:auto; height:auto; max-height:86vh; z-index:150; display:block;
+    background:var(--bg2); border:1px solid var(--border); border-bottom:none; border-radius:20px 20px 0 0;
+    padding:0 1rem calc(1rem + env(safe-area-inset-bottom)); overflow-y:auto; overscroll-behavior:contain;
+    transform:translateY(105%); visibility:hidden; transition:transform .25s ease, visibility 0s linear .25s; }
+  .sidenav.open { transform:none; visibility:visible; transition:transform .25s ease; }
+  .sheet-head { display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1; background:var(--bg2); padding:1rem 0 .8rem; }
+  .sheet-title { font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:600; }
+  .sheet-x { width:40px; height:40px; border-radius:50%; border:none; background:var(--bg3); color:var(--muted); font-size:1rem; cursor:pointer; }
+  .sheet-backdrop.open { display:block; position:fixed; inset:0; z-index:140; background:rgba(10,13,20,.72); }
+  .nav-label { padding:0; font-size:.78rem; }
+  .nav-group { margin-bottom:1.15rem; }
+  .nav-btns { display:flex; flex-wrap:wrap; gap:.45rem; }
+  .nav-btn { width:auto; min-height:40px; padding:.45rem .85rem; border:1px solid var(--border); border-radius:999px; font-size:.9rem; }
+  .reset-btn { min-height:44px; font-size:.88rem; }
+  .sheet-apply { display:block; position:sticky; bottom:0; width:100%; min-height:50px; margin-top:.7rem; border:none; border-radius:999px; background:var(--accent); color:#fff; font-family:inherit; font-size:.95rem; font-weight:600; cursor:pointer; box-shadow:0 -10px 18px var(--bg2); }
+
+  /* en-tête du fil */
+  .main { padding:1rem 1rem 2rem; }
+  .feed-top { flex-direction:column; align-items:stretch; gap:.85rem; margin-bottom:.9rem; padding-bottom:.9rem; }
+  .feed-heading { font-size:1.4rem; }
+  .top-tools { display:grid; grid-template-columns:auto 1fr; gap:.5rem; }
+  .filter-btn { display:inline-flex; align-items:center; gap:.45rem; min-height:44px; padding:0 1rem; border-radius:999px; border:1px solid var(--border); background:var(--bg2); color:var(--text); font-family:inherit; font-size:.9rem; font-weight:600; cursor:pointer; }
+  .filter-count { min-width:1.35rem; height:1.35rem; display:inline-flex; align-items:center; justify-content:center; border-radius:999px; background:var(--accent); color:#fff; font-size:.72rem; }
+  .filter-count:empty { display:none; }
+  .search { max-width:none; min-height:44px; font-size:16px; }
+  .seg { grid-column:1 / -1; }
+  .seg button { flex:1; min-height:38px; font-size:.85rem; }
+  .chip { font-size:.8rem; }
+  .chip button { width:28px; height:28px; }
+
+  /* jeux en accès direct, défilement horizontal */
+  .quick { display:flex; gap:.45rem; overflow-x:auto; margin:0 -1rem 1.1rem; padding:0 1rem .15rem; scrollbar-width:none; }
+  .quick::-webkit-scrollbar { display:none; }
+  .q-chip { flex:0 0 auto; display:inline-flex; align-items:center; gap:.4rem; min-height:38px; padding:0 .95rem; border-radius:999px; border:1px solid var(--border); background:var(--bg2); color:var(--muted); font-family:inherit; font-size:.86rem; white-space:nowrap; cursor:pointer; }
+  .q-chip.active { color:var(--accent2); border-color:rgba(124,110,245,.45); background:rgba(124,110,245,.12); }
+
+  /* À la une en haut, en cartes qui défilent */
+  .une-strip-wrap { display:block; margin-bottom:1.3rem; }
+  .une-strip { display:flex; gap:.7rem; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -1rem; padding:0 1rem .2rem; scrollbar-width:none; }
+  .une-strip::-webkit-scrollbar { display:none; }
+  .une-strip .une-item { flex:0 0 80%; scroll-snap-align:start; background:var(--bg2); border:1px solid var(--border); border-radius:14px; padding:.85rem 1rem; }
+  .une-strip .une-item:last-child { border-bottom:1px solid var(--border); }
+  .rightnav .sb-une { display:none; }
+
+  /* cartes */
+  .section-head { margin-bottom:.7rem; }
+  .card { padding:1rem; border-radius:14px; }
+  .card-title { font-size:1.06rem; }
+  .card-body { font-size:.93rem; line-height:1.6; }
+  .signal { margin-left:0; }
+
+  /* colonne de droite, sous le fil */
+  .rightnav { display:block; padding:1.5rem 1rem calc(2rem + env(safe-area-inset-bottom)); }
+  .nl-input { min-height:44px; font-size:16px; }
+  .nl-btn { min-height:46px; font-size:.92rem; }
+  .agenda-item { padding:.65rem 0; }
+
+  /* fiche d’un article : panneau du bas */
+  .overlay { align-items:flex-end; padding:0; }
+  .modal { border-radius:20px 20px 0 0; max-width:none; max-height:90vh; padding:1.4rem 1.1rem calc(1.4rem + env(safe-area-inset-bottom)); }
+  .modal h2 { font-size:1.22rem; margin-right:2.6rem; }
+  .modal-x { width:40px; height:40px; }
+  .source-link { display:flex; justify-content:center; min-height:48px; align-items:center; }
 }
 @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
 </style>
@@ -175,16 +243,19 @@ article.card { display:block; }
   <div class="logo"><span class="logo-pip"></span>Esport Signal</div>
   <div class="header-right">
     <span class="updated" id="updated"></span>
-    <button class="cta-btn" onclick="document.getElementById('nl-email').focus()">Recevoir la newsletter</button>
+    <button class="cta-btn" onclick="document.getElementById('nl-email').focus()"><span class="cta-long">Recevoir la newsletter</span><span class="cta-short">Newsletter</span></button>
   </div>
 </header>
 
 <div class="shell">
-  <nav class="sidenav" aria-label="Filtres">
+  <div class="sheet-backdrop" id="sheet-backdrop" onclick="closeFilters()"></div>
+  <nav class="sidenav" id="sidenav" aria-label="Filtres">
+    <div class="sheet-head"><span class="sheet-title">Filtres</span><button class="sheet-x" onclick="closeFilters()" aria-label="Fermer les filtres">✕</button></div>
     <div class="nav-group"><div class="nav-label">Période</div><div class="nav-btns" id="nav-period"></div></div>
     <div class="nav-group"><div class="nav-label">Jeux</div><div class="nav-btns" id="nav-game"></div></div>
     <div class="nav-group"><div class="nav-label">Catégories</div><div class="nav-btns" id="nav-cat"></div></div>
     <button class="reset-btn" onclick="resetFilters()">Effacer les filtres</button>
+    <button class="sheet-apply" id="sheet-apply" onclick="closeFilters()">Voir les résultats</button>
   </nav>
 
   <main class="main">
@@ -195,6 +266,7 @@ article.card { display:block; }
         <div class="active-filters" id="active-filters"></div>
       </div>
       <div class="top-tools">
+        <button class="filter-btn" id="filter-btn" onclick="openFilters()" aria-controls="sidenav" aria-expanded="false">Filtres<span class="filter-count" id="filter-count"></span></button>
         <input class="search" id="search" type="search" placeholder="Rechercher (KC, Vitality, Major…)" aria-label="Rechercher dans les articles">
         <div class="seg" role="group" aria-label="Regrouper">
           <button id="grp-game" class="active" onclick="setGroup('game')">Par jeu</button>
@@ -202,13 +274,16 @@ article.card { display:block; }
         </div>
       </div>
     </div>
+    <div class="quick" id="quick-games" role="group" aria-label="Filtrer par jeu"></div>
+    <div class="une-strip-wrap"><div class="sb-title">À la une</div><div class="une-strip" id="une-m"></div></div>
     <div id="feed"><!--FEED--></div>
+    <div id="more-wrap"></div>
     <p class="foot" id="foot"></p>
     <nav class="archives" aria-label="Archives par mois"><!--ARCHIVES--></nav>
   </main>
 
   <aside class="rightnav">
-    <div class="sb-block">
+    <div class="sb-block sb-une">
       <div class="sb-title">À la une</div>
       <div id="une"></div>
     </div>
@@ -264,7 +339,9 @@ const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','aoû
 
 let TODAY = '';
 let ARTICLES = [], STATS = [], AGENDA = [];
-const state = { period:'tout', game:null, cat:null, group:'game', q:'' };
+const MOBILE = window.matchMedia('(max-width:760px)');
+const PAGE = 20;
+const state = { period:'tout', game:null, cat:null, group: MOBILE.matches ? 'month' : 'game', q:'', limit: PAGE };
 
 function fmtLong(iso) { const [y,m,d]=iso.split('-').map(Number); return d+' '+MONTHS[m-1]+' '+y; }
 function daysAgo(iso) { return Math.round((Date.parse(TODAY) - Date.parse(iso)) / 86400000); }
@@ -292,21 +369,46 @@ function renderNav() {
   document.getElementById('nav-cat').innerHTML = Object.entries(CATS).map(([k,c]) =>
     `<button class="nav-btn ${state.cat===k?'active':''}" onclick="setCat('${k}')" aria-pressed="${state.cat===k}">
       <span class="nav-btn-inner">${c}</span><span class="nav-pill">${filtered({cat:k}).length}</span></button>`).join('');
+  document.getElementById('quick-games').innerHTML =
+    `<button class="q-chip ${!state.game?'active':''}" onclick="state.game=null;changed()" aria-pressed="${!state.game}">Tous les jeux</button>` +
+    Object.entries(GAMES).map(([k,g]) =>
+      `<button class="q-chip ${state.game===k?'active':''}" onclick="setGame('${k}')" aria-pressed="${state.game===k}"><span class="dot" style="background:${g.color}"></span>${g.label}</button>`).join('');
+  const n = (state.period !== 'tout') + (!!state.game) + (!!state.cat);
+  document.getElementById('filter-count').textContent = n ? n : '';
+  const total = filtered().length;
+  document.getElementById('sheet-apply').textContent = `Voir ${total} résultat${total>1?'s':''}`;
 }
 
-function setPeriod(p) { state.period = p; render(); }
-function setGame(g) { state.game = state.game === g ? null : g; render(); }
-function setCat(c) { state.cat = state.cat === c ? null : c; render(); }
-function setGroup(g) {
-  state.group = g;
-  document.getElementById('grp-game').classList.toggle('active', g==='game');
-  document.getElementById('grp-month').classList.toggle('active', g==='month');
-  render();
+function changed() { state.limit = PAGE; render(); }
+function setPeriod(p) { state.period = p; changed(); }
+function setGame(g) { state.game = state.game === g ? null : g; changed(); }
+function setCat(c) { state.cat = state.cat === c ? null : c; changed(); }
+function syncGroupButtons() {
+  document.getElementById('grp-game').classList.toggle('active', state.group==='game');
+  document.getElementById('grp-month').classList.toggle('active', state.group==='month');
+}
+function setGroup(g) { state.group = g; syncGroupButtons(); changed(); }
+function showMore() { state.limit += PAGE; render(); }
+function openFilters() {
+  document.getElementById('sidenav').classList.add('open');
+  document.getElementById('sheet-backdrop').classList.add('open');
+  document.getElementById('filter-btn').setAttribute('aria-expanded', 'true');
+  document.body.style.overflow = 'hidden';
+  document.querySelector('.sheet-x').focus();
+}
+function closeFilters() {
+  const nav = document.getElementById('sidenav');
+  if (!nav.classList.contains('open')) return;
+  nav.classList.remove('open');
+  document.getElementById('sheet-backdrop').classList.remove('open');
+  document.getElementById('filter-btn').setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+  document.getElementById('filter-btn').focus();
 }
 function resetFilters() {
   state.period='tout'; state.game=null; state.cat=null; state.q='';
   document.getElementById('search').value = '';
-  render();
+  changed();
 }
 
 function cardHTML(a, showGame) {
@@ -351,15 +453,22 @@ function render() {
   } else {
     list.forEach(a => { const k = a.date.slice(0,7); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(a); });
   }
-  let html = '';
-  for (const [k, arts] of groups) {
+  const paged = MOBILE.matches;
+  let shown = 0, html = '';
+  for (const [k, all] of groups) {
+    if (paged && shown >= state.limit) break;
+    const arts = paged ? all.slice(0, state.limit - shown) : all;
+    shown += arts.length;
     let name, dot = '';
     if (state.group === 'game') { name = GAMES[k].label; dot = `<span class="dot" style="background:${GAMES[k].color};width:10px;height:10px"></span>`; }
     else { const [y,m] = k.split('-').map(Number); name = MONTHS[m-1].charAt(0).toUpperCase() + MONTHS[m-1].slice(1) + ' ' + y; }
-    html += `<section class="section"><div class="section-head">${dot}<h2 class="section-name">${name}</h2><span class="section-line"></span><span class="section-count">${arts.length} info${arts.length>1?'s':''}</span></div>
+    html += `<section class="section"><div class="section-head">${dot}<h2 class="section-name">${name}</h2><span class="section-line"></span><span class="section-count">${all.length} info${all.length>1?'s':''}</span></div>
       ${arts.map(a => cardHTML(a, state.group !== 'game')).join('')}</section>`;
   }
   feed.innerHTML = html;
+  const rest = list.length - shown;
+  document.getElementById('more-wrap').innerHTML = paged && rest > 0
+    ? `<button class="more-btn" onclick="showMore()">Afficher plus (${rest} restante${rest>1?'s':''})</button>` : '';
 }
 
 function clearSearch() { state.q=''; document.getElementById('search').value=''; render(); }
@@ -371,7 +480,7 @@ function renderSidebar() {
     `Chaque info renvoie vers sa source d'origine (Sheep Esports, éditeurs, presse spécialisée). Les résumés et les encadrés « Notre lecture » sont rédigés par Esport Signal. Archive du ${fmtLong(oldest)} au ${fmtLong(TODAY)}.`;
 
   const une = ARTICLES.filter(a => a.une).sort((x,y) => y.date.localeCompare(x.date)).slice(0, 8);
-  document.getElementById('une').innerHTML = une.map(a => {
+  document.getElementById('une').innerHTML = document.getElementById('une-m').innerHTML = une.map(a => {
     const g = GAMES[a.game];
     return `<button class="une-item" onclick="openModal(${a.id})">
       <div class="une-meta"><span class="dot" style="background:${g.color}"></span>${g.label} · ${fmtLong(a.date)}</div>
@@ -417,7 +526,10 @@ function closeModal() {
 }
 document.getElementById('overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeModal(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-document.getElementById('search').addEventListener('input', e => { state.q = e.target.value; render(); });
+document.getElementById('search').addEventListener('input', e => { state.q = e.target.value; changed(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFilters(); });
+MOBILE.addEventListener('change', () => { if (!MOBILE.matches) closeFilters(); if (ARTICLES.length) render(); });
+syncGroupButtons();
 document.getElementById('nl-form').addEventListener('submit', e => {
   e.preventDefault();
   document.getElementById('nl-msg').textContent = "L'inscription n'est pas encore active : aucune adresse n'a été enregistrée.";
