@@ -15,6 +15,11 @@ GAMES = {
     "CS2": ("Counter-Strike 2", "#F59E0B"), "LoL": ("League of Legends", "#C89B3C"),
     "Valorant": ("Valorant", "#FF4655"), "RL": ("Rocket League", "#3B82F6"),
     "R6": ("Rainbow Six Siege", "#94A3B8"), "Dota2": ("Dota 2", "#DC2626"),
+    "CoD": ("Call of Duty", "#4D7C0F"), "OW": ("Overwatch 2", "#F97316"),
+    "Rivals": ("Marvel Rivals", "#DB2777"), "Fortnite": ("Fortnite", "#0891B2"),
+    "Apex": ("Apex Legends", "#9F1239"), "FC": ("EA Sports FC", "#0F766E"),
+    "FGC": ("Jeux de combat", "#B45309"), "Mobile": ("Jeux mobiles", "#059669"),
+    "Next": ("Nouveaux jeux", "#A16207"),
     "Eco": ("Écosystème & business", "#7C6EF5"),
 }
 CATS = {"business": "Business & deals", "transfers": "Transferts", "compet": "Compétitions",

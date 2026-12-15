@@ -366,6 +366,15 @@ const GAMES = {
   RL:       { label:'Rocket League',      color:'#3B82F6' },
   R6:       { label:'Rainbow Six Siege',  color:'#94A3B8' },
   Dota2:    { label:'Dota 2',             color:'#DC2626' },
+  CoD:      { label:'Call of Duty',       color:'#4D7C0F' },
+  OW:       { label:'Overwatch 2',        color:'#F97316' },
+  Rivals:   { label:'Marvel Rivals',      color:'#DB2777' },
+  Fortnite: { label:'Fortnite',           color:'#0891B2' },
+  Apex:     { label:'Apex Legends',       color:'#9F1239' },
+  FC:       { label:'EA Sports FC',       color:'#0F766E' },
+  FGC:      { label:'Jeux de combat',     color:'#B45309' },
+  Mobile:   { label:'Jeux mobiles',       color:'#059669' },
+  Next:     { label:'Nouveaux jeux',      color:'#A16207' },
   Eco:      { label:'Écosystème & business', color:'#7C6EF5' },
 };
 const CATS = {
@@ -398,7 +407,7 @@ const I18N = {
     more:n => `Afficher plus (${n} restante${n>1?'s':''})`, empty:'Aucune information pour ces filtres sur cette période.',
     see_all:'Voir tout l’historique', count:n => `${n} information${n>1?'s':''}`, sec_count:n => `${n} info${n>1?'s':''}`,
     rm_game:'Retirer le filtre jeu', rm_cat:'Retirer le filtre catégorie', clear_search:'Effacer la recherche',
-    agenda_empty:'Aucun événement annoncé pour l’instant.', eco:'Écosystème & business',
+    agenda_empty:'Aucun événement annoncé pour l’instant.', eco:'Écosystème & business', fgc:'Jeux de combat', mobile:'Jeux mobiles', next:'Nouveaux jeux',
     cats:{ business:'Business & deals', transfers:'Transferts', compet:'Compétitions', regul:'Réglementation', tech:'Plateformes & jeux', merch:'Merch & skins' },
     periods:{ jour:'Aujourd’hui', semaine:'7 derniers jours', mois:'30 derniers jours', trimestre:'3 derniers mois', tout:'Tout l’historique' },
     months:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
@@ -424,7 +433,7 @@ const I18N = {
     more:n => `Show more (${n} left)`, empty:'No stories for these filters in this period.',
     see_all:'See the full archive', count:n => `${n} stor${n>1?'ies':'y'}`, sec_count:n => `${n} stor${n>1?'ies':'y'}`,
     rm_game:'Remove game filter', rm_cat:'Remove category filter', clear_search:'Clear search',
-    agenda_empty:'No events announced yet.', eco:'Ecosystem & business',
+    agenda_empty:'No events announced yet.', eco:'Ecosystem & business', fgc:'Fighting games', mobile:'Mobile games', next:'New games',
     cats:{ business:'Business & deals', transfers:'Transfers', compet:'Competitions', regul:'Regulation', tech:'Platforms & games', merch:'Merch & skins' },
     periods:{ jour:'Today', semaine:'Last 7 days', mois:'Last 30 days', trimestre:'Last 3 months', tout:'Full archive' },
     months:['January','February','March','April','May','June','July','August','September','October','November','December'],
@@ -450,7 +459,7 @@ const I18N = {
     more:n => `عرض المزيد (${n} متبقية)`, empty:'لا توجد أخبار لهذه التصفية في هذه الفترة.',
     see_all:'عرض كل الأرشيف', count:n => `عدد الأخبار: ${n}`, sec_count:n => `${n}`,
     rm_game:'إزالة تصفية اللعبة', rm_cat:'إزالة تصفية الفئة', clear_search:'مسح البحث',
-    agenda_empty:'لا توجد مواعيد معلنة حاليًا.', eco:'المنظومة والأعمال',
+    agenda_empty:'لا توجد مواعيد معلنة حاليًا.', eco:'المنظومة والأعمال', fgc:'ألعاب القتال', mobile:'ألعاب الجوال', next:'ألعاب جديدة',
     cats:{ business:'الأعمال والصفقات', transfers:'الانتقالات', compet:'المنافسات', regul:'التنظيم واللوائح', tech:'المنصات والألعاب', merch:'المنتجات والمظاهر' },
     periods:{ jour:'اليوم', semaine:'آخر 7 أيام', mois:'آخر 30 يومًا', trimestre:'آخر 3 أشهر', tout:'كل الأرشيف' },
     months:['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],
@@ -465,7 +474,7 @@ function t(k) { return I18N[LANG][k]; }
 function L(a, f) { return (LANG !== 'fr' && a[f + '_' + LANG]) || a[f]; }
 function applyLang() {
   const I = I18N[LANG];
-  GAMES.Eco.label = I.eco;
+  GAMES.Eco.label = I.eco; GAMES.FGC.label = I.fgc; GAMES.Mobile.label = I.mobile; GAMES.Next.label = I.next;
   Object.keys(CATS).forEach(k => { CATS[k] = I.cats[k] || CATS[k]; });
   Object.keys(PERIODS).forEach(k => { PERIODS[k].label = I.periods[k]; });
   MONTHS = I.months;
