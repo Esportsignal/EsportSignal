@@ -3,9 +3,11 @@
 
 Usage : python3 build_site.py   (depuis la racine du dépôt)
 Entrées : data.json, src/template.html
-Sorties : index.html, archives/AAAA-MM.html, sitemap.xml, robots.txt, CNAME, .nojekyll
+Sorties : index.html, archives/, actu/, jeux/, equipes/, en/, ar/, pages À propos et légales,
+          flux RSS, sitemap.xml, robots.txt, CNAME, .nojekyll (voir site_pages.py)
 """
 import json, os, re
+import site_pages
 from html import escape
 
 SITE = "https://esportsignal.com"
@@ -26,6 +28,13 @@ CATS = {"business": "Business & deals", "transfers": "Transferts", "compet": "Co
         "regul": "Réglementation", "tech": "Plateformes & jeux", "merch": "Merch & skins"}
 MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
           "septembre", "octobre", "novembre", "décembre"]
+
+
+PERMALINK_JS = (r"<script>window.PERMALINK=function(a,l){var b=l==='fr'?'actu':(l==='en'?'en/news':'ar/news');"
+                r"var t=l==='fr'?a.title:(a.title_en||a.title);"
+                r"var s=String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');"
+                r"if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>0)s=s.slice(0,i);}"
+                r"return '/'+b+'/'+a.id+(s?'-'+s:'')+'.html';};</script>" "\n")
 
 
 def e(s):
@@ -54,7 +63,7 @@ def card(a, show_game):
     return (f'<article class="card" id="a{a["id"]}"><div class="card-meta">'
             f'<span class="tag tag-{a["cat"]}">{e(CATS[a["cat"]])}</span>'
             f'<time class="card-date" datetime="{a["date"]}">{fmt_long(a["date"])}</time>{game}{sig}</div>'
-            f'<h3 class="card-title"><a href="archives/{a["date"][:7]}.html#a{a["id"]}">{e(a["title"])}</a></h3>'
+            f'<h3 class="card-title"><a href="/{site_pages.article_path(a, "fr")}">{e(a["title"])}</a></h3>'
             f'<p class="card-body">{e(a["body"])}</p>'
             f'<p class="card-source">Source : <a href="{e(safe_url(a["url"]))}" rel="noopener nofollow" target="_blank">{e(a["source"])}</a></p>'
             f'</article>')
@@ -63,6 +72,13 @@ def card(a, show_game):
 def main():
     data = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     tpl = open(os.path.join(ROOT, "src", "template.html"), encoding="utf-8").read()
+    # Polices hébergées sur le site (pas d’appel à Google Fonts) + lien permanent dans la fenêtre d’une info
+    local_fonts = '<link rel="stylesheet" href="/assets/fonts.css">'
+    tpl = re.sub(r'<link rel="preconnect".*?rel="stylesheet">', lambda m: local_fonts, tpl, count=1, flags=re.S)
+    tpl = tpl.replace("</head>", PERMALINK_JS + "</head>", 1)
+    cfg = site_pages.load_config(ROOT)
+    if cfg.get("plausible_domain"):
+        tpl = tpl.replace("</head>", f'<script defer data-domain="{e(cfg["plausible_domain"])}" src="https://plausible.io/js/script.js"></script>\n</head>', 1)
     arts = sorted(data["articles"], key=lambda a: (a["date"], a["id"]), reverse=True)
     today = data["today"]
     months = sorted({a["date"][:7] for a in arts}, reverse=True)
@@ -79,6 +95,9 @@ def main():
             f'<meta property="og:site_name" content="Esport Signal">\n'
             f'<meta property="og:title" content="{e(title)}">\n<meta property="og:description" content="{e(desc)}">\n'
             f'<meta property="og:url" content="{SITE}/">\n<meta name="twitter:card" content="summary">\n'
+            f'<link rel="alternate" hreflang="fr" href="{SITE}/">\n<link rel="alternate" hreflang="en" href="{SITE}/en/">\n'
+            f'<link rel="alternate" hreflang="ar" href="{SITE}/ar/">\n<link rel="alternate" hreflang="x-default" href="{SITE}/">\n'
+            f'<link rel="alternate" type="application/rss+xml" title="Esport Signal" href="{SITE}/feed.xml">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>')
 
     # Flux pré-rendu : même vue par défaut que la page (tout l’historique, regroupé par jeu)
@@ -91,7 +110,11 @@ def main():
                  f'<h2 class="section-name">{e(label)}</h2><span class="section-line"></span>'
                  f'<span class="section-count">{len(arr)} info{"s" if len(arr) > 1 else ""}</span></div>'
                  + "".join(card(a, False) for a in arr) + "</section>")
-    arch_links = "Archives : " + "".join(f'<a href="archives/{m}.html">{month_name(m)}</a>' for m in months)
+    arch_links = ('<a href="/jeux/">Actualité par jeu</a><a href="/equipes/">Par équipe</a>'
+                  '<a href="/en/">English</a><a href="/ar/">العربية</a><a href="/a-propos.html">À propos</a>'
+                  '<a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a>'
+                  '<a href="/feed.xml">Flux RSS</a><br>Archives : '
+                  + "".join(f'<a href="/archives/{m}.html">{month_name(m)}</a>' for m in months))
 
     page = (tpl.replace("<!--SEO_HEAD-->", head).replace("<!--FEED-->", feed)
                .replace("<!--ARCHIVES-->", arch_links))
@@ -99,7 +122,7 @@ def main():
 
     # Pages d’archives mensuelles
     css = re.search(r"<style>.*?</style>", tpl, re.S).group(0)
-    fonts = re.search(r'<link rel="preconnect".*?rel="stylesheet">', tpl, re.S).group(0)
+    fonts = local_fonts
     os.makedirs(os.path.join(ROOT, "archives"), exist_ok=True)
     for i, m in enumerate(months):
         ms = [a for a in arts if a["date"][:7] == m]
@@ -115,7 +138,7 @@ def main():
             f'<time class="card-date" datetime="{a["date"]}">{fmt_long(a["date"])}</time>'
             f'<span class="card-game"><span class="dot" style="background:{GAMES[a["game"]][1]}"></span>{e(GAMES[a["game"]][0])}</span>'
             + ('<span class="signal">Signal fort</span>' if a.get("signal") else "") + "</div>"
-            f'<h2 class="card-title">{e(a["title"])}</h2><p class="card-body">{e(a["body"])}</p>'
+            f'<h2 class="card-title"><a href="/{site_pages.article_path(a, "fr")}" style="text-decoration:none">{e(a["title"])}</a></h2><p class="card-body">{e(a["body"])}</p>'
             f'<p class="card-body"><strong>Notre lecture :</strong> {e(a["take"])}</p>'
             f'<p class="card-source">Source : <a href="{e(safe_url(a["url"]))}" rel="noopener nofollow" target="_blank">{e(a["source"])}</a></p></article>'
             for a in ms)
@@ -135,11 +158,15 @@ def main():
                 f'<div class="arch-nav"><span>{prev_l}</span><span>{next_l}</span></div></main>\n</body>\n</html>\n')
         open(os.path.join(ROOT, "archives", f"{m}.html"), "w", encoding="utf-8").write(html)
 
+    # Pages par info, jeu, équipe, À propos, mentions légales, confidentialité, RSS
+    extra_urls, n_teams = site_pages.build(ROOT, data)
+
     # sitemap, robots, CNAME
     urls = [(f"{SITE}/", today, "hourly", "1.0")]
     for m in months:
         last = max(a["date"] for a in arts if a["date"][:7] == m)
         urls.append((f"{SITE}/archives/{m}.html", last, "weekly", "0.6"))
+    urls += extra_urls
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq><priority>{p}</priority></url>\n"
                   for u, lm, cf, p in urls)
@@ -148,7 +175,7 @@ def main():
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     open(os.path.join(ROOT, "CNAME"), "w").write("esportsignal.com\n")
     open(os.path.join(ROOT, ".nojekyll"), "w").write("")
-    print(f"OK : {len(arts)} articles, {len(months)} pages d’archives")
+    print(f"OK : {len(arts)} articles, {len(months)} pages d’archives, {n_teams} équipes, {len(urls)} URL dans le sitemap")
 
 
 if __name__ == "__main__":

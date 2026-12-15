@@ -170,6 +170,7 @@ article.card { display:block; }
 .modal-take strong { font-family:'Playfair Display',serif; display:block; margin-bottom:.3rem; color:var(--text); font-weight:600; }
 .source-link { display:inline-flex; align-items:center; gap:.45rem; margin-top:1.2rem; background:var(--accent); color:#fff; text-decoration:none; padding:.55rem 1.1rem; border-radius:999px; font-size:.85rem; font-weight:600; }
 .source-link:hover { opacity:.88; }
+.perma-link { display:block; margin-top:.9rem; font-size:.8rem; color:var(--muted); }
 .source-url { display:block; font-size:.7rem; color:var(--dim); margin-top:.5rem; word-break:break-all; }
 
 .foot { font-size:.74rem; color:var(--dim); line-height:1.6; margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--border); max-width:72ch; }
@@ -403,7 +404,7 @@ const I18N = {
     theme_dark:'Passer au thème sombre', theme_light:'Passer au thème clair', lang_aria:'Langue',
     updated:d => `Données au ${d}`,
     foot:(a,b) => `Chaque info renvoie vers sa source d’origine (Sheep Esports, éditeurs, presse spécialisée). Les résumés et les encadrés « Notre lecture » sont rédigés par Esport Signal. Archive du ${a} au ${b}.`,
-    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`,
+    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`, perma:'Page de cette info',
     more:n => `Afficher plus (${n} restante${n>1?'s':''})`, empty:'Aucune information pour ces filtres sur cette période.',
     see_all:'Voir tout l’historique', count:n => `${n} information${n>1?'s':''}`, sec_count:n => `${n} info${n>1?'s':''}`,
     rm_game:'Retirer le filtre jeu', rm_cat:'Retirer le filtre catégorie', clear_search:'Effacer la recherche',
@@ -429,7 +430,7 @@ const I18N = {
     theme_dark:'Switch to dark theme', theme_light:'Switch to light theme', lang_aria:'Language',
     updated:d => `Data as of ${d}`,
     foot:(a,b) => `Every story links to its original source (Sheep Esports, publishers, specialist press). Summaries and “Our take” notes are written by Esport Signal. Archive from ${a} to ${b}.`,
-    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`,
+    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`, perma:'Page for this story',
     more:n => `Show more (${n} left)`, empty:'No stories for these filters in this period.',
     see_all:'See the full archive', count:n => `${n} stor${n>1?'ies':'y'}`, sec_count:n => `${n} stor${n>1?'ies':'y'}`,
     rm_game:'Remove game filter', rm_cat:'Remove category filter', clear_search:'Clear search',
@@ -455,7 +456,7 @@ const I18N = {
     theme_dark:'التبديل إلى الوضع الداكن', theme_light:'التبديل إلى الوضع الفاتح', lang_aria:'اللغة',
     updated:d => `البيانات حتى ${d}`,
     foot:(a,b) => `كل خبر مرفق برابط مصدره الأصلي (Sheep Esports، الناشرون، الصحافة المتخصصة). الملخصات وفقرات «قراءتنا» من تحرير Esport Signal. الأرشيف من ${a} إلى ${b}.`,
-    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`,
+    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`, perma:'صفحة هذا الخبر',
     more:n => `عرض المزيد (${n} متبقية)`, empty:'لا توجد أخبار لهذه التصفية في هذه الفترة.',
     see_all:'عرض كل الأرشيف', count:n => `عدد الأخبار: ${n}`, sec_count:n => `${n}`,
     rm_game:'إزالة تصفية اللعبة', rm_cat:'إزالة تصفية الفئة', clear_search:'مسح البحث',
@@ -699,7 +700,8 @@ function openModal(id, keepFocus) {
     <div class="modal-body">${esc(L(a,'body'))}</div>
     <div class="modal-take"><strong>${t('take')}</strong>${esc(L(a,'take'))}</div>
     <a class="source-link" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(t('read_on')(a.source))} ↗</a>
-    <span class="source-url">${esc(host)}</span>`;
+    <span class="source-url">${esc(host)}</span>
+    ${typeof window.PERMALINK === 'function' ? `<a class="perma-link" href="${esc(window.PERMALINK(a, LANG))}">${esc(t('perma'))}</a>` : ''}`;
   document.getElementById('overlay').classList.add('open');
   if (!keepFocus) document.querySelector('.modal-x').focus();
 }
