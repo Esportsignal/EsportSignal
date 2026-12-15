@@ -170,6 +170,25 @@ article.card { display:block; }
 .modal-take strong { font-family:'Playfair Display',serif; display:block; margin-bottom:.3rem; color:var(--text); font-weight:600; }
 .source-link { display:inline-flex; align-items:center; gap:.45rem; margin-top:1.2rem; background:var(--accent); color:#fff; text-decoration:none; padding:.55rem 1.1rem; border-radius:999px; font-size:.85rem; font-weight:600; }
 .source-link:hover { opacity:.88; }
+.tools-bar { display:flex; flex-wrap:wrap; gap:.5rem; margin:.2rem 0 1.4rem; }
+.tool { display:inline-flex; align-items:center; gap:.45rem; padding:.42rem .85rem; border-radius:999px; border:1px solid var(--border); background:var(--bg2); color:var(--muted); font:inherit; font-size:.8rem; font-weight:600; cursor:pointer; text-decoration:none; }
+.tool:hover { color:var(--accent2); border-color:rgba(124,110,245,.4); }
+.tool svg { width:15px; height:15px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0; }
+.agenda-add { display:inline-block; margin-top:.6rem; font-size:.78rem; font-weight:600; color:var(--accent2); text-decoration:none; }
+.agenda-add:hover { text-decoration:underline; }
+.modal.wide { max-width:860px; }
+.tr-head { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem; margin-top:.4rem; margin-bottom:1rem; margin-inline-end:2.4rem; }
+.tr-head h2 { margin:0 !important; }
+.tr-head select { font:inherit; font-size:.82rem; padding:.3rem .55rem; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); }
+.tr-sub { font-size:.78rem; color:var(--muted); flex-basis:100%; }
+.tr-table { width:100%; border-collapse:collapse; font-size:.84rem; }
+.tr-table th { text-align:start; font-size:.72rem; font-weight:600; color:var(--dim); padding:.45rem .5rem; border-bottom:1px solid var(--border); }
+.tr-table td { padding:.6rem .5rem; border-bottom:1px solid var(--border); vertical-align:top; }
+.tr-table td.nw { white-space:nowrap; color:var(--muted); font-size:.78rem; }
+.tr-table button { background:none; border:none; padding:0; font:inherit; color:var(--text); text-align:start; cursor:pointer; line-height:1.45; }
+.tr-table button:hover { color:var(--accent2); text-decoration:underline; }
+.tr-note { font-size:.75rem; color:var(--dim); margin-top:1rem; }
+@media (max-width:760px) { .tools-bar { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-inline:-1rem; padding-inline:1rem; } .tools-bar::-webkit-scrollbar { display:none; } .tool { flex-shrink:0; } .tr-table th:nth-child(2), .tr-table td:nth-child(2) { display:none; } .tr-table td.nw { white-space:normal; width:6.5rem; } }
 .perma-link { display:block; margin-top:.9rem; font-size:.8rem; color:var(--muted); }
 .source-url { display:block; font-size:.7rem; color:var(--dim); margin-top:.5rem; word-break:break-all; }
 
@@ -319,6 +338,11 @@ article.card { display:block; }
       </div>
     </div>
     <div class="quick" id="quick-games" role="group" aria-label="Filtrer par jeu" data-i18n-aria="quick_aria"></div>
+    <div class="tools-bar" id="tools-bar">
+      <button class="tool" type="button" onclick="openTransfers()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg><span data-i18n="tool_transfers">Tableau des transferts</span></button>
+      <a class="tool" id="tool-cal" href="https://esportsignal.com/calendrier.ics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-i18n="tool_cal">Ajouter le calendrier à mon agenda</span></a>
+      <a class="tool" id="tool-rss" href="https://esportsignal.com/feed.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.4"/></svg><span id="tool-rss-label">Alertes RSS</span></a>
+    </div>
     <div class="une-strip-wrap"><div class="sb-title" data-i18n="une">À la une</div><div class="une-strip" id="une-m"></div></div>
     <div id="feed"><!--FEED--></div>
     <div id="more-wrap"></div>
@@ -338,6 +362,7 @@ article.card { display:block; }
     <div class="sb-block">
       <div class="sb-title" data-i18n="agenda_title">À venir</div>
       <div id="agenda"></div>
+      <a class="agenda-add" id="agenda-add" href="https://esportsignal.com/calendrier.ics" data-i18n="tool_cal_short">＋ Ajouter à mon agenda</a>
     </div>
     <div class="sb-block">
       <div class="sb-title" data-i18n="nl_title">Newsletter hebdo</div>
@@ -404,7 +429,7 @@ const I18N = {
     theme_dark:'Passer au thème sombre', theme_light:'Passer au thème clair', lang_aria:'Langue',
     updated:d => `Données au ${d}`,
     foot:(a,b) => `Chaque info renvoie vers sa source d’origine (Sheep Esports, éditeurs, presse spécialisée). Les résumés et les encadrés « Notre lecture » sont rédigés par Esport Signal. Archive du ${a} au ${b}.`,
-    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`, perma:'Page de cette info',
+    source:'Source :', signal:'Signal fort', take:'Notre lecture', read_on:s => `Lire l’article sur ${s}`, perma:'Page de cette info', tool_transfers:'Tableau des transferts', tool_cal:'Ajouter le calendrier à mon agenda', tool_cal_short:'＋ Ajouter à mon agenda', tool_rss:'Alertes RSS', tool_rss_game:g => `Alertes RSS : ${g}`, tr_sub:n => `${n} transferts suivis depuis janvier 2026, du plus récent au plus ancien.`, col_date:'Date', col_game:'Jeu', col_story:'Info', tr_note:'Cliquez sur une ligne pour lire le résumé et la source.', tr_empty:'Aucun transfert suivi pour ce jeu pour l’instant.',
     more:n => `Afficher plus (${n} restante${n>1?'s':''})`, empty:'Aucune information pour ces filtres sur cette période.',
     see_all:'Voir tout l’historique', count:n => `${n} information${n>1?'s':''}`, sec_count:n => `${n} info${n>1?'s':''}`,
     rm_game:'Retirer le filtre jeu', rm_cat:'Retirer le filtre catégorie', clear_search:'Effacer la recherche',
@@ -430,7 +455,7 @@ const I18N = {
     theme_dark:'Switch to dark theme', theme_light:'Switch to light theme', lang_aria:'Language',
     updated:d => `Data as of ${d}`,
     foot:(a,b) => `Every story links to its original source (Sheep Esports, publishers, specialist press). Summaries and “Our take” notes are written by Esport Signal. Archive from ${a} to ${b}.`,
-    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`, perma:'Page for this story',
+    source:'Source:', signal:'Big story', take:'Our take', read_on:s => `Read the article on ${s}`, perma:'Page for this story', tool_transfers:'Transfer tracker', tool_cal:'Add the calendar to my agenda', tool_cal_short:'＋ Add to my calendar', tool_rss:'RSS alerts', tool_rss_game:g => `RSS alerts: ${g}`, tr_sub:n => `${n} transfers tracked since January 2026, newest first.`, col_date:'Date', col_game:'Game', col_story:'Story', tr_note:'Click a row to read the summary and the source.', tr_empty:'No transfers tracked for this game yet.',
     more:n => `Show more (${n} left)`, empty:'No stories for these filters in this period.',
     see_all:'See the full archive', count:n => `${n} stor${n>1?'ies':'y'}`, sec_count:n => `${n} stor${n>1?'ies':'y'}`,
     rm_game:'Remove game filter', rm_cat:'Remove category filter', clear_search:'Clear search',
@@ -456,7 +481,7 @@ const I18N = {
     theme_dark:'التبديل إلى الوضع الداكن', theme_light:'التبديل إلى الوضع الفاتح', lang_aria:'اللغة',
     updated:d => `البيانات حتى ${d}`,
     foot:(a,b) => `كل خبر مرفق برابط مصدره الأصلي (Sheep Esports، الناشرون، الصحافة المتخصصة). الملخصات وفقرات «قراءتنا» من تحرير Esport Signal. الأرشيف من ${a} إلى ${b}.`,
-    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`, perma:'صفحة هذا الخبر',
+    source:'المصدر:', signal:'خبر بارز', take:'قراءتنا', read_on:s => `اقرأ المقال على ${s}`, perma:'صفحة هذا الخبر', tool_transfers:'جدول الانتقالات', tool_cal:'أضف التقويم إلى مفكرتي', tool_cal_short:'＋ أضف إلى مفكرتي', tool_rss:'تنبيهات RSS', tool_rss_game:g => `تنبيهات RSS: ${g}`, tr_sub:n => `${n} انتقالًا منذ يناير 2026، من الأحدث إلى الأقدم.`, col_date:'التاريخ', col_game:'اللعبة', col_story:'الخبر', tr_note:'اضغط على أي سطر لقراءة الملخص والمصدر.', tr_empty:'لا توجد انتقالات مرصودة لهذه اللعبة حتى الآن.',
     more:n => `عرض المزيد (${n} متبقية)`, empty:'لا توجد أخبار لهذه التصفية في هذه الفترة.',
     see_all:'عرض كل الأرشيف', count:n => `عدد الأخبار: ${n}`, sec_count:n => `${n}`,
     rm_game:'إزالة تصفية اللعبة', rm_cat:'إزالة تصفية الفئة', clear_search:'مسح البحث',
@@ -611,6 +636,7 @@ function cardHTML(a, showGame) {
 
 function render() {
   renderNav();
+  updateTools();
   const list = filtered();
   document.getElementById('feed-heading').textContent =
     state.game ? GAMES[state.game].label : (state.cat ? CATS[state.cat] : t('all_news'));
@@ -686,6 +712,7 @@ let lastFocus = null;
 function openModal(id, keepFocus) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;
   window.OPEN_ID = id;
+  document.querySelector('#overlay .modal').classList.remove('wide');
   if (!keepFocus) lastFocus = document.activeElement;
   const g = GAMES[a.game];
   let host = ''; try { host = new URL(a.url).hostname.replace(/^www\./,''); } catch(e) {}
@@ -704,6 +731,43 @@ function openModal(id, keepFocus) {
     ${typeof window.PERMALINK === 'function' ? `<a class="perma-link" href="${esc(window.PERMALINK(a, LANG))}">${esc(t('perma'))}</a>` : ''}`;
   document.getElementById('overlay').classList.add('open');
   if (!keepFocus) document.querySelector('.modal-x').focus();
+}
+const SITE_BASE = /(^|\.)esportsignal\.com$/.test(location.hostname) ? '' : 'https://esportsignal.com';
+const GAME_SLUGS = { CS2:'counter-strike-2', LoL:'league-of-legends', Valorant:'valorant', RL:'rocket-league', R6:'rainbow-six-siege', Dota2:'dota-2', CoD:'call-of-duty', OW:'overwatch', Rivals:'marvel-rivals', Fortnite:'fortnite', Apex:'apex-legends', FC:'ea-sports-fc', FGC:['jeux-de-combat','fighting-games'], Mobile:['jeux-mobiles','mobile-games'], Next:['nouveaux-jeux','new-games'], Eco:['ecosysteme-business','ecosystem-business'] };
+function updateTools() {
+  const cal = SITE_BASE + (LANG === 'fr' ? '/calendrier.ics' : `/${LANG}/calendar.ics`);
+  document.getElementById('tool-cal').href = cal;
+  document.getElementById('agenda-add').href = cal;
+  let rss = SITE_BASE + (LANG === 'fr' ? '/feed.xml' : `/${LANG}/feed.xml`), label = t('tool_rss');
+  if (state.game && GAME_SLUGS[state.game]) {
+    const sl = GAME_SLUGS[state.game], slug = Array.isArray(sl) ? sl[LANG === 'fr' ? 0 : 1] : sl;
+    rss = SITE_BASE + (LANG === 'fr' ? `/jeux/${slug}.xml` : `/${LANG}/games/${slug}.xml`);
+    label = t('tool_rss_game')(GAMES[state.game].label);
+  }
+  document.getElementById('tool-rss').href = rss;
+  document.getElementById('tool-rss-label').textContent = label;
+}
+function openTransfers(game) {
+  const all = ARTICLES.filter(a => a.cat === 'transfers').sort((x,y) => y.date.localeCompare(x.date) || y.id - x.id);
+  const g = game !== undefined ? game : (state.game || '');
+  const list = g ? all.filter(a => a.game === g) : all;
+  const games = Object.keys(GAMES).filter(k => all.some(a => a.game === k));
+  if (!document.getElementById('overlay').classList.contains('open')) lastFocus = document.activeElement;
+  document.querySelector('#overlay .modal').classList.add('wide');
+  document.getElementById('modal-inner').innerHTML = `
+    <div class="tr-head"><h2 id="modal-title">${esc(t('tool_transfers'))}</h2>
+      <select aria-label="${esc(t('quick_aria'))}" onchange="openTransfers(this.value)">
+        <option value="">${esc(t('all_games'))}</option>
+        ${games.map(k => `<option value="${k}"${k === g ? ' selected' : ''}>${esc(GAMES[k].label)}</option>`).join('')}
+      </select>
+      <span class="tr-sub">${esc(t('tr_sub')(list.length))}</span></div>
+    ${list.length ? '' : `<p class="tr-note">${esc(t('tr_empty'))}</p>`}
+    <table class="tr-table"${list.length ? '' : ' hidden'}><thead><tr><th>${esc(t('col_date'))}</th><th>${esc(t('col_game'))}</th><th>${esc(t('col_story'))}</th></tr></thead><tbody>
+    ${list.map(a => `<tr><td class="nw">${esc(fmtLong(a.date))}</td><td class="nw"><span class="dot" style="background:${GAMES[a.game].color}"></span> ${esc(GAMES[a.game].label)}</td>
+      <td><button type="button" onclick="document.querySelector('#overlay .modal').classList.remove('wide');openModal(${a.id}, true)">${esc(L(a,'title'))}</button></td></tr>`).join('')}
+    </tbody></table><p class="tr-note">${esc(t('tr_note'))}</p>`;
+  document.getElementById('overlay').classList.add('open');
+  document.querySelector('.modal-x').focus();
 }
 function closeModal() {
   document.getElementById('overlay').classList.remove('open');
