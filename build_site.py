@@ -113,6 +113,7 @@ def main():
     arch_links = ('<a href="/jeux/">Actualité par jeu</a><a href="/equipes/">Par équipe</a>'
                   '<a href="/en/">English</a><a href="/ar/">العربية</a><a href="/a-propos.html">À propos</a>'
                   '<a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a>'
+                  '<a href="/transferts.html">Transferts</a><a href="/calendrier.ics">Calendrier (.ics)</a>'
                   '<a href="/feed.xml">Flux RSS</a><br>Archives : '
                   + "".join(f'<a href="/archives/{m}.html">{month_name(m)}</a>' for m in months))
 

@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Esport Signal//Calendrier esport//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Esport Signal
+X-PUBLISHED-TTL:PT8H
+REFRESH-INTERVAL;VALUE=DURATION:PT8H
+BEGIN:VEVENT
+UID:2026-12-26-honor-of-kings-international-championshi@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Honor of Kings International Championship (KIC 2026) à Jakarta
+URL:https://www.gadgetpilipinas.net/?p=218362
+DESCRIPTION:https://www.gadgetpilipinas.net/?p=218362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-fermeture-de-league-classic@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Fermeture de League Classic
+URL:https://www.strafe.com/news/read/league-of-legends-classic-to-shut-dow
+ n-in-2027-as-player-interest-declines/
+DESCRIPTION:https://www.strafe.com/news/read/league-of-legends-classic-to-
+ shut-down-in-2027-as-player-interest-declines/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-debut-du-lec-winter-split-2027@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Début du LEC Winter Split 2027
+URL:https://esports.gg/guides/league-of-legends/lec-2027-all-rosters/
+DESCRIPTION:https://esports.gg/guides/league-of-legends/lec-2027-all-roste
+ rs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-finales-du-tekken-world-tour-2026-a-l-ev@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Finales du Tekken World Tour 2026 à l’Evo Singapore
+URL:https://esports.gg/guides/tekken-8/twt-2026-players-characters-format/
+DESCRIPTION:https://esports.gg/guides/tekken-8/twt-2026-players-characters
+ -format/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-championnat-algs-apex-legends-a-sapporo@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Championnat ALGS (Apex Legends) à Sapporo
+URL:https://pley.gg/?p=67506
+DESCRIPTION:https://pley.gg/?p=67506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-six-invitational-2027-a-sao-paulo-r6@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Six Invitational 2027 à São Paulo (R6) (date exacte à confirmer
+ )
+URL:https://www.talkesport.com/wiki/lists/six-invitational-winners/
+DESCRIPTION:https://www.talkesport.com/wiki/lists/six-invitational-winners
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-cdl-major-1-a-paris-organise-par-gentle-@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:CDL Major 1 à Paris\, organisé par Gentle Mates
+URL:https://talkesport.com/news/valorant/gentle-mates-boaster-alfajer-vct-
+ 2027-rainbow-six-siege
+DESCRIPTION:https://talkesport.com/news/valorant/gentle-mates-boaster-alfa
+ jer-vct-2027-rainbow-six-siege
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-capcom-cup-13-street-fighter-6-a-tokyo@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Capcom Cup 13 (Street Fighter 6) à Tokyo
+URL:https://saiganak.com/news/streetfighter-6-cpt-sfl2026-final-tournamnet
+ -date-place-announcement/
+DESCRIPTION:https://saiganak.com/news/streetfighter-6-cpt-sfl2026-final-to
+ urnamnet-date-place-announcement/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-vct-champions-2027-a-austin@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:VCT Champions 2027 à Austin (date exacte à confirmer)
+URL:https://rg.org/news/esports/riot-reveals-full-vct-2027-format-champion
+ s-austin
+DESCRIPTION:https://rg.org/news/esports/riot-reveals-full-vct-2027-format-
+ champions-austin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-01-esports-nations-cup-a-riyad@esportsignal.com
+DTSTAMP:20261215T151730Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Esports Nations Cup à Riyad (date exacte à confirmer)
+URL:https://dotesports.com/general/news/esports-nations-cup-postponed
+DESCRIPTION:https://dotesports.com/general/news/esports-nations-cup-postpo
+ ned
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

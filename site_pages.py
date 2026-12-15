@@ -17,6 +17,8 @@ GAMES_DIR = {"fr": "jeux", "en": "en/games", "ar": "ar/games"}
 TEAMS_DIR = {"fr": "equipes", "en": "en/teams", "ar": "ar/teams"}
 ABOUT = {"fr": "a-propos.html", "en": "en/about.html", "ar": "ar/about.html"}
 FEED = {"fr": "feed.xml", "en": "en/feed.xml", "ar": "ar/feed.xml"}
+TRANSFERS = {"fr": "transferts.html", "en": "en/transfers.html", "ar": "ar/transfers.html"}
+ICS = {"fr": "calendrier.ics", "en": "en/calendar.ics", "ar": "ar/calendar.ics"}
 LEGAL = "mentions-legales.html"
 PRIVACY = {"fr": "confidentialite.html", "en": "en/privacy.html"}
 LOCALE = {"fr": "fr_FR", "en": "en_US", "ar": "ar_SA"}
@@ -106,6 +108,12 @@ T = {
         back="← Retour à l’accueil", feed_title="Esport Signal — l’actualité esport pro",
         feed_desc="Résultats, mercato, business et skins : la veille esport mise à jour trois fois par jour.",
         theme="Changer de thème", langs="Langue",
+        follow="Suivre en temps réel :", follow_rss="flux RSS de cette page",
+        rss_help="À ajouter dans Feedly, Inoreader, Slack ou Microsoft Teams pour être alerté de chaque nouvelle info.",
+        transfers="Transferts", transfers_title="Tableau des transferts esport 2026 | Esport Signal",
+        transfers_h1="Tableau des transferts", transfers_desc="Tous les transferts, arrivées et départs suivis par Esport Signal depuis janvier 2026, jeu par jeu, avec les sources.",
+        col_date="Date", col_game="Jeu", col_story="Info", col_source="Source", filter_all="Tous les jeux", filter_label="Filtrer par jeu",
+        calendar="Calendrier (.ics)", tbc="date exacte à confirmer",
     ),
     "en": dict(
         tagline="Esports intelligence for professionals", home="Home", games="Games", teams="Teams", about="About",
@@ -125,6 +133,12 @@ T = {
         back="← Back to home", feed_title="Esport Signal — pro esports news",
         feed_desc="Results, transfers, business and skins: esports intelligence updated three times a day.",
         theme="Switch theme", langs="Language",
+        follow="Follow in real time:", follow_rss="RSS feed for this page",
+        rss_help="Add it to Feedly, Inoreader, Slack or Microsoft Teams to get alerted about every new story.",
+        transfers="Transfers", transfers_title="Esports transfer tracker 2026 | Esport Signal",
+        transfers_h1="Transfer tracker", transfers_desc="Every transfer, signing and departure tracked by Esport Signal since January 2026, game by game, with sources.",
+        col_date="Date", col_game="Game", col_story="Story", col_source="Source", filter_all="All games", filter_label="Filter by game",
+        calendar="Calendar (.ics)", tbc="exact date to be confirmed",
     ),
     "ar": dict(
         tagline="رصد الرياضات الإلكترونية للمحترفين", home="الرئيسية", games="الألعاب", teams="الفرق", about="من نحن",
@@ -144,6 +158,12 @@ T = {
         back="→ العودة إلى الرئيسية", feed_title="Esport Signal — أخبار الرياضات الإلكترونية الاحترافية",
         feed_desc="النتائج والانتقالات والأعمال والمظاهر: رصد يُحدَّث ثلاث مرات يوميًا.",
         theme="تغيير المظهر", langs="اللغة",
+        follow="تابع لحظة بلحظة:", follow_rss="موجز RSS لهذه الصفحة",
+        rss_help="أضفه إلى Feedly أو Inoreader أو Slack أو Microsoft Teams لتصلك كل الأخبار الجديدة.",
+        transfers="الانتقالات", transfers_title="جدول انتقالات الرياضات الإلكترونية 2026 | Esport Signal",
+        transfers_h1="جدول الانتقالات", transfers_desc="كل الانتقالات والتعاقدات والرحيلات التي رصدها Esport Signal منذ يناير 2026، لعبةً بلعبة، مع المصادر.",
+        col_date="التاريخ", col_game="اللعبة", col_story="الخبر", col_source="المصدر", filter_all="كل الألعاب", filter_label="تصفية حسب اللعبة",
+        calendar="التقويم (.ics)", tbc="التاريخ الدقيق لم يُؤكَّد بعد",
     ),
 }
 
@@ -229,11 +249,12 @@ def page(lang, path, title, desc, body, alternates=None, og_type="website", json
         for l in LANGS if l in alt)
     privacy_link = PRIVACY.get(lang, PRIVACY["en"])
     nav = (f'<a href="/{GAMES_DIR[lang]}/">{e(t["games"])}</a><a href="/{TEAMS_DIR[lang]}/">{e(t["teams"])}</a>'
-           f'<a href="/{ABOUT[lang]}">{e(t["about"])}</a>')
+           f'<a href="/{TRANSFERS[lang]}">{e(t["transfers"])}</a><a href="/{ABOUT[lang]}">{e(t["about"])}</a>')
     footer = (f'<footer class="pg-foot"><nav>'
               f'<a href="{HOME[lang]}">{e(t["home"])}</a><a href="/{GAMES_DIR[lang]}/">{e(t["games"])}</a>'
               f'<a href="/{TEAMS_DIR[lang]}/">{e(t["teams"])}</a><a href="/{ABOUT[lang]}">{e(t["about"])}</a>'
               f'<a href="/{LEGAL}">{e(t["legal"])}</a><a href="/{privacy_link}">{e(t["privacy"])}</a>'
+              f'<a href="/{TRANSFERS[lang]}">{e(t["transfers"])}</a><a href="/{ICS[lang]}">{e(t["calendar"])}</a>'
               f'<a href="/{FEED[lang]}">{e(t["rss"])}</a></nav>'
               f'<p>© {datetime.now().year} Esport Signal · {e(t["footer_note"])}</p></footer>')
     robots = '<meta name="robots" content="noindex">\n' if noindex else ""
@@ -281,6 +302,69 @@ def crumbs(lang, items):
         {"@type": "ListItem", "position": i + 1, "name": label, **({"item": f"{SITE}/{p}"} if p is not None else {})}
         for i, (label, p) in enumerate(items)]}
     return f'<nav class="crumbs" aria-label="breadcrumb">{sep.join(parts)}</nav>', ld
+
+
+def follow_block(lang, feed_path):
+    t = T[lang]
+    return (f'<p class="follow"><strong>{e(t["follow"])}</strong> <a href="/{feed_path}">{e(t["follow_rss"])}</a>'
+            f'<span>{e(t["rss_help"])}</span></p>')
+
+
+def rss_xml(lang, items_arts, title, desc, self_path, link_path):
+    items = ""
+    for a in items_arts[:50]:
+        y, m, d = map(int, a["date"].split("-"))
+        pub = format_datetime(datetime(y, m, d, 8, 0, tzinfo=timezone.utc))
+        link = f"{SITE}/{article_path(a, lang)}"
+        items += (f"<item><title>{e(F(a, 'title', lang))}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
+                  f"<pubDate>{pub}</pubDate><category>{e(GAME_LABEL[lang][a['game']])}</category>"
+                  f"<description>{e(F(a, 'body', lang))}</description></item>\n")
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+            f'<title>{e(title)}</title><link>{SITE}/{link_path}</link><description>{e(desc)}</description>'
+            f'<language>{HTML_LANG[lang]}</language>'
+            f'<atom:link href="{SITE}/{self_path}" rel="self" type="application/rss+xml"/>\n{items}</channel>\n</rss>\n')
+
+
+def _ics_text(s):
+    return str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def _fold(line):
+    out, cur = [], ""
+    for ch in line:
+        if len((cur + ch).encode("utf-8")) > 74:
+            out.append(cur)
+            cur = " " + ch
+        else:
+            cur += ch
+    out.append(cur)
+    return "\r\n".join(out)
+
+
+def ics(lang, agenda, stamp):
+    t = T[lang]
+    from datetime import date, timedelta
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Esport Signal//Calendrier esport//FR", "CALSCALE:GREGORIAN",
+             "METHOD:PUBLISH", "X-WR-CALNAME:" + _ics_text("Esport Signal"), "X-PUBLISHED-TTL:PT8H",
+             "REFRESH-INTERVAL;VALUE=DURATION:PT8H"]
+    for ev in agenda:
+        y, m, d = map(int, ev["date"].split("-"))
+        start = date(y, m, d)
+        if ev.get("end"):
+            y2, m2, d2 = map(int, ev["end"].split("-"))
+            end = date(y2, m2, d2) + timedelta(days=1)
+        else:
+            end = start + timedelta(days=1)
+        summary = ev["t"] if lang == "fr" else (ev.get(f"t_{lang}") or ev["t"])
+        exact = any(ch.isdigit() for ch in ev.get("d", "1"))
+        if not exact:
+            summary += f" ({t['tbc']})"
+        uid = f"{ev['date']}-{slugify(ev['t'])[:40]}@esportsignal.com"
+        lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART;VALUE=DATE:{start:%Y%m%d}",
+                  f"DTEND;VALUE=DATE:{end:%Y%m%d}", "SUMMARY:" + _ics_text(summary),
+                  "URL:" + ev.get("url", SITE), "DESCRIPTION:" + _ics_text(ev.get("url", "")), "TRANSP:TRANSPARENT", "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_fold(l) for l in lines) + "\r\n"
 
 
 def write(root, path, html):
@@ -377,8 +461,10 @@ def build(root, data):
             if gteams:
                 tl_html = f'<p class="team-links"><strong>{e(t["mentioned"])}{" :" if lang == "fr" else ":"}</strong> ' + \
                           " ".join(f'<a href="/{team_path(s, lang)}">{e(n)}</a>' for s, n in gteams) + "</p>"
+            gfeed = alts[lang][:-5] + ".xml"
+            write(root, gfeed, rss_xml(lang, lst, f"Esport Signal — {label}", t["game_desc"].format(g=label), gfeed, alts[lang]))
             body = (f'{cr}<h1 class="pg-h1"><span class="dot big" style="background:{GAME_COLOR[g]}"></span>{e(t["game_h1"].format(g=label))}</h1>'
-                    f'<p class="pg-intro">{e(t["game_intro"].format(n=len(lst)))}</p>{tl_html}'
+                    f'<p class="pg-intro">{e(t["game_intro"].format(n=len(lst)))}</p>{follow_block(lang, gfeed)}{tl_html}'
                     + "".join(card(a, lang, show_game=False) for a in lst))
             ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["game_h1"].format(g=label),
                   "url": f"{SITE}/{alts[lang]}", "inLanguage": HTML_LANG[lang], "publisher": publisher}
@@ -403,8 +489,10 @@ def build(root, data):
         for slug, (name, lst) in sorted(teams.items(), key=lambda kv: -len(kv[1][1])):
             alts = {l: team_path(slug, l) for l in LANGS}
             cr, cr_ld = crumbs(lang, [(t["home"], HOME[lang].lstrip("/")), (t["teams"], TEAMS_DIR[lang] + "/"), (name, None)])
+            tfeed = alts[lang][:-5] + ".xml"
+            write(root, tfeed, rss_xml(lang, lst, f"Esport Signal — {name}", t["team_desc"].format(t=name), tfeed, alts[lang]))
             body = (f'{cr}<h1 class="pg-h1">{e(t["team_h1"].format(t=name))}</h1>'
-                    f'<p class="pg-intro">{e(t["game_intro"].format(n=len(lst)))}</p>'
+                    f'<p class="pg-intro">{e(t["game_intro"].format(n=len(lst)))}</p>{follow_block(lang, tfeed)}'
                     + "".join(card(a, lang) for a in lst))
             ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["team_h1"].format(t=name),
                   "url": f"{SITE}/{alts[lang]}", "inLanguage": HTML_LANG[lang], "about": {"@type": "SportsTeam", "name": name},
@@ -462,22 +550,47 @@ def build(root, data):
         write(root, PRIVACY[lang], page(lang, PRIVACY[lang], *privacy_text(cfg, lang), alternates=priv_alts, cfg=cfg))
         urls.append((f"{SITE}/{PRIVACY[lang]}", today, "yearly", "0.2"))
 
-    # 6. Flux RSS
+    # 6. Flux RSS généraux
     for lang in LANGS:
         t = T[lang]
-        items = ""
-        for a in arts[:50]:
-            y, m, d = map(int, a["date"].split("-"))
-            pub = format_datetime(datetime(y, m, d, 8, 0, tzinfo=timezone.utc))
-            link = f"{SITE}/{article_path(a, lang)}"
-            items += (f"<item><title>{e(F(a, 'title', lang))}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
-                      f"<pubDate>{pub}</pubDate><category>{e(GAME_LABEL[lang][a['game']])}</category>"
-                      f"<description>{e(F(a, 'body', lang))}</description></item>\n")
-        rss = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
-               f'<title>{e(t["feed_title"])}</title><link>{SITE}{HOME[lang]}</link><description>{e(t["feed_desc"])}</description>'
-               f'<language>{HTML_LANG[lang]}</language>'
-               f'<atom:link href="{SITE}/{FEED[lang]}" rel="self" type="application/rss+xml"/>\n{items}</channel>\n</rss>\n')
-        write(root, FEED[lang], rss)
+        write(root, FEED[lang], rss_xml(lang, arts, t["feed_title"], t["feed_desc"], FEED[lang], HOME[lang].lstrip("/")))
+
+    # 7. Tableau des transferts
+    tr = [a for a in arts if a["cat"] == "transfers"]
+    tr_alts = dict(TRANSFERS)
+    for lang in LANGS:
+        t = T[lang]
+        games_in = [g for g in GAME_ORDER if any(a["game"] == g for a in tr)]
+        opts = f'<option value="">{e(t["filter_all"])}</option>' + "".join(
+            f'<option value="{g}">{e(GAME_LABEL[lang][g])}</option>' for g in games_in)
+        rows = "".join(
+            f'<tr data-game="{a["game"]}"><td class="nowrap"><time datetime="{a["date"]}">{fmt_date(a["date"], lang)}</time></td>'
+            f'<td class="nowrap"><span class="dot" style="background:{GAME_COLOR[a["game"]]}"></span> {e(GAME_LABEL[lang][a["game"]])}</td>'
+            f'<td><a href="/{article_path(a, lang)}">{e(F(a, "title", lang))}</a></td>'
+            f'<td><a href="{e(a["url"])}" rel="noopener nofollow" target="_blank">{e(a["source"])}</a></td></tr>'
+            for a in tr)
+        cr, cr_ld = crumbs(lang, [(t["home"], HOME[lang].lstrip("/")), (t["transfers"], None)])
+        tfeed = TRANSFERS[lang][:-5] + ".xml"
+        write(root, tfeed, rss_xml(lang, tr, f"Esport Signal — {t['transfers']}", t["transfers_desc"], tfeed, TRANSFERS[lang]))
+        body = (f'{cr}<h1 class="pg-h1">{e(t["transfers_h1"])}</h1><p class="pg-intro">{e(t["transfers_desc"])}</p>'
+                f'{follow_block(lang, tfeed)}'
+                f'<label class="filter">{e(t["filter_label"])} <select id="gf">{opts}</select></label>'
+                f'<div class="table-wrap"><table class="data"><thead><tr><th>{e(t["col_date"])}</th><th>{e(t["col_game"])}</th>'
+                f'<th>{e(t["col_story"])}</th><th>{e(t["col_source"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                '<script>document.getElementById("gf").addEventListener("change",function(){var v=this.value;'
+                'document.querySelectorAll("tr[data-game]").forEach(function(r){r.hidden=!!v&&r.dataset.game!==v;});});</script>')
+        ld = {"@context": "https://schema.org", "@type": "Dataset", "name": t["transfers_h1"], "description": t["transfers_desc"],
+              "url": f"{SITE}/{TRANSFERS[lang]}", "inLanguage": HTML_LANG[lang], "creator": publisher,
+              "dateModified": today}
+        write(root, TRANSFERS[lang], page(lang, TRANSFERS[lang], t["transfers_title"], t["transfers_desc"], body,
+                                          alternates=tr_alts, jsonld=[ld, cr_ld], cfg=cfg))
+        urls.append((f"{SITE}/{TRANSFERS[lang]}", tr[0]["date"] if tr else today, "daily", "0.8"))
+
+    # 8. Calendrier à ajouter à son agenda
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    upcoming = [ev for ev in data.get("agenda", []) if (ev.get("end") or ev["date"]) >= today]
+    for lang in LANGS:
+        write(root, ICS[lang], ics(lang, upcoming, stamp))
 
     write(root, "assets/pages.css", PAGES_CSS)
     return urls, len(teams)
@@ -709,6 +822,16 @@ a{color:inherit}
 .prose{max-width:68ch}.prose h2{font-family:'Playfair Display',serif;font-size:1.2rem;margin:1.6rem 0 .5rem}
 :root[lang="ar"] .prose h2{font-family:'IBM Plex Sans Arabic',sans-serif}
 .prose p,.prose ul{margin-bottom:.8rem}.prose ul{padding-inline-start:1.2rem}.prose li{margin-bottom:.35rem}.prose a{color:var(--accent2)}
+.follow{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.7rem .95rem;margin:0 0 1.2rem;font-size:.86rem;display:flex;flex-wrap:wrap;gap:.25rem .5rem;align-items:baseline}
+.follow a{color:var(--accent2);font-weight:600}.follow span{color:var(--dim);font-size:.8rem;flex-basis:100%}
+.filter{display:inline-flex;gap:.5rem;align-items:center;font-size:.86rem;color:var(--muted);margin-bottom:.9rem}
+.filter select{font:inherit;padding:.35rem .6rem;border-radius:8px;border:1px solid var(--border);background:var(--bg2);color:var(--text)}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--bg2)}
+table.data{border-collapse:collapse;width:100%;font-size:.86rem}
+table.data th{text-align:start;font-weight:600;color:var(--muted);background:var(--bg3);padding:.6rem .8rem;font-size:.78rem}
+table.data td{padding:.65rem .8rem;border-top:1px solid var(--border);vertical-align:top}
+table.data td a{color:var(--text)}table.data td:last-child{white-space:nowrap}table.data td:last-child a{color:var(--muted)}
+.nowrap{white-space:nowrap}
 .todo{background:rgba(232,137,74,.15);color:var(--orange);padding:0 .3rem;border-radius:4px}
 .pg-foot{border-top:1px solid var(--border);padding:1.6rem 1.25rem 2.2rem;text-align:center;font-size:.8rem;color:var(--dim)}
 .pg-foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.1rem;margin-bottom:.7rem}
