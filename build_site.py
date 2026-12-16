@@ -103,16 +103,14 @@ def main():
             f'<link rel="alternate" type="application/rss+xml" title="Esport Signal" href="{SITE}/feed.xml">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")}</script>')
 
-    # Flux pré-rendu : même vue par défaut que la page (tout l’historique, regroupé par jeu)
+    # Flux pré-rendu : même vue par défaut que la page (tout l’historique, regroupé par mois)
     feed = ""
-    for k, (label, color) in GAMES.items():
-        arr = [a for a in arts if a["game"] == k]
-        if not arr:
-            continue
-        feed += (f'<section class="section"><div class="section-head"><span class="dot" style="background:{color};width:10px;height:10px"></span>'
-                 f'<h2 class="section-name">{e(label)}</h2><span class="section-line"></span>'
+    for m in sorted({a["date"][:7] for a in arts}, reverse=True):
+        arr = [a for a in arts if a["date"][:7] == m]
+        feed += (f'<section class="section"><div class="section-head">'
+                 f'<h2 class="section-name">{e(month_name(m))}</h2><span class="section-line"></span>'
                  f'<span class="section-count">{len(arr)} info{"s" if len(arr) > 1 else ""}</span></div>'
-                 + "".join(card(a, False) for a in arr) + "</section>")
+                 + "".join(card(a, True) for a in arr) + "</section>")
     arch_links = ('<a href="/jeux/">Actualité par jeu</a><a href="/equipes/">Par équipe</a>'
                   '<a href="/en/">English</a><a href="/ar/">العربية</a><a href="/zh/">中文</a><a href="/a-propos.html">À propos</a><a href="/contact.html">Contact & support</a>'
                   '<a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a>'

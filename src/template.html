@@ -366,8 +366,8 @@ article.card { display:block; }
         <button class="filter-btn" id="filter-btn" onclick="openFilters()" aria-controls="sidenav" aria-expanded="false"><span data-i18n="filters">Filtres</span><span class="filter-count" id="filter-count"></span></button>
         <input class="search" id="search" type="search" placeholder="Rechercher (KC, Vitality, Major…)" aria-label="Rechercher dans les articles" data-i18n-ph="search_ph" data-i18n-aria="search_aria">
         <div class="seg" role="group" aria-label="Regrouper" data-i18n-aria="group_aria">
-          <button id="grp-game" class="active" onclick="setGroup('game')" data-i18n="by_game">Par jeu</button>
-          <button id="grp-month" onclick="setGroup('month')" data-i18n="by_month">Par mois</button>
+          <button id="grp-game" onclick="setGroup('game')" data-i18n="by_game">Par jeu</button>
+          <button id="grp-month" class="active" onclick="setGroup('month')" data-i18n="by_month">Par mois</button>
         </div>
       </div>
     </div>
@@ -615,7 +615,7 @@ let TODAY = '';
 let ARTICLES = [], STATS = [], AGENDA = [];
 const MOBILE = window.matchMedia('(max-width:760px)');
 const PAGE = 20;
-const state = { period:'tout', game:null, cat:null, group: MOBILE.matches ? 'month' : 'game', q:'', limit: PAGE };
+const state = { period:'tout', game:null, cat:null, group: 'month', q:'', limit: PAGE };
 
 function fmtLong(iso) { const [y,m,d]=iso.split('-').map(Number); return t('date')(d, m-1, y, MONTHS); }
 function daysAgo(iso) { return Math.round((Date.parse(TODAY) - Date.parse(iso)) / 86400000); }
