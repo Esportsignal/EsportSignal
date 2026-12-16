@@ -4230,7 +4230,7 @@
    "game": "LoL",
    "cat": "compet",
    "signal": true,
-   "une": true,
+   "une": false,
    "title": "Bilibili Gaming champion du monde : 3-1 contre Gen.G à New York",
    "body": "BLG remporte le premier titre mondial de son histoire au Barclays Center, après avoir éliminé T1 en demi-finale. La victoire chinoise met fin à quatre années de titres coréens. Riot a aussi présenté New Dawn, une refonte du jeu prévue en 2027.",
    "take": "BLG a battu les quatre équipes coréennes du tournoi. L’audience avant la finale est en baisse par rapport à 2024 et 2025, une donnée à suivre pour les annonceurs.",
@@ -21253,6 +21253,422 @@
     "watch": [
      "可能公布的阵容变动，尤其是涉及Aleksib或iM的调整。",
      "insani相关传闻，有待俱乐部或其他媒体证实。"
+    ]
+   }
+  },
+  {
+   "id": 204,
+   "date": "2026-12-15",
+   "game": "LoL",
+   "cat": "compet",
+   "signal": true,
+   "une": true,
+   "source": "LoL Esports",
+   "url": "https://lolesports.com/en-SG/lolesports/news/lcp-2027-season-primer",
+   "title": "LCP 2027 : Riot détaille le nouveau format, avec des qualifications par ligues nationales à chaque split",
+   "body": "Riot a publié le 15 décembre le guide de la saison 2027 de la LCP, la ligue Asie-Pacifique de League of Legends. Chaque split commence désormais dans les ligues nationales (VCS, PCS, LJL) et les meilleures équipes rejoignent ensuite la LCP. Le premier split LCP se jouera du 19 février au 14 mars.",
+   "take": "La LCP devient un tournoi d’arrivée plutôt qu’une ligue fermée : les clubs gagnent en ouverture, mais perdent la garantie de jouer au plus haut niveau toute l’année.",
+   "title_en": "LCP 2027: Riot details new format, with qualification through national leagues every split",
+   "body_en": "On 15 December Riot published the LCP 2027 season primer for League of Legends’ Asia-Pacific league. Every split now starts in the national leagues (VCS, PCS, LJL), and the best teams then move up to the LCP. The first LCP split runs from 19 February to 14 March.",
+   "take_en": "The LCP becomes a destination tournament rather than a closed league: clubs gain openness but lose the guarantee of top-level play all year.",
+   "title_ar": "LCP 2027: ‏Riot تكشف الصيغة الجديدة مع تأهل عبر الدوريات الوطنية في كل مرحلة",
+   "body_ar": "نشرت Riot في 15 ديسمبر دليل موسم 2027 لدوري LCP، دوري آسيا والمحيط الهادئ في League of Legends. تبدأ كل مرحلة الآن في الدوريات الوطنية (VCS وPCS وLJL)، ثم تصعد أفضل الفرق إلى LCP. تُقام المرحلة الأولى من LCP من 19 فبراير إلى 14 مارس.",
+   "take_ar": "يتحول LCP إلى بطولة ختامية بدل دوري مغلق: تكسب الأندية الانفتاح لكنها تفقد ضمان اللعب في أعلى مستوى طوال العام.",
+   "title_zh": "LCP 2027：Riot公布新赛制，每个赛段都需通过本土联赛晋级",
+   "body_zh": "Riot于12月15日发布了英雄联盟亚太赛区LCP 2027赛季指南。今后每个赛段都从本土联赛（VCS、PCS、LJL）开始，表现最好的队伍再晋级LCP。LCP第一赛段将于2月19日至3月14日举行。",
+   "take_zh": "LCP从封闭联赛变为终点赛事：俱乐部获得了更开放的通道，但也失去了全年保级的保障。",
+   "deep": {
+    "facts": [
+     "Le guide officiel de la saison 2027 de la LCP a été publié par LoL Esports le 15 décembre 2026.",
+     "Split 1 : ligues nationales et Wild Card du 11 janvier au 14 février, puis LCP du 19 février au 14 mars. Split 2 : LCP du 28 mai au 6 juin. Split 3 : LCP du 17 au 26 septembre.",
+     "Au Split 1, des Play-Ins à huit équipes (deux venues des régions Wild Card, 3e et 4e de PCS, 3e à 5e de VCS, 3e de LJL) se jouent en deux groupes en BO1 ; deux équipes en sortent pour les playoffs.",
+     "Les playoffs LCP réunissent huit équipes : les deux premiers de VCS, PCS et LJL, plus les deux qualifiés des Play-Ins ; un tour en BO1 désigne le top 4, qui joue ensuite en double élimination (BO3 puis BO5).",
+     "Les huit équipes ayant le statut LCP (GAM, MVK, TSW, SGW au Vietnam ; CFO, DCG, GZ à Taïwan ; SHG au Japon) sont qualifiées d’office pour le Split 1 seulement. Il n’y a plus de série de promotion.",
+     "À partir du Split 2, une « Merit Spot » donne une place supplémentaire à la ligue nationale du vainqueur du split précédent."
+    ],
+    "ctx": [
+     "Riot avait annoncé en septembre 2026 la fin du fonctionnement centralisé de la LCP, qui obligeait les équipes à s’installer à Taipei toute la saison. Les clubs retournent dans leurs ligues nationales et la LCP devient la phase finale régionale qui qualifie pour les compétitions mondiales."
+    ],
+    "analysis": [
+     "Sportivement, le système récompense la forme du moment : une équipe vietnamienne ou japonaise en progression peut atteindre la LCP dès le premier split, alors qu’un club installé peut en être absent s’il échoue dans sa ligue.",
+     "Économiquement, rester dans son pays réduit les frais de déménagement et rapproche les équipes de leurs fans et sponsors locaux. Mais les revenus deviennent plus incertains, car ils dépendent davantage des résultats que d’une place garantie."
+    ],
+    "watch": [
+     "Le démarrage des ligues nationales le 11 janvier.",
+     "Les règles de qualification pour First Stand: All In, annoncées l’an prochain."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "LoL Esports published the official LCP 2027 season primer on 15 December 2026.",
+     "Split 1: national leagues and Wild Card from 11 January to 14 February, then LCP from 19 February to 14 March. Split 2: LCP from 28 May to 6 June. Split 3: LCP from 17 to 26 September.",
+     "In Split 1, eight-team Play-Ins (two from Wild Card regions, PCS 3rd–4th, VCS 3rd–5th, LJL 3rd) are played in two Bo1 groups; two teams advance to the playoffs.",
+     "LCP Playoffs feature eight teams: the top two from VCS, PCS and LJL plus the two Play-In qualifiers; a Bo1 round sets the top four, who then play double elimination (Bo3 then Bo5).",
+     "The eight teams with LCP status (GAM, MVK, TSW, SGW in Vietnam; CFO, DCG, GZ in Taiwan; SHG in Japan) qualify automatically for Split 1 only. There is no longer a Promotion Series.",
+     "From Split 2, a “Merit Spot” gives an extra place to the national league of the previous split’s winner."
+    ],
+    "ctx": [
+     "In September 2026 Riot announced the end of the centralised LCP, which required teams to move to Taipei for the whole season. Clubs return to their national leagues and the LCP becomes the regional final stage that qualifies for global events."
+    ],
+    "analysis": [
+     "In sporting terms, the system rewards current form: a rising Vietnamese or Japanese team can reach the LCP in the first split, while an established club can miss out if it fails in its league.",
+     "Economically, staying at home cuts relocation costs and brings teams closer to local fans and sponsors. But revenue becomes less certain, as it depends more on results than on a guaranteed spot."
+    ],
+    "watch": [
+     "The start of national leagues on 11 January.",
+     "Qualification rules for First Stand: All In, due next year."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "نشرت LoL Esports الدليل الرسمي لموسم LCP 2027 في 15 ديسمبر 2026.",
+     "المرحلة الأولى: الدوريات الوطنية وWild Card من 11 يناير إلى 14 فبراير، ثم LCP من 19 فبراير إلى 14 مارس. المرحلة الثانية: LCP من 28 مايو إلى 6 يونيو. المرحلة الثالثة: LCP من 17 إلى 26 سبتمبر.",
+     "في المرحلة الأولى تُلعب Play-Ins بثمانية فرق (فريقان من مناطق Wild Card، والثالث والرابع من PCS، والثالث إلى الخامس من VCS، والثالث من LJL) في مجموعتين بمباريات من خريطة واحدة، ويتأهل فريقان إلى الأدوار الإقصائية.",
+     "تضم أدوار LCP الإقصائية ثمانية فرق: أول فريقين من VCS وPCS وLJL، إضافة إلى المتأهلَين من Play-Ins، وتحدد جولة من خريطة واحدة الأربعة الأوائل الذين يلعبون بنظام خروج مزدوج (ثلاث ثم خمس مباريات).",
+     "الفرق الثمانية الحاملة لصفة LCP ‏(GAM وMVK وTSW وSGW في فيتنام، وCFO وDCG وGZ في تايوان، وSHG في اليابان) تتأهل تلقائيًا للمرحلة الأولى فقط، ولم تعد هناك سلسلة صعود.",
+     "ابتداءً من المرحلة الثانية يمنح «Merit Spot» مقعدًا إضافيًا للدوري الوطني الذي ينتمي إليه بطل المرحلة السابقة."
+    ],
+    "ctx": [
+     "أعلنت Riot في سبتمبر 2026 نهاية النموذج المركزي لـLCP الذي كان يلزم الفرق بالانتقال إلى تايبيه طوال الموسم. تعود الأندية إلى دورياتها الوطنية ويصبح LCP المرحلة الإقليمية النهائية المؤهلة للبطولات العالمية."
+    ],
+    "analysis": [
+     "رياضيًا، يكافئ النظام المستوى الحالي: يمكن لفريق فيتنامي أو ياباني صاعد بلوغ LCP من المرحلة الأولى، بينما قد يغيب نادٍ راسخ إذا أخفق في دوريه.",
+     "اقتصاديًا، يقلل البقاء في البلد تكاليف الانتقال ويقرّب الفرق من الجماهير والرعاة المحليين، لكن العائدات تصبح أقل ثباتًا لأنها تعتمد على النتائج أكثر من مقعد مضمون."
+    ],
+    "watch": [
+     "انطلاق الدوريات الوطنية في 11 يناير.",
+     "قواعد التأهل إلى First Stand: All In التي ستُعلن العام المقبل."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "LoL Esports于2026年12月15日发布了LCP 2027赛季官方指南。",
+     "第一赛段：本土联赛和外卡赛1月11日至2月14日，LCP阶段2月19日至3月14日。第二赛段LCP为5月28日至6月6日，第三赛段LCP为9月17日至26日。",
+     "第一赛段设8队入围赛（外卡赛区2队、PCS第3至4名、VCS第3至5名、LJL第3名），分两组进行BO1单循环，最终2队晋级季后赛。",
+     "LCP季后赛共8队：VCS、PCS、LJL各前两名，加上入围赛的2支晋级队；先打一轮BO1决出前四，再进行双败淘汰（先BO3后BO5）。",
+     "拥有LCP资格的8支队伍（越南GAM、MVK、TSW、SGW；台湾CFO、DCG、GZ；日本SHG）仅在第一赛段自动晋级。升降级赛取消。",
+     "从第二赛段起，上一赛段冠军所在的本土联赛将获得一个额外的“功绩名额”。"
+    ],
+    "ctx": [
+     "Riot在2026年9月宣布结束LCP集中制，此前各队须整个赛季驻扎台北。俱乐部回到本土联赛，LCP变为通往国际赛事的赛区决赛阶段。"
+    ],
+    "analysis": [
+     "竞技层面，新体系奖励当下状态：上升期的越南或日本队伍可在第一赛段就打进LCP，而老牌俱乐部若在本土联赛失利则可能缺席。",
+     "经济层面，留在本国可降低搬迁成本，拉近与本地粉丝和赞助商的距离。但收入将更依赖成绩而非固定席位，不确定性随之增加。"
+    ],
+    "watch": [
+     "1月11日本土联赛开赛。",
+     "明年公布的First Stand: All In晋级规则。"
+    ]
+   }
+  },
+  {
+   "id": 205,
+   "date": "2026-12-15",
+   "game": "LoL",
+   "cat": "business",
+   "signal": false,
+   "une": false,
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30030/esports-hall-of-fame-inducts-25-new-heroes",
+   "title": "Hall of Fame coréen : Faker, Keria et Zeus élus « Stars » 2026, T1 équipe de l’année",
+   "body": "Lors de la cérémonie de la KeSPA le 15 décembre à Séoul, Faker, Keria et Zeus ont été élus parmi les six « Stars » 2026 par 18 135 fans. Faker est choisi pour la cinquième année de suite. T1 reçoit le prix d’équipe de l’année et 25 joueurs entrent dans la catégorie « Heroes », dont Lucid et Clozer.",
+   "take": "T1 domine encore les votes du public coréen : pour les marques, c’est la preuve que son attrait dépasse les résultats d’une seule saison.",
+   "title_en": "Korean Hall of Fame: Faker, Keria and Zeus voted 2026 “Stars”, T1 team of the year",
+   "body_en": "At KeSPA’s ceremony in Seoul on 15 December, Faker, Keria and Zeus were voted among the six 2026 “Stars” by 18,135 fans. Faker is picked for a fifth straight year. T1 receives Team of the Year and 25 players join the “Heroes” category, including Lucid and Clozer.",
+   "take_en": "T1 still dominates the Korean public vote: for brands, proof that its appeal goes beyond a single season’s results.",
+   "title_ar": "قاعة المشاهير الكورية: انتخاب Faker وKeria وZeus «نجومًا» لعام 2026، وT1 فريق العام",
+   "body_ar": "خلال حفل KeSPA في سيول يوم 15 ديسمبر، انتُخب Faker وKeria وZeus ضمن «النجوم» الستة لعام 2026 بأصوات 18,135 مشجعًا، ويُختار Faker للعام الخامس على التوالي. نال T1 جائزة فريق العام، وانضم 25 لاعبًا إلى فئة «الأبطال» منهم Lucid وClozer.",
+   "take_ar": "لا يزال T1 يهيمن على تصويت الجمهور الكوري، وهذا دليل للعلامات التجارية على أن جاذبيته تتجاوز نتائج موسم واحد.",
+   "title_zh": "韩国电竞名人堂：Faker、Keria、Zeus当选2026年“Stars”，T1获年度最佳战队",
+   "body_zh": "12月15日在首尔举行的KeSPA名人堂典礼上，Faker、Keria和Zeus经18,135名粉丝投票当选2026年六位“Stars”之一，Faker连续第五年入选。T1获得年度最佳战队奖，Lucid和Clozer等25名选手入选“Heroes”。",
+   "take_zh": "T1仍主导韩国粉丝投票：对品牌而言，这说明其号召力不只来自单一赛季的成绩。",
+   "deep": {
+    "facts": [
+     "La KeSPA a organisé sa cérémonie d’intronisation au Hall of Fame de l’esport le 15 décembre 2026, dans le quartier de Mapo à Séoul, devant une cinquantaine de joueurs et responsables.",
+     "Les six « Stars » 2026, choisies par 18 135 fans : Keria, Faker et Zeus (League of Legends), Ivy et Dambi (Valorant) et MadkoF (The King of Fighters).",
+     "Faker est élu « Star » pour la cinquième année consécutive.",
+     "25 joueurs de neuf jeux entrent dans la catégorie « Heroes », dont Lucid et Clozer sur League of Legends, cinq joueurs Valorant et sept sur PUBG.",
+     "T1 est désignée équipe de l’année, pour ses résultats sur League of Legends, Valorant, PUBG, FC Online et StarCraft II ; Eternal Return est élu jeu esport de l’année.",
+     "Le Hall of Fame compte désormais 405 membres : 54 Stars, 335 Heroes et 16 Honors."
+    ],
+    "ctx": [
+     "Le Hall of Fame de l’esport a ouvert en août 2018 avec le soutien du ministère coréen de la Culture. Les « Stars » sont choisies par le public parmi des joueurs présélectionnés pour leurs titres, avec au plus trois lauréats par jeu, et sont exposées pendant un an."
+    ],
+    "analysis": [
+     "Le vote confirme le poids de la marque T1 en Corée : les trois Stars League of Legends sont présentées comme joueurs de T1, qui remporte en plus le prix d’équipe de l’année pour la quatrième fois de suite.",
+     "Pour les sponsors, ces distinctions publiques mesurent la popularité réelle des joueurs, un critère qui compte autant que les titres pour fixer la valeur d’un partenariat."
+    ],
+    "watch": [
+     "La saison 2027 de la LCK.",
+     "Le prochain vote des Stars en décembre 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "KeSPA held its Esports Hall of Fame induction ceremony on 15 December 2026 in Seoul’s Mapo district, with about fifty players and officials.",
+     "The six 2026 “Stars”, chosen by 18,135 fans: Keria, Faker and Zeus (League of Legends), Ivy and Dambi (Valorant) and MadkoF (The King of Fighters).",
+     "Faker is voted a “Star” for the fifth consecutive year.",
+     "25 players from nine games join the “Heroes” category, including Lucid and Clozer in League of Legends, five Valorant players and seven in PUBG.",
+     "T1 is named Team of the Year for results across League of Legends, Valorant, PUBG, FC Online and StarCraft II; Eternal Return is Esports Title of the Year.",
+     "The Hall of Fame now has 405 members: 54 Stars, 335 Heroes and 16 Honors."
+    ],
+    "ctx": [
+     "The Esports Hall of Fame opened in August 2018 with support from Korea’s Culture Ministry. “Stars” are voted by the public among players shortlisted for their titles, with at most three winners per game, and are exhibited for a year."
+    ],
+    "analysis": [
+     "The vote confirms the weight of the T1 brand in Korea: all three League of Legends Stars are presented as T1 players, and T1 also wins Team of the Year for a fourth straight time.",
+     "For sponsors, these public honours measure players’ real popularity, a factor that counts as much as titles when valuing a partnership."
+    ],
+    "watch": [
+     "The 2027 LCK season.",
+     "The next Stars vote in December 2027."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أقامت KeSPA حفل إدخال قاعة مشاهير الرياضات الإلكترونية في 15 ديسمبر 2026 بحي مابو في سيول، بحضور نحو خمسين لاعبًا ومسؤولًا.",
+     "النجوم الستة لعام 2026، المختارون بأصوات 18,135 مشجعًا: Keria وFaker وZeus ‏(League of Legends)، وIvy وDambi ‏(Valorant)، وMadkoF ‏(The King of Fighters).",
+     "يُنتخب Faker «نجمًا» للعام الخامس على التوالي.",
+     "ينضم 25 لاعبًا من تسع ألعاب إلى فئة «الأبطال»، منهم Lucid وClozer في League of Legends، وخمسة لاعبين في Valorant وسبعة في PUBG.",
+     "اختير T1 فريق العام لنتائجه في League of Legends وValorant وPUBG وFC Online وStarCraft II، واختيرت Eternal Return لعبة العام في الرياضات الإلكترونية.",
+     "تضم القاعة الآن 405 أعضاء: 54 نجمًا و335 بطلًا و16 من فئة التكريم."
+    ],
+    "ctx": [
+     "افتُتحت قاعة مشاهير الرياضات الإلكترونية في أغسطس 2018 بدعم من وزارة الثقافة الكورية. يختار الجمهور «النجوم» من بين لاعبين مرشحين بفضل ألقابهم، بثلاثة فائزين كحد أقصى لكل لعبة، ويُعرضون لمدة عام."
+    ],
+    "analysis": [
+     "يؤكد التصويت ثقل علامة T1 في كوريا: فالنجوم الثلاثة في League of Legends يُقدَّمون لاعبين في T1، الذي يفوز أيضًا بجائزة فريق العام للمرة الرابعة على التوالي.",
+     "بالنسبة للرعاة، تقيس هذه التكريمات الشعبية الفعلية للاعبين، وهو معيار يوازي الألقاب في تقدير قيمة الشراكات."
+    ],
+    "watch": [
+     "موسم LCK 2027.",
+     "التصويت المقبل للنجوم في ديسمبر 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "KeSPA于2026年12月15日在首尔麻浦区举行电竞名人堂入选典礼，约50名选手和业内人士出席。",
+     "经18,135名粉丝投票选出的六位2026年“Stars”：Keria、Faker、Zeus（英雄联盟），Ivy、Dambi（无畏契约），MadkoF（拳皇）。",
+     "Faker连续第五年当选“Stars”。",
+     "来自九个项目的25名选手入选“Heroes”，其中包括英雄联盟的Lucid和Clozer、五名无畏契约选手和七名PUBG选手。",
+     "T1凭借英雄联盟、无畏契约、PUBG、FC Online和星际争霸2的成绩获评年度最佳战队；永恒轮回获评年度电竞项目。",
+     "名人堂目前共有405名成员：54位Stars、335位Heroes和16位Honors。"
+    ],
+    "ctx": [
+     "电竞名人堂于2018年8月在韩国文化体育观光部支持下开馆。“Stars”由公众从凭成绩入围的选手中投票选出，每个项目最多三人，并展出一年。"
+    ],
+    "analysis": [
+     "投票结果再次证明T1品牌在韩国的分量：三位英雄联盟Stars均以T1选手身份入选，T1还连续第四年获得年度最佳战队奖。",
+     "对赞助商而言，这类公众荣誉反映选手的真实人气，在评估合作价值时与冠军头衔同样重要。"
+    ],
+    "watch": [
+     "2027赛季LCK。",
+     "2027年12月的下一次Stars投票。"
+    ]
+   }
+  },
+  {
+   "id": 206,
+   "date": "2026-12-14",
+   "game": "RL",
+   "cat": "merch",
+   "signal": false,
+   "une": false,
+   "source": "Esports.gg",
+   "url": "https://esports.gg/guides/rocket-league/season-25-rocket-league-overview/",
+   "title": "Rocket League lance sa saison 25 avec la Nissan Skyline 2027 et un Hall of Fame des légendes du RLCS",
+   "body": "La saison 25 de Rocket League a débuté le 14 décembre et dure jusqu’au 18 mars 2027. Le Rocket Pass propose la nouvelle Nissan Skyline 2027, dévoilée le même jour par le constructeur, et des objets Nike. Psyonix lance aussi un Hall of Fame avec Kronovi, Kaydop, Turbopolsa et jstn., plus un cinquième nom choisi par la communauté.",
+   "take": "Nissan utilise le jeu pour présenter une vraie voiture le jour de sa sortie : Rocket League s’impose comme un support publicitaire pour les marques auto.",
+   "title_en": "Rocket League launches Season 25 with the 2027 Nissan Skyline and an RLCS legends Hall of Fame",
+   "body_en": "Rocket League Season 25 started on 14 December and runs until 18 March 2027. The Rocket Pass features the new 2027 Nissan Skyline, unveiled by the carmaker the same day, plus Nike items. Psyonix also launches a Hall of Fame with Kronovi, Kaydop, Turbopolsa and jstn., plus a fifth name chosen by the community.",
+   "take_en": "Nissan uses the game to present a real car on its launch day: Rocket League is establishing itself as an advertising platform for carmakers.",
+   "title_ar": "Rocket League تطلق موسمها الخامس والعشرين مع Nissan Skyline 2027 وقاعة مشاهير لأساطير RLCS",
+   "body_ar": "انطلق الموسم 25 من Rocket League في 14 ديسمبر ويستمر حتى 18 مارس 2027. يقدم Rocket Pass سيارة Nissan Skyline 2027 الجديدة التي كشفتها الشركة في اليوم نفسه، إضافة إلى عناصر Nike. كما تطلق Psyonix قاعة مشاهير تضم Kronovi وKaydop وTurbopolsa وjstn.، واسمًا خامسًا يختاره المجتمع.",
+   "take_ar": "تستخدم Nissan اللعبة لتقديم سيارة حقيقية يوم إطلاقها، ما يرسخ Rocket League منصة إعلانية لصانعي السيارات.",
+   "title_zh": "火箭联盟第25赛季上线：2027款日产Skyline登场，RLCS传奇名人堂成立",
+   "body_zh": "火箭联盟第25赛季于12月14日开启，持续至2027年3月18日。火箭通行证加入了日产当天发布的新款2027 Nissan Skyline以及耐克道具。Psyonix还设立名人堂，首批入选Kronovi、Kaydop、Turbopolsa和jstn.，第五位由社区投票选出。",
+   "take_zh": "日产借游戏在新车发布当天亮相：火箭联盟正成为汽车品牌的营销平台。",
+   "deep": {
+    "facts": [
+     "La saison 25, au thème « Cement Your Legacy », est active du 14 décembre 2026 au 18 mars 2027.",
+     "Le Rocket Pass offre la Nissan Skyline 2027 dès le premier palier premium, avec des variantes aux paliers 86 et 100 ; la vraie voiture a été dévoilée par Nissan le jour du lancement de la saison.",
+     "Le passe contient aussi la Colt VT, une voiture originale de Psyonix, ainsi qu’un décor pour l’Octane et une explosion de but Nike.",
+     "Le premier Hall of Fame de Rocket League honore Kronovi (champion du monde RLCS saison 1), Kaydop (trois titres mondiaux), Turbopolsa (quatre titres) et jstn. (champion saison 8) ; un cinquième membre est désigné par vote de la communauté.",
+     "Les 20 équipes partenaires du RLCS 2027 Club Championship ont chacune un décor disponible pendant la saison ; l’événement Frosty Fest revient pour les fêtes."
+    ],
+    "ctx": [
+     "Nissan n’en est pas à sa première collaboration avec Rocket League. Les premiers noms du Hall of Fame ont été dévoilés autour du Kick-Off du RLCS Club Championship à Londres, remporté par Gentle Mates."
+    ],
+    "analysis": [
+     "Lancer une vraie voiture dans un jeu le jour de sa présentation officielle montre que les constructeurs voient Rocket League comme un canal de communication vers un public jeune, au même titre qu’un salon automobile.",
+     "Le Hall of Fame et les décors d’équipes relient la scène compétitive aux achats en jeu : c’est un moyen pour Psyonix de faire vivre les clubs et les légendes du RLCS auprès des joueurs occasionnels."
+    ],
+    "watch": [
+     "Le résultat du vote pour le cinquième membre du Hall of Fame.",
+     "La suite du RLCS 2027 Club Championship."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Season 25, themed “Cement Your Legacy”, runs from 14 December 2026 to 18 March 2027.",
+     "The Rocket Pass gives the 2027 Nissan Skyline from the first premium tier, with variants at tiers 86 and 100; Nissan unveiled the real car on the season’s launch day.",
+     "The pass also includes the Colt VT, an original Psyonix car, plus a Nike Octane decal and goal explosion.",
+     "Rocket League’s first Hall of Fame honours Kronovi (RLCS Season 1 world champion), Kaydop (three world titles), Turbopolsa (four titles) and jstn. (Season 8 champion); a fifth member is chosen by community vote.",
+     "The 20 partner teams of the RLCS 2027 Club Championship each have a decal available during the season; the Frosty Fest event returns for the holidays."
+    ],
+    "ctx": [
+     "Nissan has collaborated with Rocket League before. The first Hall of Fame names were revealed around the RLCS Club Championship Kick-Off in London, won by Gentle Mates."
+    ],
+    "analysis": [
+     "Launching a real car in a game on its official reveal day shows carmakers see Rocket League as a channel to a young audience, much like a motor show.",
+     "The Hall of Fame and team decals link the competitive scene to in-game purchases: a way for Psyonix to bring clubs and RLCS legends to casual players."
+    ],
+    "watch": [
+     "The vote result for the fifth Hall of Fame member.",
+     "The rest of the RLCS 2027 Club Championship."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "يمتد الموسم 25، تحت شعار «Cement Your Legacy»، من 14 ديسمبر 2026 إلى 18 مارس 2027.",
+     "يمنح Rocket Pass سيارة Nissan Skyline 2027 من المستوى المميز الأول، مع نسخ أخرى في المستويين 86 و100، وقد كشفت Nissan السيارة الحقيقية يوم انطلاق الموسم.",
+     "يضم التذكرة أيضًا سيارة Colt VT الأصلية من تصميم Psyonix، إضافة إلى ملصق لسيارة Octane وتأثير هدف من Nike.",
+     "تكرّم أول قاعة مشاهير في Rocket League كلًا من Kronovi ‏(بطل العالم في الموسم الأول من RLCS) وKaydop ‏(ثلاثة ألقاب عالمية) وTurbopolsa ‏(أربعة ألقاب) وjstn. ‏(بطل الموسم الثامن)، ويُختار عضو خامس بتصويت المجتمع.",
+     "لكل فريق من الفرق الشريكة العشرين في RLCS 2027 Club Championship ملصق متاح خلال الموسم، ويعود حدث Frosty Fest في العطلات."
+    ],
+    "ctx": [
+     "سبق لـNissan التعاون مع Rocket League. وكُشفت الأسماء الأولى لقاعة المشاهير حول Kick-Off بطولة RLCS Club Championship في لندن، الذي فاز به Gentle Mates."
+    ],
+    "analysis": [
+     "إطلاق سيارة حقيقية داخل لعبة يوم تقديمها الرسمي يُظهر أن صانعي السيارات يرون Rocket League قناة للوصول إلى جمهور شاب، مثل معرض السيارات.",
+     "تربط قاعة المشاهير وملصقات الفرق المشهد التنافسي بالمشتريات داخل اللعبة، وهي وسيلة لـPsyonix لتقريب الأندية وأساطير RLCS من اللاعبين العاديين."
+    ],
+    "watch": [
+     "نتيجة التصويت على العضو الخامس في قاعة المشاهير.",
+     "بقية RLCS 2027 Club Championship."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "第25赛季主题为“Cement Your Legacy”，时间为2026年12月14日至2027年3月18日。",
+     "火箭通行证高级版第1级即可获得2027款日产Skyline，第86级和第100级另有变体；日产在赛季上线当天发布了这款实车。",
+     "通行证还包括Psyonix原创车型Colt VT，以及耐克的Octane贴花和进球特效。",
+     "火箭联盟首届名人堂表彰Kronovi（RLCS第1赛季世界冠军）、Kaydop（三届世界冠军）、Turbopolsa（四届）和jstn.（第8赛季冠军）；第五位由社区投票选出。",
+     "RLCS 2027俱乐部锦标赛的20支合作战队在本赛季各有专属贴花；节日活动Frosty Fest回归。"
+    ],
+    "ctx": [
+     "日产此前已与火箭联盟有过合作。名人堂首批名单在伦敦RLCS俱乐部锦标赛开幕赛期间公布，该赛事冠军为Gentle Mates。"
+    ],
+    "analysis": [
+     "在实车正式发布当天将其放进游戏，说明车企把火箭联盟视为触达年轻人群的渠道，作用堪比车展。",
+     "名人堂和战队贴花把职业赛事与游戏内消费连接起来，帮助Psyonix让俱乐部和RLCS传奇走近普通玩家。"
+    ],
+    "watch": [
+     "名人堂第五位成员的投票结果。",
+     "RLCS 2027俱乐部锦标赛的后续进程。"
+    ]
+   }
+  },
+  {
+   "id": 207,
+   "date": "2026-12-15",
+   "game": "Eco",
+   "cat": "compet",
+   "signal": false,
+   "une": false,
+   "source": "Dot Esports",
+   "url": "https://dotesports.com/general/news/wec26-prize-pool-500000",
+   "title": "Le championnat du monde des nations de l’IESF (WEC26) a débuté en Indonésie, avec 500 000 $ en jeu",
+   "body": "Le 18e World Esports Championship de l’IESF se tient du 15 au 20 décembre à l’ICE BSD City, près de Jakarta. Sept compétitions par équipes nationales sont au programme, dont CS2, Dota 2, Mobile Legends et PUBG Mobile, pour 500 000 $ au total. C’est la troisième fois que l’Indonésie accueille l’événement.",
+   "take": "Avec le report de l’Esports Nations Cup à 2027, le WEC26 est la principale compétition par nations de la fin d’année, une vitrine utile pour les fédérations des pays émergents.",
+   "title_en": "IESF World Esports Championship (WEC26) underway in Indonesia, with $500,000 at stake",
+   "body_en": "The 18th IESF World Esports Championship runs from 15 to 20 December at ICE BSD City near Jakarta. Seven national-team competitions are on the programme, including CS2, Dota 2, Mobile Legends and PUBG Mobile, for $500,000 in total. It is the third time Indonesia hosts the event.",
+   "take_en": "With the Esports Nations Cup pushed to 2027, WEC26 is the main national-team event of the year’s end, a useful showcase for federations from emerging countries.",
+   "title_ar": "انطلاق بطولة العالم للرياضات الإلكترونية للمنتخبات من IESF ‏(WEC26) في إندونيسيا بجوائز 500,000 دولار",
+   "body_ar": "تُقام النسخة الثامنة عشرة من بطولة العالم للرياضات الإلكترونية التابعة لـIESF من 15 إلى 20 ديسمبر في ICE BSD City قرب جاكرتا. يتضمن البرنامج سبع منافسات للمنتخبات الوطنية، منها CS2 وDota 2 وMobile Legends وPUBG Mobile، بجوائز إجمالية قدرها 500,000 دولار، وهي المرة الثالثة التي تستضيف فيها إندونيسيا الحدث.",
+   "take_ar": "مع تأجيل Esports Nations Cup إلى 2027، تصبح WEC26 أبرز منافسة للمنتخبات في نهاية العام، وواجهة مفيدة لاتحادات الدول الناشئة.",
+   "title_zh": "IESF世界电子竞技锦标赛（WEC26）在印尼开赛，奖金50万美元",
+   "body_zh": "第18届IESF世界电子竞技锦标赛于12月15日至20日在雅加达附近的ICE BSD City举行。赛事设七个国家队项目，包括CS2、Dota 2、无尽对决和PUBG Mobile，总奖金50万美元。这是印尼第三次承办该赛事。",
+   "take_zh": "由于电竞国家杯推迟至2027年，WEC26成为年末最重要的国家队赛事，也是新兴电竞国家协会的重要展示平台。",
+   "deep": {
+    "facts": [
+     "Le 18e World Esports Championship (WEC26), organisé par la Fédération internationale d’esport (IESF), se déroule du 15 au 20 décembre 2026 à l’Indonesia Convention Exhibition (ICE) de BSD City, dans la province de Banten.",
+     "La dotation totale est de 500 000 $, répartie entre sept compétitions ; l’IESF n’a pas détaillé la répartition.",
+     "Les sept épreuves : CS2 (open et féminin), Dota 2, Mobile Legends: Bang Bang (open et féminin), PUBG Mobile et eFootball.",
+     "Selon Dot Esports, plus de 400 joueurs y participent, au sein d’environ 160 équipes nationales représentant 101 pays.",
+     "L’Indonésie accueille l’événement pour la troisième fois, après Jakarta en 2016 et Bali en 2022."
+    ],
+    "ctx": [
+     "La première Esports Nations Cup, prévue à Riyad, a été repoussée à 2027 en raison de l’instabilité géopolitique au Moyen-Orient. Le WEC26 devient donc la principale compétition entre nations du calendrier de fin 2026. L’IESF tient aussi son assemblée générale la même semaine."
+    ],
+    "analysis": [
+     "Le format par nations donne de la visibilité à des pays peu présents dans les ligues des éditeurs : pour leurs fédérations, c’est un argument pour obtenir des soutiens publics et des sponsors locaux.",
+     "La dotation reste modeste comparée aux grands circuits des éditeurs, et les meilleurs joueurs des clubs ne sont pas toujours présents. L’intérêt est surtout politique et institutionnel, à l’heure où plusieurs organisations se disputent l’esport par nations."
+    ],
+    "watch": [
+     "Les finales du 20 décembre.",
+     "Le calendrier de l’Esports Nations Cup 2027."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "The 18th World Esports Championship (WEC26), run by the International Esports Federation (IESF), takes place from 15 to 20 December 2026 at the Indonesia Convention Exhibition (ICE) in BSD City, Banten province.",
+     "The total prize pool is $500,000 across seven competitions; IESF has not detailed the split.",
+     "The seven events: CS2 (open and women’s), Dota 2, Mobile Legends: Bang Bang (open and women’s), PUBG Mobile and eFootball.",
+     "According to Dot Esports, more than 400 players take part, in about 160 national teams representing 101 countries.",
+     "Indonesia hosts the event for the third time, after Jakarta in 2016 and Bali in 2022."
+    ],
+    "ctx": [
+     "The first Esports Nations Cup, planned for Riyadh, was pushed to 2027 due to geopolitical instability in the Middle East. WEC26 is therefore the main national-team event on the late-2026 calendar. IESF also holds its general meeting the same week."
+    ],
+    "analysis": [
+     "The national format gives visibility to countries rarely seen in publisher leagues: for their federations, it helps secure public support and local sponsors.",
+     "The prize pool remains modest compared with major publisher circuits, and top club players are not always there. The interest is mainly political and institutional, as several organisations compete over national-team esports."
+    ],
+    "watch": [
+     "The finals on 20 December.",
+     "The Esports Nations Cup 2027 schedule."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "تُقام النسخة الثامنة عشرة من بطولة العالم للرياضات الإلكترونية (WEC26)، التي ينظمها الاتحاد الدولي للرياضات الإلكترونية (IESF)، من 15 إلى 20 ديسمبر 2026 في Indonesia Convention Exhibition ‏(ICE) بمدينة BSD City في مقاطعة بانتن.",
+     "تبلغ الجوائز الإجمالية 500,000 دولار موزعة على سبع منافسات، ولم يفصّل IESF طريقة التوزيع.",
+     "المنافسات السبع: CS2 ‏(مفتوحة ونسائية)، وDota 2، وMobile Legends: Bang Bang ‏(مفتوحة ونسائية)، وPUBG Mobile، وeFootball.",
+     "بحسب Dot Esports يشارك أكثر من 400 لاعب ضمن نحو 160 منتخبًا وطنيًا تمثل 101 دولة.",
+     "تستضيف إندونيسيا الحدث للمرة الثالثة بعد جاكرتا في 2016 وبالي في 2022."
+    ],
+    "ctx": [
+     "أُجّلت النسخة الأولى من Esports Nations Cup، المقررة في الرياض، إلى 2027 بسبب عدم الاستقرار الجيوسياسي في الشرق الأوسط، فأصبحت WEC26 أبرز منافسة للمنتخبات في أواخر 2026. ويعقد IESF أيضًا جمعيته العامة في الأسبوع نفسه."
+    ],
+    "analysis": [
+     "تمنح صيغة المنتخبات ظهورًا لدول نادرًا ما تحضر في دوريات الناشرين، وهي حجة لاتحاداتها للحصول على دعم حكومي ورعاة محليين.",
+     "تبقى الجوائز متواضعة مقارنة بالدوائر الكبرى للناشرين، ولا يحضر دائمًا أفضل لاعبي الأندية، فالأهمية سياسية ومؤسسية أساسًا في ظل تنافس عدة جهات على رياضات المنتخبات الإلكترونية."
+    ],
+    "watch": [
+     "النهائيات في 20 ديسمبر.",
+     "جدول Esports Nations Cup 2027."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "由国际电子竞技联合会（IESF）主办的第18届世界电子竞技锦标赛（WEC26）于2026年12月15日至20日在万丹省BSD City的印尼会议展览中心（ICE）举行。",
+     "总奖金50万美元，分配给七个项目；IESF尚未公布具体分配方式。",
+     "七个项目：CS2（公开组和女子组）、Dota 2、无尽对决（公开组和女子组）、PUBG Mobile和eFootball。",
+     "据Dot Esports报道，参赛选手超过400人，分属约160支国家队，代表101个国家。",
+     "这是印尼第三次承办该赛事，前两次分别是2016年雅加达和2022年巴厘岛。"
+    ],
+    "ctx": [
+     "原定在利雅得举行的首届电竞国家杯因中东地缘政治局势推迟至2027年，因此WEC26成为2026年末最主要的国家队赛事。IESF同周还将召开会员大会。"
+    ],
+    "analysis": [
+     "国家队赛制让在厂商联赛中较少出现的国家获得曝光，有助于这些国家的协会争取政府支持和本地赞助。",
+     "与厂商主导的大型赛事相比奖金较少，顶级俱乐部选手也未必参赛。其意义主要在政治和机构层面，因为多个组织正在争夺国家队电竞的主导权。"
+    ],
+    "watch": [
+     "12月20日的决赛。",
+     "2027年电竞国家杯的赛程。"
     ]
    }
   }
