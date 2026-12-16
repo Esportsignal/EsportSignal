@@ -1,5 +1,5 @@
 {
- "today": "2026-12-15",
+ "today": "2026-12-16",
  "articles": [
   {
    "id": 136,
@@ -4336,7 +4336,7 @@
    "game": "LoL",
    "cat": "business",
    "signal": true,
-   "une": true,
+   "une": false,
    "title": "Riot dévoile le calendrier international 2027 : First Stand « All In » en Chine",
    "body": "First Stand 2027 devient une édition spéciale avec plus d’équipes que jamais. Le MSI aura lieu en Espagne et les Worlds se partageront entre le Japon et la Corée du Sud. Le format sera détaillé en janvier.",
    "take": "Riot prévient que First Stand All In modifiera le Split 1 de toutes les ligues régionales. Les clubs LEC doivent s’attendre à un début de saison réorganisé.",
@@ -21022,6 +21022,237 @@
     "watch": [
      "PGL Bucharest之后Astralis的官宣。",
      "Staehr加盟Falcons的确认。"
+    ]
+   }
+  },
+  {
+   "id": 202,
+   "date": "2026-12-15",
+   "game": "CS2",
+   "cat": "compet",
+   "signal": true,
+   "une": true,
+   "title": "BLAST quitte Rio pour Malte, mais ESL maintient l’IEM Rio 2027 avec huit équipes en arène",
+   "body": "BLAST a annoncé le 10 décembre que son Open d’octobre 2027 ne se jouera pas à Rio mais à Malte, du 8 au 17 octobre. ESL confirme de son côté l’IEM Rio du 3 au 9 mai 2027 à la Farmasi Arena, avec des playoffs élargis à huit équipes. La billetterie a ouvert le 14 décembre.",
+   "take": "Le Brésil reste un marché clé du CS2, mais le départ de BLAST montre que le cadre légal local, notamment sur les paris, pèse désormais sur le choix des villes hôtes.",
+   "source": "Esports.net",
+   "url": "https://www.esports.net/news/gaming/esl-keeps-iem-rio-2027-in-brazil-after-blast-exit-expands-arena-playoff-to-eight-teams/",
+   "title_en": "BLAST leave Rio for Malta, but ESL keep IEM Rio 2027 with eight teams in the arena",
+   "body_en": "BLAST announced on December 10 that its October 2027 Open will move from Rio to Malta, from October 8 to 17. ESL, for its part, confirmed IEM Rio for May 3–9, 2027 at the Farmasi Arena, with playoffs expanded to eight teams. Ticket sales opened on December 14.",
+   "take_en": "Brazil remains a key CS2 market, but BLAST’s exit shows the local legal framework, especially around betting, now weighs on host-city decisions.",
+   "title_ar": "BLAST تغادر ريو إلى مالطا، وESL تحافظ على IEM Rio 2027 بثمانية فرق في الصالة",
+   "body_ar": "أعلنت BLAST في 10 ديسمبر أن بطولة Open الخاصة بها في أكتوبر 2027 ستنتقل من ريو إلى مالطا، من 8 إلى 17 أكتوبر. في المقابل، أكدت ESL إقامة IEM Rio من 3 إلى 9 مايو 2027 في Farmasi Arena، مع توسيع الأدوار النهائية إلى ثمانية فرق. وفُتح باب بيع التذاكر في 14 ديسمبر.",
+   "take_ar": "تبقى البرازيل سوقًا رئيسيًا لـ CS2، لكن انسحاب BLAST يُظهر أن الإطار القانوني المحلي، خصوصًا ما يتعلق بالمراهنات، بات يؤثر في اختيار المدن المستضيفة.",
+   "title_zh": "BLAST将赛事从里约迁往马耳他，ESL则保留IEM Rio 2027并将场馆淘汰赛扩至八队",
+   "body_zh": "BLAST于12月10日宣布，其2027年10月的Open赛事将从里约迁至马耳他，于10月8日至17日举行。ESL则确认IEM Rio将于2027年5月3日至9日在Farmasi Arena举办，淘汰赛扩大至八支队伍。门票已于12月14日开售。",
+   "take_zh": "巴西仍是反恐精英2的关键市场，但BLAST的撤离表明，当地法律环境（尤其是博彩相关规定）正影响主办城市的选择。",
+   "deep": {
+    "facts": [
+     "BLAST a annoncé le jeudi 10 décembre 2026 que le BLAST Premier Open 4 quittait Rio de Janeiro pour Malte, entièrement en LAN, du 8 au 17 octobre 2027.",
+     "BLAST n’a cité que des raisons législatives et d’organisation ; selon Dust2 Brasil, la récente interdiction des paris en ligne au Brésil explique ce départ.",
+     "ESL confirme l’IEM Rio 2027 : phase de groupes du 3 au 5 mai, puis playoffs en élimination directe (Bo3) du 7 au 9 mai à la Farmasi Arena, avec une finale en Bo5.",
+     "Le tableau des playoffs passe à huit équipes ; c’est la cinquième venue de l’IEM à Rio, et l’édition 2026 avait affiché complet.",
+     "Invitations : une place directe pour la meilleure équipe nord-américaine et une pour la meilleure sud-américaine au classement VRS, deux places via un qualificatif mondial et une via un qualificatif Amériques.",
+     "Les billets sont vendus sur Ticketmaster depuis le 14 décembre 2026, en plusieurs vagues."
+    ],
+    "ctx": [
+     "Rio accueille l’IEM depuis plusieurs années dans le cadre d’un accord pluriannuel signé en 2024 avec le secrétariat aux Sports de l’État de Rio et la fédération locale FERJEE, qui couvre 2026 à 2028. En avril 2026, Vitality y avait battu Spirit 3-0. L’Amérique du Sud conserve les deux places de qualification fermée prévues pour l’événement BLAST initialement programmé au Brésil."
+    ],
+    "analysis": [
+     "Sportivement, l’élargissement des playoffs à huit équipes donne plus de matchs en arène et plus d’exposition aux équipes invitées, notamment sud-américaines, qui disposent d’une place directe. Pour les clubs brésiliens comme FURIA, fraîchement champions du Major, c’est une vitrine à domicile maintenue malgré le départ de BLAST.",
+     "Économiquement, le dossier illustre le poids des sponsors de paris dans le CS2 : quand la réglementation d’un pays se durcit, un organisateur peut déplacer un événement entier. ESL, adossé à un accord public local, fait le pari inverse et garde la billetterie brésilienne, très rentable. Les marques doivent intégrer ce risque réglementaire dans leurs activations locales."
+    ],
+    "watch": [
+     "La liste des équipes invitées, fixée sur le classement VRS de début février 2027.",
+     "D’autres organisateurs pourraient revoir leurs projets au Brésil en raison de l’interdiction des paris en ligne."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "BLAST announced on Thursday, December 10, 2026 that BLAST Premier Open 4 would leave Rio de Janeiro for Malta, played fully on LAN from October 8 to 17, 2027.",
+     "BLAST cited only legislative and planning reasons; according to Dust2 Brasil, Brazil’s recent online gambling ban is behind the move.",
+     "ESL confirmed IEM Rio 2027: group stage May 3–5, then Bo3 single-elimination playoffs May 7–9 at the Farmasi Arena, with a Bo5 grand final.",
+     "The playoff bracket grows to eight teams; it is IEM’s fifth visit to Rio, and the 2026 edition sold out.",
+     "Invites: one direct spot each for the top North American and top South American teams in the VRS, two spots via a global qualifier and one via an Americas qualifier.",
+     "Tickets have been on sale through Ticketmaster since December 14, 2026, in several waves."
+    ],
+    "ctx": [
+     "Rio has hosted IEM for several years under a multi-year agreement signed in 2024 with the Rio de Janeiro State Secretariat of Sport and the local federation FERJEE, covering 2026 to 2028. In April 2026, Vitality beat Spirit 3-0 there. South America keeps the two closed-qualifier spots planned for the BLAST event originally scheduled in Brazil."
+    ],
+    "analysis": [
+     "On the competitive side, expanding the playoffs to eight teams means more arena matches and more exposure for invited teams, especially South American ones, which get a direct spot. For Brazilian clubs such as FURIA, fresh Major champions, it keeps a home showcase despite BLAST’s exit.",
+     "Commercially, the case shows how much betting sponsors weigh in CS2: when a country tightens regulation, an organizer can move an entire event. ESL, backed by a local public agreement, makes the opposite bet and keeps lucrative Brazilian ticket sales. Brands need to factor this regulatory risk into local activations."
+    ],
+    "watch": [
+     "The list of invited teams, set from the early February 2027 VRS ranking.",
+     "Other organizers could rethink their Brazil plans because of the online betting ban."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "أعلنت BLAST يوم الخميس 10 ديسمبر 2026 أن بطولة BLAST Premier Open 4 ستغادر ريو دي جانيرو إلى مالطا، وستُقام بالكامل حضوريًا من 8 إلى 17 أكتوبر 2027.",
+     "لم تذكر BLAST سوى أسباب تشريعية وتنظيمية، وبحسب Dust2 Brasil فإن الحظر الأخير على المراهنات عبر الإنترنت في البرازيل هو سبب الانتقال.",
+     "أكدت ESL إقامة IEM Rio 2027: دور المجموعات من 3 إلى 5 مايو، ثم أدوار إقصائية بنظام Bo3 من 7 إلى 9 مايو في Farmasi Arena، ونهائي بنظام Bo5.",
+     "توسّع جدول الأدوار النهائية إلى ثمانية فرق، وهذه خامس زيارة لـ IEM إلى ريو، وقد نفدت تذاكر نسخة 2026.",
+     "الدعوات: مقعد مباشر لأفضل فريق من أمريكا الشمالية وآخر لأفضل فريق من أمريكا الجنوبية في تصنيف VRS، ومقعدان عبر تصفيات عالمية ومقعد عبر تصفيات الأمريكتين.",
+     "تُباع التذاكر عبر Ticketmaster منذ 14 ديسمبر 2026 على عدة دفعات."
+    ],
+    "ctx": [
+     "تستضيف ريو بطولة IEM منذ سنوات بموجب اتفاق متعدد السنوات وُقّع في 2024 مع أمانة الرياضة في ولاية ريو دي جانيرو والاتحاد المحلي FERJEE، ويغطي الفترة من 2026 إلى 2028. وفي أبريل 2026 فاز Vitality هناك على Spirit بنتيجة 3-0. وتحتفظ أمريكا الجنوبية بمقعدَي التصفيات المغلقة المخصصين لبطولة BLAST التي كانت مقررة أصلًا في البرازيل."
+    ],
+    "analysis": [
+     "رياضيًا، يعني توسيع الأدوار النهائية إلى ثمانية فرق مزيدًا من المباريات في الصالة ومزيدًا من الظهور للفرق المدعوة، ولا سيما فرق أمريكا الجنوبية التي تحظى بمقعد مباشر. وبالنسبة إلى الأندية البرازيلية مثل FURIA، بطلة الميجور حديثًا، تبقى هذه واجهة على أرضها رغم انسحاب BLAST.",
+     "اقتصاديًا، تكشف القضية ثقل رعاة المراهنات في CS2: فعندما تشدد دولة ما قوانينها، قد ينقل المنظم بطولة كاملة. أما ESL المدعومة باتفاق محلي مع جهة حكومية، فتراهن على العكس وتحتفظ بمبيعات التذاكر البرازيلية المربحة. وعلى العلامات التجارية أن تأخذ هذا الخطر التنظيمي في الحسبان عند تفعيل حملاتها المحلية."
+    ],
+    "watch": [
+     "قائمة الفرق المدعوة، التي ستُحدد وفق تصنيف VRS في مطلع فبراير 2027.",
+     "قد يعيد منظمون آخرون النظر في خططهم بالبرازيل بسبب حظر المراهنات عبر الإنترنت."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "BLAST于2026年12月10日（周四）宣布，BLAST Premier Open 4将离开里约热内卢，改在马耳他以全线下形式于2027年10月8日至17日举行。",
+     "BLAST仅提及立法和筹备方面的原因；据Dust2 Brasil报道，巴西近期出台的线上博彩禁令是此次迁移的原因。",
+     "ESL确认IEM Rio 2027：小组赛5月3日至5日，随后5月7日至9日在Farmasi Arena进行Bo3单败淘汰赛，总决赛为Bo5。",
+     "淘汰赛扩大至八支队伍；这是IEM第五次落地里约，2026年赛事门票售罄。",
+     "邀请规则：VRS排名中北美第一和南美第一各获一个直邀名额，另有两个名额通过全球预选赛产生，一个名额通过美洲预选赛产生。",
+     "门票自2026年12月14日起通过Ticketmaster分批发售。"
+    ],
+    "ctx": [
+     "根据2024年与里约热内卢州体育秘书处及当地协会FERJEE签署的多年协议，里约连续承办IEM，协议覆盖2026年至2028年。2026年4月，Vitality曾在此以3-0击败Spirit。原定在巴西举办的BLAST赛事的两个南美封闭预选名额仍予保留。"
+    ],
+    "analysis": [
+     "竞技层面，淘汰赛扩至八队意味着更多场馆比赛，也让受邀队伍、尤其是拥有直邀名额的南美队伍获得更多曝光。对刚夺得Major冠军的FURIA等巴西俱乐部而言，尽管BLAST撤离，主场舞台依然得以保留。",
+     "商业层面，此事凸显博彩赞助在反恐精英2中的分量：一旦某国收紧监管，主办方可能整体迁移赛事。ESL依托当地政府协议，选择相反路线，保住了利润可观的巴西门票收入。品牌在当地开展营销时需将这一监管风险纳入考量。"
+    ],
+    "watch": [
+     "受邀队伍名单，将依据2027年2月初的VRS排名确定。",
+     "受线上博彩禁令影响，其他主办方可能重新评估在巴西的计划。"
+    ]
+   }
+  },
+  {
+   "id": 203,
+   "date": "2026-12-15",
+   "game": "CS2",
+   "cat": "transfers",
+   "signal": false,
+   "une": false,
+   "title": "Selon HLTV, b1t, w0nderful et makazze ont prolongé à long terme chez NAVI",
+   "body": "Selon des sources de HLTV, b1t, w0nderful et makazze ont signé il y a plusieurs mois de nouveaux contrats de longue durée avec NAVI. La durée exacte n’est pas connue et le club n’a rien annoncé. Au moins un changement de roster reste attendu pendant l’intersaison.",
+   "take": "NAVI verrouille son noyau jeune avant le mercato : le club peut ainsi bouger autour de ses cadres sans risquer de perdre ses meilleurs actifs.",
+   "source": "HLTV",
+   "url": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
+   "title_en": "b1t, w0nderful and makazze have committed long-term to NAVI, per HLTV",
+   "body_en": "According to HLTV sources, b1t, w0nderful and makazze signed new long-term contracts with NAVI several months ago. The exact length is unknown and the club has not announced anything. At least one roster change is still expected during the off-season.",
+   "take_en": "NAVI lock down their young core before the transfer window: the club can now reshape around them without risking its most valuable assets.",
+   "title_ar": "بحسب HLTV، مدّد b1t وw0nderful وmakazze عقودهم طويلًا مع NAVI",
+   "body_ar": "بحسب مصادر HLTV، وقّع b1t وw0nderful وmakazze قبل عدة أشهر عقودًا جديدة طويلة الأمد مع NAVI. ولم تُعرف مدتها الدقيقة، ولم يعلن النادي شيئًا. ولا يزال تغيير واحد على الأقل في التشكيلة متوقعًا خلال فترة الانتقالات.",
+   "take_ar": "يؤمّن NAVI نواته الشابة قبل الانتقالات: يمكن للنادي الآن إعادة البناء حولها دون المخاطرة بخسارة أثمن أصوله.",
+   "title_zh": "据HLTV报道，b1t、w0nderful和makazze已与NAVI长期续约",
+   "body_zh": "据HLTV消息人士透露，b1t、w0nderful和makazze已于数月前与NAVI签下新的长期合同。具体年限不详，俱乐部尚未官宣。休赛期内预计仍将至少进行一项阵容调整。",
+   "take_zh": "NAVI在转会窗口前锁定年轻核心：俱乐部可以围绕他们调整阵容，而不必担心失去最有价值的资产。",
+   "moves": [
+    {
+     "p": "b1t",
+     "from": "NAVI",
+     "to": "NAVI",
+     "t": "ext",
+     "s": "press"
+    },
+    {
+     "p": "w0nderful",
+     "from": "NAVI",
+     "to": "NAVI",
+     "t": "ext",
+     "s": "press"
+    },
+    {
+     "p": "makazze",
+     "from": "NAVI",
+     "to": "NAVI",
+     "t": "ext",
+     "s": "press"
+    }
+   ],
+   "deep": {
+    "facts": [
+     "Selon des sources de HLTV, b1t, w0nderful et makazze ont signé de nouveaux contrats de longue durée avec Natus Vincere il y a plusieurs mois.",
+     "La durée et la date de fin de ces contrats ne sont pas précisées, et NAVI n’a publié aucune annonce officielle.",
+     "b1t a 23 ans, w0nderful 22 ans et makazze 19 ans ; le roster actuel est complété par Aleksib (29 ans) et iM (27 ans).",
+     "En 2026, NAVI a gagné deux LAN, la finale de l’ESL Pro League Saison 23 et l’IEM Atlanta, et a atteint la finale du PGL Major Singapore.",
+     "Au moins un changement de roster est attendu à l’intersaison ; insani (MIBR) est cité parmi les joueurs liés à NAVI."
+    ],
+    "ctx": [
+     "NAVI a perdu 3-1 contre FURIA en finale du PGL Major Singapore le 13 décembre 2026. L’équipe est classée cinquième au classement mondial de HLTV. Les noms d’Aleksib et d’iM circulent dans les spéculations sur le roster 2027."
+    ],
+    "analysis": [
+     "Sportivement, sécuriser trois joueurs dont deux de moins de 23 ans donne à NAVI une base stable : le club peut cibler un ou deux postes (capitaine ou entry) sans repartir de zéro. Le message envoyé au marché est clair : ces trois joueurs ne sont pas à vendre.",
+     "Économiquement, des contrats longs augmentent fortement la valeur de rachat des joueurs et protègent l’investissement du club. Pour les sponsors, la continuité d’un noyau finaliste de Major rassure sur la visibilité de l’équipe en 2027."
+    ],
+    "watch": [
+     "L’annonce d’un éventuel changement de roster, notamment autour d’Aleksib ou d’iM.",
+     "La piste insani, à confirmer par le club ou par d’autres médias."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "According to HLTV sources, b1t, w0nderful and makazze signed new long-term contracts with Natus Vincere several months ago.",
+     "The length and end date of the deals are not specified, and NAVI has made no official announcement.",
+     "b1t is 23, w0nderful 22 and makazze 19; the current roster is completed by Aleksib (29) and iM (27).",
+     "In 2026 NAVI won two LANs, the ESL Pro League Season 23 Finals and IEM Atlanta, and reached the PGL Major Singapore grand final.",
+     "At least one roster change is expected in the off-season; insani (MIBR) is mentioned among players linked to NAVI."
+    ],
+    "ctx": [
+     "NAVI lost 3-1 to FURIA in the PGL Major Singapore grand final on December 13, 2026. The team is ranked fifth in HLTV’s world ranking. Aleksib and iM are the names circulating in speculation about the 2027 roster."
+    ],
+    "analysis": [
+     "Competitively, securing three players, two of them under 23, gives NAVI a stable base: the club can target one or two roles (captain or entry) without starting over. The message to the market is clear: these three are not for sale.",
+     "Commercially, long contracts sharply raise buyout values and protect the club’s investment. For sponsors, keeping the core of a Major finalist is reassuring about the team’s visibility in 2027."
+    ],
+    "watch": [
+     "Any announced roster change, notably involving Aleksib or iM.",
+     "The insani link, pending confirmation by the club or other outlets."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "بحسب مصادر HLTV، وقّع b1t وw0nderful وmakazze قبل عدة أشهر عقودًا جديدة طويلة الأمد مع Natus Vincere.",
+     "لم تُحدد مدة هذه العقود ولا تاريخ انتهائها، ولم يصدر NAVI أي إعلان رسمي.",
+     "يبلغ b1t من العمر 23 عامًا، وw0nderful 22 عامًا، وmakazze 19 عامًا، وتكتمل التشكيلة الحالية بـ Aleksib (29 عامًا) وiM (27 عامًا).",
+     "في 2026 فاز NAVI ببطولتين حضوريتين، هما نهائيات ESL Pro League الموسم 23 وIEM Atlanta، وبلغ نهائي PGL Major Singapore.",
+     "يُتوقع تغيير واحد على الأقل في التشكيلة خلال فترة الانتقالات، ويُذكر insani (MIBR) بين اللاعبين المرتبطين بـ NAVI."
+    ],
+    "ctx": [
+     "خسر NAVI أمام FURIA بنتيجة 3-1 في نهائي PGL Major Singapore يوم 13 ديسمبر 2026. ويحتل الفريق المركز الخامس في التصنيف العالمي لـ HLTV. ويتردد اسما Aleksib وiM في التكهنات حول تشكيلة 2027."
+    ],
+    "analysis": [
+     "رياضيًا، يمنح تأمين ثلاثة لاعبين، اثنان منهم دون 23 عامًا، NAVI قاعدة مستقرة: إذ يمكن للنادي استهداف مركز أو مركزين (القائد أو لاعب الاقتحام) دون البدء من الصفر. والرسالة للسوق واضحة: هؤلاء الثلاثة ليسوا للبيع.",
+     "اقتصاديًا، ترفع العقود الطويلة قيمة الشرط الجزائي بشكل كبير وتحمي استثمار النادي. وبالنسبة إلى الرعاة، يبعث الحفاظ على نواة فريق وصيف الميجور على الاطمئنان بشأن حضور الفريق في 2027."
+    ],
+    "watch": [
+     "الإعلان عن أي تغيير في التشكيلة، لا سيما ما يخص Aleksib أو iM.",
+     "مسار insani، بانتظار تأكيد من النادي أو وسائل إعلام أخرى."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "据HLTV消息人士透露，b1t、w0nderful和makazze已于数月前与Natus Vincere签下新的长期合同。",
+     "合同年限和到期时间均未公布，NAVI也未发布任何官方公告。",
+     "b1t现年23岁，w0nderful 22岁，makazze 19岁；现阵容另有Aleksib（29岁）和iM（27岁）。",
+     "2026年NAVI赢得两项线下赛冠军——ESL Pro League第23赛季总决赛和IEM Atlanta，并闯入PGL Major Singapore总决赛。",
+     "休赛期预计至少有一项阵容变动；MIBR的insani被传与NAVI有关联。"
+    ],
+    "ctx": [
+     "2026年12月13日，NAVI在PGL Major Singapore总决赛中以1-3不敌FURIA。该队目前在HLTV世界排名中位列第五。关于2027赛季阵容的猜测主要围绕Aleksib和iM。"
+    ],
+    "analysis": [
+     "竞技层面，锁定三名选手（其中两人不满23岁）让NAVI拥有稳定的基础：俱乐部可以有针对性地补强一到两个位置（指挥或突破手），而无需推倒重来。向市场传递的信息很明确：这三人非卖品。",
+     "商业层面，长约大幅提高了选手的买断价值，保护了俱乐部的投资。对赞助商而言，Major亚军核心得以延续，有助于确保战队2027年的曝光度。"
+    ],
+    "watch": [
+     "可能公布的阵容变动，尤其是涉及Aleksib或iM的调整。",
+     "insani相关传闻，有待俱乐部或其他媒体证实。"
     ]
    }
   }
