@@ -3068,7 +3068,7 @@
    "game": "LoL",
    "cat": "transfers",
    "signal": true,
-   "une": true,
+   "une": false,
    "title": "Vitality reconstruit tout son roster LEC pour 2027",
    "body": "Selon Sheep Esports, aucun joueur ni entraîneur de 2026 ne reste. Le nouveau roster : Gakgos, Sheo, Guti, Jopa et Targamas, avec Wadi et Reha au coaching.",
    "take": "Wadi et Reha avaient gagné le Winter 2025 avec la KC. Vitality sort d’une année avec trois éliminations au premier tour des playoffs.",
@@ -3600,7 +3600,7 @@
    "game": "LoL",
    "cat": "transfers",
    "signal": true,
-   "une": true,
+   "une": false,
    "title": "SkewMond quitte G2 pour la Karmine Corp : le roster LEC 2027 est complet",
    "body": "La KC paie un rachat de contrat pour faire venir le jungler, quadruple champion LEC. Le cinq de départ pour 2027 : Canna, SkewMond, Kyeahoo (prolongé d’un an), Caliste et Busio.",
    "take": "La KC recrute le jungler de son principal rival. Après deux finales perdues 3-2 contre G2 en 2026, la priorité est claire : gagner d’abord en Europe.",
@@ -21671,6 +21671,214 @@
      "2027年电竞国家杯的赛程。"
     ]
    }
+  },
+  {
+   "id": 208,
+   "date": "2026-12-13",
+   "game": "Valorant",
+   "cat": "compet",
+   "signal": false,
+   "une": true,
+   "title": "Fnatic écrase G2 3-0 et remporte le Red Bull Home Ground 2026 à Los Angeles",
+   "body": "Fnatic a battu G2 Esports 3-0 en grande finale du Red Bull Home Ground World Final, le 13 décembre au Shrine Auditorium de Los Angeles. Le tournoi d’intersaison, organisé avec Riot, réunissait dix équipes pour une dotation de 100 000 $. Le nouveau capitaine de Fnatic, valyn, a ainsi battu son ancienne équipe.",
+   "take": "Premier test grandeur nature des effectifs VCT 2027 : Fnatic arrive en confiance avant le Kickoff de janvier. Pour Red Bull, l’événement sert aussi de vitrine, avec les tirages du Kickoff des trois ligues en direct.",
+   "source": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/29969/fnatic-beats-g2-esports-3-0-to-win-red-bull-home-ground-2026-in-los-angeles",
+   "title_en": "Fnatic sweep G2 3-0 to win Red Bull Home Ground 2026 in Los Angeles",
+   "body_en": "Fnatic beat G2 Esports 3-0 in the Red Bull Home Ground World Final grand final on December 13 at the Shrine Auditorium in Los Angeles. The Riot-backed off-season event featured ten teams and a $100,000 prize pool. Fnatic’s new in-game leader valyn beat his former team in the process.",
+   "take_en": "This was the first real test of the 2027 VCT rosters, and Fnatic head into the January Kickoff with momentum. For Red Bull, the event doubled as a showcase, hosting the Kickoff draws for all three leagues.",
+   "title_ar": "Fnatic تكتسح G2 بنتيجة 3-0 وتتوج بلقب Red Bull Home Ground 2026 في لوس أنجلوس",
+   "body_ar": "فازت Fnatic على G2 Esports بنتيجة 3-0 في النهائي الكبير لبطولة Red Bull Home Ground World Final يوم 13 ديسمبر على مسرح Shrine Auditorium في لوس أنجلوس. وشاركت في البطولة، التي تُقام بين المواسم بالتعاون مع Riot، عشرة فرق على جوائز بقيمة 100,000 دولار. وتغلّب قائد Fnatic الجديد valyn على فريقه السابق.",
+   "take_ar": "شكّلت البطولة أول اختبار حقيقي لتشكيلات VCT 2027، وتدخل Fnatic مرحلة Kickoff في يناير بثقة. أما Red Bull فاستفادت من الحدث كواجهة، إذ استضاف قرعة Kickoff للدوريات الثلاثة.",
+   "title_zh": "Fnatic 3-0 横扫 G2，夺得洛杉矶 Red Bull Home Ground 2026 冠军",
+   "body_zh": "12月13日，Fnatic 在洛杉矶 Shrine Auditorium 举行的 Red Bull Home Ground World Final 总决赛中以3-0击败 G2 Esports。这项与 Riot 合作举办的休赛期赛事共有十支队伍参加，总奖金10万美元。Fnatic 新任指挥 valyn 借此击败了老东家。",
+   "take_zh": "这是2027赛季无畏契约冠军巡回赛阵容的首次实战检验，Fnatic 带着信心迎接1月的 Kickoff。对 Red Bull 而言，赛事也是一次展示，三大赛区的 Kickoff 抽签均在现场进行。",
+   "deep": {
+    "facts": [
+     "Fnatic a battu G2 Esports 3-0 en grande finale le dimanche 13 décembre 2026.",
+     "La finale s’est jouée au Shrine Auditorium de Los Angeles ; c’était la première fois que le tournoi venait sur la côte Ouest.",
+     "Dix équipes y participaient : sept invitées (LOUD, 100 Thieves, G2, Sentinels, T1, ZETA DIVISION, Fnatic) et trois qualifiées via les qualifications nord-américaines du Kickoff VCT Americas 2027 (Shopify Rebellion Black, YFP, ENVY).",
+     "La dotation totale était de 100 000 $, dont la plus grosse part pour Fnatic.",
+     "Fnatic a terminé premier du groupe Brimstone, disputé aux studios WePlay, devant G2.",
+     "Le nouveau capitaine de Fnatic, valyn, a passé trois ans chez G2 avant de rejoindre l’équipe."
+    ],
+    "ctx": [
+     "Le Red Bull Home Ground est un tournoi d’intersaison organisé par Red Bull avec Riot Games. G2 l’avait remporté en 2025 à New York en battant NRG. G2 a présenté début décembre un effectif reconstruit pour 2027 autour de kiNgg, HYUNMIN, trent, leaf et Sato, et faisait ses débuts avec lui à Los Angeles.",
+     "L’édition 2026 a aussi accueilli les tirages au sort du Kickoff 2027 pour les ligues Americas, EMEA et Pacific, alors que la saison VCT, entrée dans un nouveau cycle de partenariat, démarre en janvier."
+    ],
+    "analysis": [
+     "Sportivement, le résultat reste à relativiser : c’est un tournoi d’exhibition, joué avec des effectifs encore en rodage. Mais un 3-0 en finale contre une équipe qui vient de recruter des champions de Masters donne un premier repère à Fnatic, qui ouvrira la saison EMEA avec un nouveau capitaine et un nouveau staff.",
+     "Économiquement, le format confirme la valeur des tournois d’intersaison pour les marques : Red Bull obtient une semaine de contenus, des créateurs connus en showmatch et la diffusion des tirages officiels de Riot. Pour les clubs partenaires du VCT, ces vitrines hors ligue offrent une exposition supplémentaire avant que les compteurs ne repartent à zéro."
+    ],
+    "watch": [
+     "Les premiers matchs du Kickoff VCT 2027 en janvier, pour voir si Fnatic confirme en EMEA et comment G2 réagit en Americas."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "Fnatic beat G2 Esports 3-0 in the grand final on Sunday, December 13, 2026.",
+     "The final was played at the Shrine Auditorium in Los Angeles, the event’s first visit to the West Coast.",
+     "Ten teams took part: seven invited (LOUD, 100 Thieves, G2, Sentinels, T1, ZETA DIVISION, Fnatic) and three qualified through the 2027 VCT Americas Kickoff North America qualifiers (Shopify Rebellion Black, YFP, ENVY).",
+     "The total prize pool was $100,000, with the largest share going to Fnatic.",
+     "Fnatic topped Group Brimstone, played at WePlay Studios, ahead of G2.",
+     "Fnatic’s new in-game leader valyn spent three years at G2 before joining the team."
+    ],
+    "ctx": [
+     "Red Bull Home Ground is an off-season tournament run by Red Bull with Riot Games. G2 won it in 2025 in New York by beating NRG. In early December G2 unveiled a rebuilt 2027 roster around kiNgg, HYUNMIN, trent, leaf and Sato, and debuted it in Los Angeles.",
+     "The 2026 edition also hosted the 2027 Kickoff draws for the Americas, EMEA and Pacific leagues, as the VCT season, now in a new partnership cycle, starts in January."
+    ],
+    "analysis": [
+     "On the competitive side, the result should be kept in perspective: it is an exhibition event played by rosters still finding their feet. But a 3-0 final win over a team that just signed Masters champions gives Fnatic an early marker as it opens the EMEA season with a new in-game leader and new staff.",
+     "Commercially, the format confirms the value of off-season events for brands: Red Bull gets a week of content, well-known creators in a showmatch and the broadcast of Riot’s official draws. For VCT partner teams, these non-league showcases offer extra exposure before the slate is wiped clean."
+    ],
+    "watch": [
+     "The first 2027 VCT Kickoff matches in January, to see whether Fnatic back this up in EMEA and how G2 respond in the Americas."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "فازت Fnatic على G2 Esports بنتيجة 3-0 في النهائي الكبير يوم الأحد 13 ديسمبر 2026.",
+     "أقيم النهائي على مسرح Shrine Auditorium في لوس أنجلوس، في أول زيارة للبطولة إلى الساحل الغربي.",
+     "شاركت عشرة فرق: سبعة بدعوة (LOUD و100 Thieves وG2 وSentinels وT1 وZETA DIVISION وFnatic) وثلاثة تأهلت عبر تصفيات أمريكا الشمالية لمرحلة Kickoff في VCT Americas 2027 (Shopify Rebellion Black وYFP وENVY).",
+     "بلغ مجموع الجوائز 100,000 دولار، وذهبت الحصة الأكبر إلى Fnatic.",
+     "تصدّرت Fnatic مجموعة Brimstone التي أقيمت في استوديوهات WePlay، متقدمة على G2.",
+     "أمضى قائد Fnatic الجديد valyn ثلاث سنوات في G2 قبل انضمامه إلى الفريق."
+    ],
+    "ctx": [
+     "Red Bull Home Ground بطولة تقام بين المواسم تنظمها Red Bull بالتعاون مع Riot Games. وكانت G2 قد فازت بها عام 2025 في نيويورك على حساب NRG. وفي مطلع ديسمبر كشفت G2 عن تشكيلة جديدة لعام 2027 تضم kiNgg وHYUNMIN وtrent وleaf وSato، وخاضت بها أول ظهور في لوس أنجلوس.",
+     "كما استضافت نسخة 2026 قرعة Kickoff لعام 2027 لدوريات Americas وEMEA وPacific، فيما ينطلق موسم VCT، الذي دخل دورة شراكة جديدة، في يناير."
+    ],
+    "analysis": [
+     "رياضيًا، ينبغي التعامل مع النتيجة بحذر، فهي بطولة استعراضية بتشكيلات لا تزال في طور الانسجام. لكن الفوز 3-0 في النهائي على فريق تعاقد للتو مع أبطال Masters يمنح Fnatic مؤشرًا أوليًا وهي تفتتح موسم EMEA بقائد جديد وجهاز فني جديد.",
+     "اقتصاديًا، يؤكد هذا النموذج قيمة بطولات ما بين المواسم للعلامات التجارية: إذ حصلت Red Bull على أسبوع من المحتوى ومشاركة صنّاع محتوى معروفين في مباراة استعراضية وبث القرعة الرسمية لـ Riot. وبالنسبة للأندية الشريكة في VCT، توفر هذه المنصات خارج الدوري ظهورًا إضافيًا قبل انطلاق الموسم من الصفر."
+    ],
+    "watch": [
+     "مباريات Kickoff الأولى في VCT 2027 خلال يناير، لمعرفة ما إذا كانت Fnatic ستؤكد مستواها في EMEA وكيف سترد G2 في Americas."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年12月13日（周日），Fnatic 在总决赛中以3-0击败 G2 Esports。",
+     "决赛在洛杉矶 Shrine Auditorium 举行，这是该赛事首次来到美国西海岸。",
+     "共有十支队伍参赛：七支受邀队伍（LOUD、100 Thieves、G2、Sentinels、T1、ZETA DIVISION、Fnatic），以及三支通过2027年 VCT Americas Kickoff 北美预选赛晋级的队伍（Shopify Rebellion Black、YFP、ENVY）。",
+     "总奖金为10万美元，其中最大份额归 Fnatic 所有。",
+     "Fnatic 在 WePlay 演播室进行的 Brimstone 组中排名第一，力压 G2。",
+     "Fnatic 新任指挥 valyn 加盟前曾在 G2 效力三年。"
+    ],
+    "ctx": [
+     "Red Bull Home Ground 是 Red Bull 与 Riot Games 合作举办的休赛期赛事。G2 曾在2025年纽约站击败 NRG 夺冠。12月初，G2 公布了以 kiNgg、HYUNMIN、trent、leaf 和 Sato 为核心重建的2027年阵容，并在洛杉矶首次亮相。",
+     "2026年赛事还承办了 Americas、EMEA 和 Pacific 三大赛区的2027年 Kickoff 抽签，进入新一轮合作伙伴周期的 VCT 赛季将于1月开打。"
+    ],
+    "analysis": [
+     "从竞技角度看，这一结果需要理性看待：这是一项表演性质的赛事，各队阵容仍在磨合。但在决赛中3-0击败刚签下 Masters 冠军选手的队伍，为 Fnatic 提供了一个早期参照，他们将以新指挥和新教练组开启 EMEA 赛季。",
+     "从商业角度看，这种形式再次证明了休赛期赛事对品牌的价值：Red Bull 获得了一周的内容、知名主播参与的表演赛以及 Riot 官方抽签的转播。对于 VCT 合作战队而言，这类联赛之外的舞台能在新赛季开始前带来额外曝光。"
+    ],
+    "watch": [
+     "1月 VCT 2027 Kickoff 的首批比赛：看 Fnatic 能否在 EMEA 延续状态，以及 G2 在 Americas 如何回应。"
+    ]
+   }
+  },
+  {
+   "id": 209,
+   "date": "2026-12-13",
+   "game": "CoD",
+   "cat": "compet",
+   "signal": false,
+   "une": true,
+   "title": "CDL 2027 : FaZe Vegas bat Paris Gentle Mates 4-1 et remporte le Kickoff",
+   "body": "FaZe Vegas a remporté le premier trophée de la saison 2027 de la Call of Duty League en battant Paris Gentle Mates 4-1 en grande finale du Kickoff, le 13 décembre. FaZe est passé par le haut du tableau sans perdre une série. Gentle Mates, battu d’entrée par Toronto KOI, a enchaîné cinq victoires en lower bracket jusqu’à la finale.",
+   "take": "Le parcours de Gentle Mates est encourageant à deux mois du Major 1 qu’il organise à Paris. FaZe confirme son statut de référence après son titre de champion du monde.",
+   "source": "Insider Gaming",
+   "url": "https://insider-gaming.com/faze-vegas-gentle-mates-new-standard-cdl-2027/",
+   "title_en": "CDL 2027: FaZe Vegas beat Paris Gentle Mates 4-1 to win the Kickoff",
+   "body_en": "FaZe Vegas claimed the first trophy of the 2027 Call of Duty League season by beating Paris Gentle Mates 4-1 in the Kickoff grand final on December 13. FaZe came through the upper bracket without dropping a series. Gentle Mates, beaten by Toronto KOI in their opener, strung together five lower-bracket wins to reach the final.",
+   "take_en": "Gentle Mates’ run is encouraging two months before the Major 1 they host in Paris. FaZe confirm their status as the benchmark after their world title.",
+   "title_ar": "CDL 2027: FaZe Vegas تهزم Paris Gentle Mates بنتيجة 4-1 وتفوز ببطولة Kickoff",
+   "body_ar": "أحرزت FaZe Vegas أول لقب في موسم 2027 من دوري Call of Duty League بعد فوزها على Paris Gentle Mates بنتيجة 4-1 في النهائي الكبير لبطولة Kickoff يوم 13 ديسمبر. وعبرت FaZe مسار الفائزين دون أن تخسر أي سلسلة. أما Gentle Mates، التي خسرت مباراتها الأولى أمام Toronto KOI، فحققت خمسة انتصارات متتالية في مسار الخاسرين حتى بلغت النهائي.",
+   "take_ar": "مسيرة Gentle Mates مشجعة قبل شهرين من Major 1 الذي تنظمه في باريس. وتؤكد FaZe مكانتها كمرجع بعد تتويجها بلقب بطولة العالم.",
+   "title_zh": "使命召唤联赛2027：FaZe Vegas 4-1 击败 Paris Gentle Mates，夺得 Kickoff 冠军",
+   "body_zh": "12月13日，FaZe Vegas 在 Kickoff 总决赛中以4-1击败 Paris Gentle Mates，拿下2027赛季使命召唤联赛（CDL）的首座奖杯。FaZe 从胜者组一路晋级，未输一个系列赛。Gentle Mates 首轮负于 Toronto KOI 后，在败者组连赢五场闯入决赛。",
+   "take_zh": "距离 Gentle Mates 主办的巴黎 Major 1 还有两个月，这一表现令人鼓舞。FaZe 在夺得世界冠军后再次证明了自己的标杆地位。",
+   "deep": {
+    "facts": [
+     "FaZe Vegas a battu Paris Gentle Mates 4-1 en grande finale du Kickoff de la CDL 2027, le dimanche 13 décembre 2026.",
+     "FaZe a gagné toutes ses séries par le haut du tableau : 3-0 contre Vancouver Surge le 11 décembre, 3-0 contre M80 Boston le 12, puis 3-1 contre Toronto KOI le 13.",
+     "Gentle Mates a perdu son premier match 3-0 contre Toronto KOI, puis a battu LA Thieves 3-1, M80 Boston 3-0, OpTic Texas 3-1 et Toronto KOI 3-2.",
+     "L’effectif de FaZe Vegas est composé de HyDra, Scrap, Simp et Alluka ; celui de Gentle Mates de Drazah, 04, Abuzah et JoeDeceives.",
+     "Huit équipes de la CDL composaient le tableau final ; aucune équipe Challengers ne s’était qualifiée."
+    ],
+    "ctx": [
+     "Le Kickoff ouvre la saison 2027 de la Call of Duty League. La suite du calendrier comprend un Pro-Am Minor du 8 au 10 janvier, les qualifications du Major 1 du 15 janvier au 7 février, puis le Major 1 à Paris du 12 au 14 février. Les Majors suivants sont prévus au Royaume-Uni, à Toronto et en Californie.",
+     "FaZe arrive comme champion du monde en titre, après avoir battu OpTic Texas en finale des COD Champs à Las Vegas."
+    ],
+    "analysis": [
+     "Sportivement, FaZe garde l’avantage psychologique : un titre mondial puis un premier trophée de saison sans perdre une série. Gentle Mates, en revanche, montre une vraie capacité de réaction, avec quatre victoires en séries face à des équipes du haut de tableau, dont OpTic Texas, avant de céder en finale.",
+     "Économiquement, c’est un bon signal pour Gentle Mates, seule structure française de la ligue, qui organise le Major 1 à Paris en février. Une équipe locale compétitive est l’argument principal pour remplir la salle et attirer des partenaires sur un événement que les organisateurs veulent présenter comme le plus grand de l’histoire de Call of Duty."
+    ],
+    "watch": [
+     "Le Major 1 de Paris du 12 au 14 février, et la capacité de Gentle Mates à y retrouver FaZe Vegas."
+    ]
+   },
+   "deep_en": {
+    "facts": [
+     "FaZe Vegas beat Paris Gentle Mates 4-1 in the CDL 2027 Kickoff grand final on Sunday, December 13, 2026.",
+     "FaZe won every series through the upper bracket: 3-0 over Vancouver Surge on December 11, 3-0 over M80 Boston on the 12th, then 3-1 over Toronto KOI on the 13th.",
+     "Gentle Mates lost their opener 3-0 to Toronto KOI, then beat LA Thieves 3-1, M80 Boston 3-0, OpTic Texas 3-1 and Toronto KOI 3-2.",
+     "FaZe Vegas field HyDra, Scrap, Simp and Alluka; Gentle Mates field Drazah, 04, Abuzah and JoeDeceives.",
+     "Eight CDL teams made up the final bracket; no Challengers team qualified."
+    ],
+    "ctx": [
+     "The Kickoff opens the 2027 Call of Duty League season. Next on the calendar are a Pro-Am Minor on January 8–10, Major 1 qualifiers from January 15 to February 7, then Major 1 in Paris on February 12–14. Later Majors are planned in the United Kingdom, Toronto and California.",
+     "FaZe come in as reigning world champions after beating OpTic Texas in the COD Champs final in Las Vegas."
+    ],
+    "analysis": [
+     "Competitively, FaZe hold the psychological edge: a world title followed by the first trophy of the season without dropping a series. Gentle Mates, for their part, showed real resilience, winning four series against top teams, including OpTic Texas, before falling in the final.",
+     "Commercially, it is a good sign for Gentle Mates, the league’s only French organisation, which hosts Major 1 in Paris in February. A competitive home team is the main argument for filling the arena and drawing partners to an event the organisers want to bill as the biggest in Call of Duty history."
+    ],
+    "watch": [
+     "Major 1 in Paris on February 12–14, and whether Gentle Mates can meet FaZe Vegas there."
+    ]
+   },
+   "deep_ar": {
+    "facts": [
+     "فازت FaZe Vegas على Paris Gentle Mates بنتيجة 4-1 في النهائي الكبير لبطولة Kickoff ضمن CDL 2027 يوم الأحد 13 ديسمبر 2026.",
+     "فازت FaZe بكل سلاسلها في مسار الفائزين: 3-0 على Vancouver Surge في 11 ديسمبر، و3-0 على M80 Boston في 12 ديسمبر، ثم 3-1 على Toronto KOI في 13 ديسمبر.",
+     "خسرت Gentle Mates مباراتها الأولى 3-0 أمام Toronto KOI، ثم فازت على LA Thieves بنتيجة 3-1، وعلى M80 Boston بنتيجة 3-0، وعلى OpTic Texas بنتيجة 3-1، وعلى Toronto KOI بنتيجة 3-2.",
+     "تضم تشكيلة FaZe Vegas كلًا من HyDra وScrap وSimp وAlluka، وتضم تشكيلة Gentle Mates كلًا من Drazah و04 وAbuzah وJoeDeceives.",
+     "تألفت المرحلة النهائية من ثمانية فرق من CDL، ولم يتأهل أي فريق من Challengers."
+    ],
+    "ctx": [
+     "تفتتح بطولة Kickoff موسم 2027 من Call of Duty League. ويتضمن الجدول بعدها بطولة Pro-Am Minor من 8 إلى 10 يناير، وتصفيات Major 1 من 15 يناير إلى 7 فبراير، ثم Major 1 في باريس من 12 إلى 14 فبراير. ومن المقرر إقامة بطولات Major اللاحقة في المملكة المتحدة وتورونتو وكاليفورنيا.",
+     "تدخل FaZe الموسم بصفتها حاملة لقب بطولة العالم بعد فوزها على OpTic Texas في نهائي COD Champs في لاس فيغاس."
+    ],
+    "analysis": [
+     "رياضيًا، تحتفظ FaZe بالأفضلية النفسية: لقب عالمي ثم أول ألقاب الموسم دون خسارة أي سلسلة. في المقابل، أظهرت Gentle Mates قدرة حقيقية على العودة، بفوزها في أربع سلاسل أمام فرق من القمة، بينها OpTic Texas، قبل أن تخسر النهائي.",
+     "اقتصاديًا، تُعد النتيجة مؤشرًا جيدًا لـ Gentle Mates، المنظمة الفرنسية الوحيدة في الدوري، والتي تنظم Major 1 في باريس في فبراير. فوجود فريق محلي قادر على المنافسة هو الحجة الأولى لملء القاعة وجذب الشركاء إلى حدث يريد المنظمون تقديمه كأكبر حدث في تاريخ Call of Duty."
+    ],
+    "watch": [
+     "بطولة Major 1 في باريس من 12 إلى 14 فبراير، وما إذا كانت Gentle Mates ستلتقي FaZe Vegas مجددًا هناك."
+    ]
+   },
+   "deep_zh": {
+    "facts": [
+     "2026年12月13日（周日），FaZe Vegas 在 CDL 2027 Kickoff 总决赛中以4-1击败 Paris Gentle Mates。",
+     "FaZe 在胜者组赢下全部系列赛：12月11日3-0胜 Vancouver Surge，12日3-0胜 M80 Boston，13日3-1胜 Toronto KOI。",
+     "Gentle Mates 首场0-3负于 Toronto KOI，随后3-1胜 LA Thieves、3-0胜 M80 Boston、3-1胜 OpTic Texas、3-2胜 Toronto KOI。",
+     "FaZe Vegas 阵容为 HyDra、Scrap、Simp 和 Alluka；Gentle Mates 阵容为 Drazah、04、Abuzah 和 JoeDeceives。",
+     "淘汰赛阶段由八支 CDL 战队组成，没有 Challengers 队伍晋级。"
+    ],
+    "ctx": [
+     "Kickoff 是2027赛季使命召唤联赛的揭幕赛事。接下来的赛程包括1月8日至10日的 Pro-Am Minor、1月15日至2月7日的 Major 1 预选赛，以及2月12日至14日在巴黎举行的 Major 1。此后的 Major 计划在英国、多伦多和加利福尼亚举行。",
+     "FaZe 以卫冕世界冠军身份参赛，此前他们在拉斯维加斯 COD Champs 决赛中击败了 OpTic Texas。"
+    ],
+    "analysis": [
+     "从竞技角度看，FaZe 占据心理优势：先夺世界冠军，再以不失一个系列赛的成绩拿下赛季首冠。Gentle Mates 则展现了很强的反弹能力，在决赛失利前接连战胜包括 OpTic Texas 在内的四支强队。",
+     "从商业角度看，这对联盟中唯一的法国俱乐部 Gentle Mates 是个好信号，该队将于2月在巴黎主办 Major 1。一支有竞争力的本土队伍是填满场馆、吸引合作伙伴的最大卖点，主办方希望把这项赛事打造成使命召唤史上规模最大的赛事。"
+    ],
+    "watch": [
+     "2月12日至14日的巴黎 Major 1，以及 Gentle Mates 能否在那里再次与 FaZe Vegas 交手。"
+    ]
+   }
   }
  ],
  "stats": [
@@ -21781,7 +21989,8 @@
    "url": "https://talkesport.com/news/valorant/gentle-mates-boaster-alfajer-vct-2027-rainbow-six-siege",
    "t_en": "CDL Major 1 in Paris, hosted by Gentle Mates",
    "t_ar": "CDL Major 1 في باريس بتنظيم Gentle Mates",
-   "t_zh": "CDL Major 1，巴黎（Gentle Mates主办）"
+   "t_zh": "CDL Major 1，巴黎（Gentle Mates主办）",
+   "end": "2027-02-14"
   },
   {
    "date": "2027-03-10",
